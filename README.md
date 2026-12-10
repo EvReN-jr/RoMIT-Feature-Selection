@@ -117,6 +117,9 @@ Changes to the sources:
   whose correlations with the radius columns exceed 0.98, so the correlation filter of the paper would remove them
   in any case (26 of 30 features).
 - **Cryotherapy** keeps a running `ID` column, which the scripts ignore.
+- **Cryotherapy, Diabetes, Breast Cancer, Sonar**: the stored copies used by the re-implementation had been winsorized
+  once on the whole dataset (extreme values clipped, order kept). The original pipeline read the raw files; with them
+  the accuracy with all features changes by at most 0.35 points.
 - All other datasets are used as published, with the class label recoded to 0/1 where needed.
 
 Please cite the original sources: Kelly, Longjohn & Nottingham (2023), The UCI Machine Learning Repository
