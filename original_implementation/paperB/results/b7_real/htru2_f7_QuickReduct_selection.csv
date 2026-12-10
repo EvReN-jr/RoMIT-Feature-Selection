@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+htru2,7,QuickReduct,7,7,14318,0.16880202293395996,,"[""F0"", ""F1"", ""F2"", ""F3"", ""F5"", ""F6"", ""F7""]"

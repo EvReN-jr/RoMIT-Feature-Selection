@@ -1,0 +1,70 @@
+{"dataset": "mfeat", "fold": 0, "method": "ALL", "k": 181, "acc": 97.21428571428571, "bal": 97.21428571428571, "acc_recorded": 97.21428571428571}
+{"dataset": "mfeat", "fold": 0, "method": "CASPER-t", "k": 1, "acc": 63.0, "bal": 63.0, "acc_recorded": 63.0}
+{"dataset": "mfeat", "fold": 0, "method": "GrootCV", "k": 60, "acc": 97.46428571428571, "bal": 97.46428571428571, "acc_recorded": 97.46428571428571}
+{"dataset": "mfeat", "fold": 0, "method": "Leshy", "k": 87, "acc": 97.71428571428571, "bal": 97.71428571428571, "acc_recorded": 97.71428571428571}
+{"dataset": "mfeat", "fold": 0, "method": "MVR knockoff", "k": 2, "acc": 90.32142857142857, "bal": 90.32142857142857, "acc_recorded": 90.32142857142857}
+{"dataset": "mfeat", "fold": 0, "method": "Powershap", "k": 47, "acc": 97.57142857142857, "bal": 97.57142857142857, "acc_recorded": 97.57142857142857}
+{"dataset": "mfeat", "fold": 0, "method": "RoMIT", "k": 71, "acc": 97.32142857142857, "bal": 97.32142857142857, "acc_recorded": 97.32142857142857}
+{"dataset": "mfeat", "fold": 1, "method": "ALL", "k": 180, "acc": 97.28571428571428, "bal": 97.28571428571428, "acc_recorded": 97.28571428571428}
+{"dataset": "mfeat", "fold": 1, "method": "CASPER-t", "k": 89, "acc": 96.57142857142857, "bal": 96.57142857142857, "acc_recorded": 96.57142857142857}
+{"dataset": "mfeat", "fold": 1, "method": "GrootCV", "k": 63, "acc": 97.17857142857143, "bal": 97.17857142857143, "acc_recorded": 97.17857142857143}
+{"dataset": "mfeat", "fold": 1, "method": "Leshy", "k": 93, "acc": 97.21428571428571, "bal": 97.21428571428571, "acc_recorded": 97.21428571428571}
+{"dataset": "mfeat", "fold": 1, "method": "MVR knockoff", "k": 5, "acc": 87.78571428571426, "bal": 87.78571428571426, "acc_recorded": 87.78571428571426}
+{"dataset": "mfeat", "fold": 1, "method": "Powershap", "k": 50, "acc": 97.10714285714285, "bal": 97.10714285714285, "acc_recorded": 97.10714285714285}
+{"dataset": "mfeat", "fold": 1, "method": "RoMIT", "k": 67, "acc": 96.75, "bal": 96.75, "acc_recorded": 96.71428571428571}
+{"dataset": "mfeat", "fold": 2, "method": "ALL", "k": 180, "acc": 96.89285714285715, "bal": 96.89285714285715, "acc_recorded": 96.89285714285715}
+{"dataset": "mfeat", "fold": 2, "method": "CASPER-t", "k": 118, "acc": 96.57142857142857, "bal": 96.57142857142857, "acc_recorded": 96.57142857142857}
+{"dataset": "mfeat", "fold": 2, "method": "GrootCV", "k": 68, "acc": 97.32142857142858, "bal": 97.32142857142857, "acc_recorded": 97.32142857142858}
+{"dataset": "mfeat", "fold": 2, "method": "Leshy", "k": 92, "acc": 97.17857142857144, "bal": 97.17857142857144, "acc_recorded": 97.17857142857144}
+{"dataset": "mfeat", "fold": 2, "method": "MVR knockoff", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "mfeat", "fold": 2, "method": "Powershap", "k": 40, "acc": 97.46428571428571, "bal": 97.46428571428571, "acc_recorded": 97.46428571428571}
+{"dataset": "mfeat", "fold": 2, "method": "RoMIT", "k": 70, "acc": 97.35714285714285, "bal": 97.35714285714285, "acc_recorded": 97.35714285714285}
+{"dataset": "mfeat", "fold": 3, "method": "ALL", "k": 177, "acc": 97.64285714285714, "bal": 97.64285714285714, "acc_recorded": 97.64285714285714}
+{"dataset": "mfeat", "fold": 3, "method": "CASPER-t", "k": 90, "acc": 97.28571428571428, "bal": 97.28571428571428, "acc_recorded": 97.28571428571428}
+{"dataset": "mfeat", "fold": 3, "method": "GrootCV", "k": 51, "acc": 97.57142857142857, "bal": 97.57142857142857, "acc_recorded": 97.57142857142857}
+{"dataset": "mfeat", "fold": 3, "method": "Leshy", "k": 82, "acc": 97.74999999999999, "bal": 97.74999999999999, "acc_recorded": 97.74999999999999}
+{"dataset": "mfeat", "fold": 3, "method": "MVR knockoff", "k": 2, "acc": 66.67857142857143, "bal": 66.67857142857143, "acc_recorded": 66.67857142857143}
+{"dataset": "mfeat", "fold": 3, "method": "Powershap", "k": 37, "acc": 97.57142857142857, "bal": 97.57142857142857, "acc_recorded": 97.57142857142857}
+{"dataset": "mfeat", "fold": 3, "method": "RoMIT", "k": 62, "acc": 97.25, "bal": 97.25, "acc_recorded": 97.25}
+{"dataset": "mfeat", "fold": 4, "method": "ALL", "k": 181, "acc": 97.71428571428572, "bal": 97.71428571428572, "acc_recorded": 97.71428571428572}
+{"dataset": "mfeat", "fold": 4, "method": "CASPER-t", "k": 91, "acc": 97.85714285714286, "bal": 97.85714285714286, "acc_recorded": 97.85714285714286}
+{"dataset": "mfeat", "fold": 4, "method": "GrootCV", "k": 59, "acc": 97.71428571428571, "bal": 97.71428571428571, "acc_recorded": 97.71428571428571}
+{"dataset": "mfeat", "fold": 4, "method": "Leshy", "k": 81, "acc": 97.64285714285714, "bal": 97.64285714285714, "acc_recorded": 97.64285714285714}
+{"dataset": "mfeat", "fold": 4, "method": "MVR knockoff", "k": 1, "acc": 69.07142857142857, "bal": 69.07142857142857, "acc_recorded": 69.07142857142857}
+{"dataset": "mfeat", "fold": 4, "method": "Powershap", "k": 34, "acc": 97.21428571428572, "bal": 97.21428571428571, "acc_recorded": 97.21428571428572}
+{"dataset": "mfeat", "fold": 4, "method": "RoMIT", "k": 69, "acc": 97.57142857142858, "bal": 97.57142857142857, "acc_recorded": 97.57142857142858}
+{"dataset": "mfeat", "fold": 5, "method": "ALL", "k": 181, "acc": 97.32142857142857, "bal": 97.32142857142857, "acc_recorded": 97.32142857142857}
+{"dataset": "mfeat", "fold": 5, "method": "CASPER-t", "k": 115, "acc": 97.39285714285714, "bal": 97.39285714285714, "acc_recorded": 97.39285714285714}
+{"dataset": "mfeat", "fold": 5, "method": "GrootCV", "k": 55, "acc": 97.78571428571429, "bal": 97.78571428571429, "acc_recorded": 97.78571428571429}
+{"dataset": "mfeat", "fold": 5, "method": "Leshy", "k": 100, "acc": 97.75, "bal": 97.74999999999999, "acc_recorded": 97.75}
+{"dataset": "mfeat", "fold": 5, "method": "MVR knockoff", "k": 13, "acc": 94.92857142857142, "bal": 94.92857142857142, "acc_recorded": 94.92857142857142}
+{"dataset": "mfeat", "fold": 5, "method": "Powershap", "k": 38, "acc": 97.57142857142857, "bal": 97.57142857142857, "acc_recorded": 97.57142857142857}
+{"dataset": "mfeat", "fold": 5, "method": "RoMIT", "k": 69, "acc": 97.46428571428571, "bal": 97.46428571428571, "acc_recorded": 97.46428571428571}
+{"dataset": "mfeat", "fold": 6, "method": "ALL", "k": 180, "acc": 97.07142857142857, "bal": 97.07142857142857, "acc_recorded": 97.07142857142857}
+{"dataset": "mfeat", "fold": 6, "method": "CASPER-t", "k": 103, "acc": 96.5, "bal": 96.5, "acc_recorded": 96.5}
+{"dataset": "mfeat", "fold": 6, "method": "GrootCV", "k": 59, "acc": 97.03571428571429, "bal": 97.03571428571428, "acc_recorded": 97.03571428571429}
+{"dataset": "mfeat", "fold": 6, "method": "Leshy", "k": 85, "acc": 97.03571428571429, "bal": 97.03571428571429, "acc_recorded": 97.03571428571429}
+{"dataset": "mfeat", "fold": 6, "method": "MVR knockoff", "k": 1, "acc": 65.89285714285714, "bal": 65.89285714285714, "acc_recorded": 65.89285714285714}
+{"dataset": "mfeat", "fold": 6, "method": "Powershap", "k": 36, "acc": 97.14285714285715, "bal": 97.14285714285715, "acc_recorded": 97.14285714285715}
+{"dataset": "mfeat", "fold": 6, "method": "RoMIT", "k": 66, "acc": 97.21428571428571, "bal": 97.21428571428571, "acc_recorded": 97.21428571428571}
+{"dataset": "mfeat", "fold": 7, "method": "ALL", "k": 180, "acc": 97.78571428571429, "bal": 97.78571428571429, "acc_recorded": 97.78571428571429}
+{"dataset": "mfeat", "fold": 7, "method": "CASPER-t", "k": 102, "acc": 97.85714285714285, "bal": 97.85714285714285, "acc_recorded": 97.85714285714285}
+{"dataset": "mfeat", "fold": 7, "method": "GrootCV", "k": 57, "acc": 97.75, "bal": 97.75, "acc_recorded": 97.75}
+{"dataset": "mfeat", "fold": 7, "method": "Leshy", "k": 81, "acc": 97.96428571428571, "bal": 97.96428571428571, "acc_recorded": 97.96428571428571}
+{"dataset": "mfeat", "fold": 7, "method": "MVR knockoff", "k": 1, "acc": 54.46428571428571, "bal": 54.46428571428571, "acc_recorded": 54.46428571428571}
+{"dataset": "mfeat", "fold": 7, "method": "Powershap", "k": 32, "acc": 97.92857142857142, "bal": 97.92857142857142, "acc_recorded": 97.92857142857142}
+{"dataset": "mfeat", "fold": 7, "method": "RoMIT", "k": 70, "acc": 97.53571428571429, "bal": 97.53571428571429, "acc_recorded": 97.53571428571429}
+{"dataset": "mfeat", "fold": 8, "method": "ALL", "k": 179, "acc": 97.07142857142857, "bal": 97.07142857142857, "acc_recorded": 97.07142857142857}
+{"dataset": "mfeat", "fold": 8, "method": "CASPER-t", "k": 114, "acc": 97.42857142857142, "bal": 97.42857142857142, "acc_recorded": 97.42857142857142}
+{"dataset": "mfeat", "fold": 8, "method": "GrootCV", "k": 52, "acc": 97.14285714285714, "bal": 97.14285714285714, "acc_recorded": 97.14285714285714}
+{"dataset": "mfeat", "fold": 8, "method": "Leshy", "k": 85, "acc": 97.24999999999999, "bal": 97.24999999999999, "acc_recorded": 97.24999999999999}
+{"dataset": "mfeat", "fold": 8, "method": "MVR knockoff", "k": 10, "acc": 97.03571428571428, "bal": 97.03571428571428, "acc_recorded": 97.03571428571428}
+{"dataset": "mfeat", "fold": 8, "method": "Powershap", "k": 42, "acc": 97.03571428571429, "bal": 97.03571428571429, "acc_recorded": 97.03571428571429}
+{"dataset": "mfeat", "fold": 8, "method": "RoMIT", "k": 66, "acc": 96.78571428571429, "bal": 96.78571428571429, "acc_recorded": 96.78571428571429}
+{"dataset": "mfeat", "fold": 9, "method": "ALL", "k": 182, "acc": 97.75, "bal": 97.75, "acc_recorded": 97.75}
+{"dataset": "mfeat", "fold": 9, "method": "CASPER-t", "k": 84, "acc": 97.25, "bal": 97.25, "acc_recorded": 97.25}
+{"dataset": "mfeat", "fold": 9, "method": "GrootCV", "k": 70, "acc": 97.64285714285714, "bal": 97.64285714285714, "acc_recorded": 97.64285714285714}
+{"dataset": "mfeat", "fold": 9, "method": "Leshy", "k": 93, "acc": 97.60714285714285, "bal": 97.60714285714285, "acc_recorded": 97.60714285714285}
+{"dataset": "mfeat", "fold": 9, "method": "MVR knockoff", "k": 14, "acc": 94.89285714285714, "bal": 94.89285714285714, "acc_recorded": 94.89285714285714}
+{"dataset": "mfeat", "fold": 9, "method": "Powershap", "k": 57, "acc": 97.35714285714286, "bal": 97.35714285714286, "acc_recorded": 97.35714285714286}
+{"dataset": "mfeat", "fold": 9, "method": "RoMIT", "k": 62, "acc": 97.32142857142858, "bal": 97.32142857142858, "acc_recorded": 97.32142857142858}

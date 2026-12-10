@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+ozone,3,stabsel,1,54,2027,155.97720003128052,,"[""V42""]"

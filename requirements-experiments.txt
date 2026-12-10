@@ -1,0 +1,23 @@
+# Versions used for the revision experiments (Python 3.12).
+# powershap and knockpy are installed separately with --no-deps: powershap pins old packages,
+# knockpy requires jlc-choldate, which needs a C++ compiler on Windows and only speeds knockpy up.
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.18.1
+statsmodels==0.15.0
+numba==0.68.1
+llvmlite==0.50.0
+lightgbm==3.3.5
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+arfs==2.4.0
+boruta==0.4.3
+pyarrow==26.0.1
+openpyxl==3.1.5
+tqdm==4.70.1
+setuptools==69.5.1
+pytest==9.2.0
+cvxpy==1.9.3
+networkx==3.7

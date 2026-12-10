@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+cyron,6,FRFS,2,6,72,0.002683877944946289,,"[""Number_of_Warts"", ""Area""]"

@@ -1,0 +1,8 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,n_perm,mu,pvalues,Features
+parkinson,2,muF+R7,7,19,156,3.7790191173553467,"[999, 30, 30, 30, 74, 46, 30, 30, 30, 62, 54, 32, 30, 999, 999, 999, 999, 999, 999]","[0.021051, 0.000186, -0.000393, -0.000159, 0.00231, 0.001257, -0.000407, 0.000476, 0.001259, 0.001539, 0.002141, 0.000736, 0.000898, 0.008868, 0.009045, 0.007363, 0.011857, 0.008313, 0.006876]","[0.001, 0.43333, 0.46667, 0.43333, 0.13514, 0.21739, 0.5, 0.4, 0.36667, 0.16129, 0.18519, 0.3125, 0.36667, 0.004, 0.008, 0.006, 0.002, 0.001, 0.005]","[""MDVP:Fo(Hz)"", ""RPDE"", ""DFA"", ""spread1"", ""spread2"", ""D2"", ""PPE""]"
+parkinson,2,ANOVA,7,19,156,0.0009253025054931641,,,,"[""spread1"", ""PPE"", ""spread2"", ""MDVP:APQ"", ""MDVP:Jitter(Abs)"", ""MDVP:Shimmer(dB)"", ""Shimmer:APQ5""]"
+parkinson,2,MI,7,19,156,0.10169696807861328,,,,"[""PPE"", ""MDVP:Fo(Hz)"", ""spread1"", ""MDVP:APQ"", ""spread2"", ""MDVP:Jitter(Abs)"", ""MDVP:Flo(Hz)""]"
+parkinson,2,LASSO,7,19,156,0.005760669708251953,,,,"[""D2"", ""spread1"", ""MDVP:Shimmer(dB)"", ""HNR"", ""MDVP:Fo(Hz)"", ""MDVP:Flo(Hz)"", ""MDVP:Fhi(Hz)""]"
+parkinson,2,RF,7,19,156,0.1928701400756836,,,,"[""PPE"", ""MDVP:Fo(Hz)"", ""spread1"", ""Jitter:DDP"", ""spread2"", ""MDVP:Fhi(Hz)"", ""D2""]"
+parkinson,2,ReliefF,7,19,156,0.2972090244293213,,,,"[""spread1"", ""MDVP:Fo(Hz)"", ""PPE"", ""MDVP:Flo(Hz)"", ""Shimmer:APQ5"", ""MDVP:APQ"", ""MDVP:Shimmer(dB)""]"
+parkinson,2,mRMR,7,19,156,1.2072429656982422,,,,"[""spread1"", ""PPE"", ""spread2"", ""MDVP:Fo(Hz)"", ""MDVP:APQ"", ""MDVP:Flo(Hz)"", ""D2""]"

@@ -1,0 +1,2 @@
+AUC RoMIT 0.980 CASPER 0.515; RoMIT higher in 105 of 105 signal tasks, lower in 0; Wilcoxon p=5.83e-19
+FSR noise RoMIT 0.0100 CASPER 0.521

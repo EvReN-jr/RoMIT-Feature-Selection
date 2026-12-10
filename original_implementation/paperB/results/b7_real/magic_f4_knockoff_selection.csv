@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,4,knockoff,2,10,15216,14.024248600006104,,"[""fLength"", ""fAlpha""]"

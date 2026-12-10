@@ -1,0 +1,10 @@
+{'dataset': 'madelon', 'fold': 0, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.12794589224440098, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 1, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.1309349321603649, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 2, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.1271989425307604, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 3, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.1306334159675366, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 4, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.1256104934920137, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 5, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.13064317642892637, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 6, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.1275160909337903, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 7, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.12812458581182812, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 8, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.15067377688787512, 'n_over_098': 0}
+{'dataset': 'madelon', 'fold': 9, 'n': 2080, 'p': 500, 'kept': 490, 'perms': 489510, 'max_abs_rho': 0.13598344722600764, 'n_over_098': 0}

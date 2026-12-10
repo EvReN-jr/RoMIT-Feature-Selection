@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+mfeat,7,stabsel,1,180,1600,745.0096480846405,,"[""att132""]"

@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+diabet,10,Univariate-BH,9,10,354,0.0009381771087646484,,"[""age"", ""bmi"", ""bp"", ""s1"", ""s2"", ""s3"", ""s4"", ""s5"", ""s6""]"

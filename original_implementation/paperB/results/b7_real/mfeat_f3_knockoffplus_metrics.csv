@@ -1,0 +1,9 @@
+Dataset,Fold,Method,Kind,Classifier,K,ACCU,F1_S,AUC
+mfeat,3,knockoff+,own,GBC,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,GNB,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,LDA,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,LOGREG,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,RFC,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,SVC,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,XGBC,0,0.5,0.0,0.5
+mfeat,3,knockoff+,own,HYBRID,0,0.5,0.0,0.5

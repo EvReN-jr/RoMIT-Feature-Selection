@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+usps,10,NRS,0,245,7439,23.528390407562256,,[]

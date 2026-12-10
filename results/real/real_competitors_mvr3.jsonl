@@ -1,0 +1,11 @@
+{"dataset": "madelon", "fold": 5, "method": "MVR knockoff", "p": 490, "k": 2, "acc": 60.05494505494505, "time_select": 101.71416187286377, "error": null, "selected": [372, 465]}
+{"dataset": "madelon", "fold": 6, "method": "MVR knockoff", "p": 490, "k": 3, "acc": 59.23076923076923, "time_select": 70.24693322181702, "error": null, "selected": [317, 372, 465]}
+{"dataset": "madelon", "fold": 7, "method": "MVR knockoff", "p": 490, "k": 2, "acc": 59.917582417582416, "time_select": 80.07732129096985, "error": null, "selected": [372, 465]}
+{"dataset": "madelon", "fold": 8, "method": "MVR knockoff", "p": 490, "k": 2, "acc": 60.357142857142854, "time_select": 115.66088533401489, "error": null, "selected": [372, 465]}
+{"dataset": "madelon", "fold": 9, "method": "MVR knockoff", "p": 490, "k": 2, "acc": 61.07142857142858, "time_select": 97.06248378753662, "error": null, "selected": [372, 465]}
+{"dataset": "madeline", "fold": 6, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 58.985441310282084, "time_select": 52.10540819168091, "error": null, "selected": [51, 186]}
+{"dataset": "madeline", "fold": 7, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 61.624203821656046, "time_select": 60.52434182167053, "error": null, "selected": [51, 186]}
+{"dataset": "madeline", "fold": 8, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 59.554140127388536, "time_select": 74.18970894813538, "error": null, "selected": [51, 186]}
+{"dataset": "madeline", "fold": 9, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 62.0336669699727, "time_select": 52.81096005439758, "error": null, "selected": [51, 186]}
+{"dataset": "usps", "fold": 8, "method": "MVR knockoff", "p": 244, "k": 2, "acc": 72.4813647890571, "time_select": 167.334374666214, "error": null, "selected": [103, 137]}
+{"dataset": "usps", "fold": 9, "method": "MVR knockoff", "p": 245, "k": 5, "acc": 76.42357642357643, "time_select": 82.90096235275269, "error": null, "selected": [72, 102, 118, 121, 133]}

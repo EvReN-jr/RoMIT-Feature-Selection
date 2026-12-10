@@ -1,0 +1,4 @@
+{"dataset": "madeline", "fold": 2, "method": "MVR knockoff", "p": 250, "k": 1, "acc": 60.35031847133758, "time_select": 39.60747313499451, "error": null, "selected": [186]}
+{"dataset": "madeline", "fold": 3, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 64.55868971792539, "time_select": 32.87539315223694, "error": null, "selected": [51, 186]}
+{"dataset": "madeline", "fold": 4, "method": "MVR knockoff", "p": 250, "k": 1, "acc": 59.781619654231136, "time_select": 31.406156063079834, "error": null, "selected": [186]}
+{"dataset": "madeline", "fold": 5, "method": "MVR knockoff", "p": 250, "k": 2, "acc": 63.08007279344859, "time_select": 37.56379151344299, "error": null, "selected": [51, 186]}

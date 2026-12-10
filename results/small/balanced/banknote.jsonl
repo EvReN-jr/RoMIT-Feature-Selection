@@ -1,0 +1,80 @@
+{"dataset": "banknote", "fold": 0, "method": "ALL", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 0, "method": "Boruta", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 0, "method": "CASPER-t", "k": 3, "acc": 96.3116883116883, "bal": 96.2582847346589, "acc_recorded": 96.3116883116883}
+{"dataset": "banknote", "fold": 0, "method": "GrootCV", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 0, "method": "Leshy", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 0, "method": "MVR knockoff", "k": 3, "acc": 96.3116883116883, "bal": 96.2582847346589, "acc_recorded": 96.3116883116883}
+{"dataset": "banknote", "fold": 0, "method": "Powershap", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 0, "method": "RoMIT", "k": 4, "acc": 96.51948051948051, "bal": 96.44502609787085, "acc_recorded": 96.51948051948051}
+{"dataset": "banknote", "fold": 1, "method": "ALL", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "Boruta", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "CASPER-t", "k": 3, "acc": 96.62337662337663, "bal": 96.62143545942968, "acc_recorded": 96.62337662337663}
+{"dataset": "banknote", "fold": 1, "method": "GrootCV", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "Leshy", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "MVR knockoff", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "Powershap", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 1, "method": "RoMIT", "k": 4, "acc": 96.98701298701299, "bal": 96.9363701764859, "acc_recorded": 96.98701298701299}
+{"dataset": "banknote", "fold": 2, "method": "ALL", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 2, "method": "Boruta", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 2, "method": "CASPER-t", "k": 3, "acc": 96.61105318039624, "bal": 96.65660051768766, "acc_recorded": 96.61105318039624}
+{"dataset": "banknote", "fold": 2, "method": "GrootCV", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 2, "method": "Leshy", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 2, "method": "MVR knockoff", "k": 3, "acc": 96.61105318039624, "bal": 96.65660051768766, "acc_recorded": 96.61105318039624}
+{"dataset": "banknote", "fold": 2, "method": "Powershap", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 2, "method": "RoMIT", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 3, "method": "ALL", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 3, "method": "Boruta", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 3, "method": "CASPER-t", "k": 3, "acc": 96.19395203336809, "bal": 96.34999383705164, "acc_recorded": 96.19395203336809}
+{"dataset": "banknote", "fold": 3, "method": "GrootCV", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 3, "method": "Leshy", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 3, "method": "MVR knockoff", "k": 3, "acc": 96.19395203336809, "bal": 96.34999383705164, "acc_recorded": 96.19395203336809}
+{"dataset": "banknote", "fold": 3, "method": "Powershap", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 3, "method": "RoMIT", "k": 4, "acc": 96.24608967674662, "bal": 96.39698631825465, "acc_recorded": 96.24608967674662}
+{"dataset": "banknote", "fold": 4, "method": "ALL", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "Boruta", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "CASPER-t", "k": 3, "acc": 97.18456725755995, "bal": 97.13885122642674, "acc_recorded": 97.18456725755995}
+{"dataset": "banknote", "fold": 4, "method": "GrootCV", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "Leshy", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "MVR knockoff", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "Powershap", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 4, "method": "RoMIT", "k": 4, "acc": 97.34098018769551, "bal": 97.29138419820043, "acc_recorded": 97.34098018769551}
+{"dataset": "banknote", "fold": 5, "method": "ALL", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "Boruta", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "CASPER-t", "k": 3, "acc": 96.72727272727272, "bal": 96.66735546677687, "acc_recorded": 96.72727272727272}
+{"dataset": "banknote", "fold": 5, "method": "GrootCV", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "Leshy", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "MVR knockoff", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "Powershap", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 5, "method": "RoMIT", "k": 4, "acc": 96.93506493506493, "bal": 96.88968483568291, "acc_recorded": 96.93506493506493}
+{"dataset": "banknote", "fold": 6, "method": "ALL", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 6, "method": "Boruta", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 6, "method": "CASPER-t", "k": 3, "acc": 96.15584415584416, "bal": 96.11822871224993, "acc_recorded": 96.15584415584416}
+{"dataset": "banknote", "fold": 6, "method": "GrootCV", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 6, "method": "Leshy", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 6, "method": "MVR knockoff", "k": 3, "acc": 96.15584415584416, "bal": 96.11822871224993, "acc_recorded": 96.15584415584416}
+{"dataset": "banknote", "fold": 6, "method": "Powershap", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 6, "method": "RoMIT", "k": 4, "acc": 96.4155844155844, "bal": 96.37538075339424, "acc_recorded": 96.4155844155844}
+{"dataset": "banknote", "fold": 7, "method": "ALL", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "Boruta", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "CASPER-t", "k": 3, "acc": 96.55891553701773, "bal": 96.59805250831998, "acc_recorded": 96.55891553701773}
+{"dataset": "banknote", "fold": 7, "method": "GrootCV", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "Leshy", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "MVR knockoff", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "Powershap", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 7, "method": "RoMIT", "k": 4, "acc": 96.81960375391031, "bal": 96.85612597066438, "acc_recorded": 96.81960375391031}
+{"dataset": "banknote", "fold": 8, "method": "ALL", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "Boruta", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "CASPER-t", "k": 3, "acc": 96.40250260688215, "bal": 96.43396400838162, "acc_recorded": 96.40250260688215}
+{"dataset": "banknote", "fold": 8, "method": "GrootCV", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "Leshy", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "MVR knockoff", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "Powershap", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 8, "method": "RoMIT", "k": 4, "acc": 96.92387904066736, "bal": 96.93855540490571, "acc_recorded": 96.92387904066736}
+{"dataset": "banknote", "fold": 9, "method": "ALL", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "Boruta", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "CASPER-t", "k": 3, "acc": 96.61105318039624, "bal": 96.71437815851102, "acc_recorded": 96.61105318039624}
+{"dataset": "banknote", "fold": 9, "method": "GrootCV", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "Leshy", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "MVR knockoff", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "Powershap", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}
+{"dataset": "banknote", "fold": 9, "method": "RoMIT", "k": 4, "acc": 97.0281543274244, "bal": 97.07876247997042, "acc_recorded": 97.0281543274244}

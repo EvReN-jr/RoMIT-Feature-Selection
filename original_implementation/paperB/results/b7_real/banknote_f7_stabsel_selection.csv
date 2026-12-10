@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+banknote,7,stabsel,0,4,1097,3.0474026203155518,,[]

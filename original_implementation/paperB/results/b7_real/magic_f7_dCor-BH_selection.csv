@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,7,dCor-BH,8,10,15216,2.3180606365203857,,"[""fLength"", ""fWidth"", ""fSize"", ""fAsym"", ""fM3Long"", ""fM3Trans"", ""fAlpha"", ""fDist""]"

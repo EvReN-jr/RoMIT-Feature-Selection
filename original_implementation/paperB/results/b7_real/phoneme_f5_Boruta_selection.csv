@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+phoneme,5,Boruta,5,5,4324,2.2016232013702393,,"[""V1"", ""V2"", ""V3"", ""V4"", ""V5""]"

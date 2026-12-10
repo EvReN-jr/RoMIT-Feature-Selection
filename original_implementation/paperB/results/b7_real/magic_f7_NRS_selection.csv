@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,7,NRS,0,10,15216,1.5535013675689697,,[]

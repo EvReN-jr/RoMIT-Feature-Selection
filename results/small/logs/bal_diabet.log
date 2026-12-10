@@ -1,0 +1,80 @@
+diabet 0 ALL 81.70 (81.86) bal 77.46
+diabet 0 Boruta 82.66 (82.66) bal 78.15
+diabet 0 CASPER-t 83.47 (83.31) bal 79.17
+diabet 0 GrootCV 83.31 (83.31) bal 79.21
+diabet 0 Leshy 81.38 (81.38) bal 77.08
+diabet 0 MVR knockoff 78.65 (78.65) bal 72.88
+diabet 0 Powershap 83.31 (83.31) bal 79.21
+diabet 0 RoMIT 83.31 (83.31) bal 79.21
+diabet 1 ALL 74.96 (75.12) bal 71.72
+diabet 1 Boruta 75.44 (75.44) bal 72.96
+diabet 1 CASPER-t 76.57 (76.57) bal 73.17
+diabet 1 GrootCV 74.80 (74.80) bal 72.50
+diabet 1 Leshy 74.64 (74.80) bal 73.28
+diabet 1 MVR knockoff 76.89 (76.89) bal 74.45
+diabet 1 Powershap 76.89 (76.89) bal 74.45
+diabet 1 RoMIT 77.05 (77.05) bal 74.86
+diabet 2 ALL 76.30 (76.30) bal 69.78
+diabet 2 Boruta 75.81 (75.81) bal 70.87
+diabet 2 CASPER-t 77.27 (77.27) bal 71.27
+diabet 2 GrootCV 76.46 (76.46) bal 71.49
+diabet 2 Leshy 76.46 (76.46) bal 71.49
+diabet 2 MVR knockoff 76.46 (76.46) bal 71.49
+diabet 2 Powershap 74.68 (74.68) bal 68.15
+diabet 2 RoMIT 76.46 (76.46) bal 71.49
+diabet 3 ALL 81.82 (81.82) bal 79.60
+diabet 3 Boruta 81.98 (81.98) bal 79.56
+diabet 3 CASPER-t 81.82 (81.82) bal 78.80
+diabet 3 GrootCV 84.42 (84.42) bal 81.12
+diabet 3 Leshy 84.25 (84.25) bal 81.17
+diabet 3 MVR knockoff 84.25 (84.25) bal 81.17
+diabet 3 Powershap 84.42 (84.42) bal 81.12
+diabet 3 RoMIT 83.77 (83.77) bal 80.66
+diabet 4 ALL 66.23 (66.23) bal 64.29
+diabet 4 Boruta 68.02 (68.02) bal 65.73
+diabet 4 CASPER-t 68.18 (68.18) bal 65.11
+diabet 4 GrootCV 68.18 (68.18) bal 65.55
+diabet 4 Leshy 68.18 (68.18) bal 65.55
+diabet 4 MVR knockoff 69.97 (69.97) bal 66.98
+diabet 4 Powershap 70.13 (70.13) bal 65.77
+diabet 4 RoMIT 68.02 (68.02) bal 65.73
+diabet 5 ALL 73.84 (73.84) bal 71.51
+diabet 5 Boruta 74.96 (74.96) bal 73.37
+diabet 5 CASPER-t 74.48 (74.48) bal 73.77
+diabet 5 GrootCV 74.96 (74.96) bal 73.22
+diabet 5 Leshy 74.96 (74.96) bal 73.22
+diabet 5 MVR knockoff 78.33 (78.33) bal 75.64
+diabet 5 Powershap 74.48 (74.48) bal 73.17
+diabet 5 RoMIT 75.76 (75.76) bal 73.79
+diabet 6 ALL 82.66 (82.66) bal 78.90
+diabet 6 Boruta 79.94 (79.94) bal 76.04
+diabet 6 CASPER-t 82.83 (82.83) bal 78.41
+diabet 6 GrootCV 80.74 (80.74) bal 77.51
+diabet 6 Leshy 79.94 (79.94) bal 75.59
+diabet 6 MVR knockoff 80.74 (80.74) bal 77.51
+diabet 6 Powershap 80.74 (80.74) bal 75.87
+diabet 6 RoMIT 80.26 (80.26) bal 75.82
+diabet 7 ALL 76.30 (76.30) bal 70.42
+diabet 7 Boruta 77.76 (77.76) bal 72.25
+diabet 7 CASPER-t 77.76 (77.76) bal 71.93
+diabet 7 GrootCV 78.08 (78.08) bal 73.12
+diabet 7 Leshy 77.11 (77.11) bal 72.11
+diabet 7 MVR knockoff 77.11 (77.11) bal 72.11
+diabet 7 Powershap 77.11 (77.11) bal 72.11
+diabet 7 RoMIT 76.95 (76.95) bal 71.68
+diabet 8 ALL 73.05 (73.05) bal 69.39
+diabet 8 Boruta 74.84 (74.84) bal 71.14
+diabet 8 CASPER-t 75.49 (75.49) bal 72.39
+diabet 8 GrootCV 77.44 (77.44) bal 74.10
+diabet 8 Leshy 75.97 (75.97) bal 72.58
+diabet 8 MVR knockoff 76.30 (76.30) bal 73.13
+diabet 8 Powershap 76.95 (76.95) bal 73.43
+diabet 8 RoMIT 76.95 (76.95) bal 73.43
+diabet 9 ALL 75.49 (75.49) bal 70.82
+diabet 9 Boruta 75.97 (75.97) bal 70.43
+diabet 9 CASPER-t 76.14 (76.14) bal 71.58
+diabet 9 GrootCV 75.16 (75.16) bal 70.88
+diabet 9 Leshy 75.81 (75.81) bal 71.79
+diabet 9 MVR knockoff 74.68 (74.68) bal 69.79
+diabet 9 Powershap 75.81 (75.81) bal 71.79
+diabet 9 RoMIT 75.16 (75.16) bal 70.88

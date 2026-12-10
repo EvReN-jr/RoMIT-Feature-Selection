@@ -1,0 +1,9 @@
+Dataset,Fold,Method,Kind,Classifier,K,ACCU,F1_S,AUC
+hillvalley,5,dCor-BH,own,GBC,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,GNB,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,LDA,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,LOGREG,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,RFC,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,SVC,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,XGBC,0,0.5,0.0,0.5
+hillvalley,5,dCor-BH,own,HYBRID,0,0.5,0.0,0.5

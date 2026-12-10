@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+parkinson,3,Univariate-BH,19,19,156,0.0011496543884277344,,"[""MDVP:Fo(Hz)"", ""MDVP:Fhi(Hz)"", ""MDVP:Flo(Hz)"", ""MDVP:Jitter(%)"", ""MDVP:Jitter(Abs)"", ""MDVP:PPQ"", ""Jitter:DDP"", ""MDVP:Shimmer(dB)"", ""Shimmer:APQ5"", ""MDVP:APQ"", ""Shimmer:DDA"", ""NHR"", ""HNR"", ""RPDE"", ""DFA"", ""spread1"", ""spread2"", ""D2"", ""PPE""]"

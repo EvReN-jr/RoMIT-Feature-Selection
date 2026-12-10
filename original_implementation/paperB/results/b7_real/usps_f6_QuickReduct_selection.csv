@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+usps,6,QuickReduct,16,244,7438,68.14944314956665,,"[""double2"", ""double3"", ""double8"", ""double9"", ""double11"", ""double39"", ""double54"", ""double58"", ""double86"", ""double103"", ""double106"", ""double164"", ""double183"", ""double217"", ""double245"", ""double250""]"

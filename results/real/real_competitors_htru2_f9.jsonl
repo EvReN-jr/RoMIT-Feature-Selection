@@ -1,0 +1,5 @@
+{"dataset": "htru2", "fold": 9, "method": "ALL", "p": 7, "k": 7, "acc": 97.12609268351095, "time_select": 0.0, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6]}
+{"dataset": "htru2", "fold": 9, "method": "GrootCV", "p": 7, "k": 4, "acc": 97.10214345587355, "time_select": 39.19477295875549, "error": null, "selected": [0, 1, 2, 4]}
+{"dataset": "htru2", "fold": 9, "method": "Powershap", "p": 7, "k": 4, "acc": 97.10214345587355, "time_select": 26.499756574630737, "error": null, "selected": [0, 1, 2, 4]}
+{"dataset": "htru2", "fold": 9, "method": "Leshy", "p": 7, "k": 4, "acc": 97.10214345587355, "time_select": 29.0117027759552, "error": null, "selected": [0, 1, 2, 4]}
+{"dataset": "htru2", "fold": 9, "method": "Boruta", "p": 7, "k": 7, "acc": 97.12609268351095, "time_select": 4.3048317432403564, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6]}

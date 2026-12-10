@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+usps,1,NRS,11,242,7438,194.28389143943787,,"[""double9"", ""double24"", ""double27"", ""double61"", ""double69"", ""double104"", ""double138"", ""double148"", ""double182"", ""double184"", ""double250""]"

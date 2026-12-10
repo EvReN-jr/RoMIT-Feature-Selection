@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+sonarlike,60,200,0,2,R4,21.929714918136597,0,0,,0.0,0.0,0.0,0.0,[]

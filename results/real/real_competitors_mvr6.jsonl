@@ -1,0 +1,8 @@
+{"dataset": "mfeat", "fold": 2, "method": "MVR knockoff", "p": 180, "k": 0, "acc": 50.0, "time_select": 5.674788236618042, "error": null, "selected": []}
+{"dataset": "mfeat", "fold": 3, "method": "MVR knockoff", "p": 177, "k": 2, "acc": 66.67857142857143, "time_select": 5.497814416885376, "error": null, "selected": [5, 173]}
+{"dataset": "mfeat", "fold": 4, "method": "MVR knockoff", "p": 181, "k": 1, "acc": 69.07142857142857, "time_select": 5.4952685832977295, "error": null, "selected": [63]}
+{"dataset": "mfeat", "fold": 5, "method": "MVR knockoff", "p": 181, "k": 13, "acc": 94.92857142857142, "time_select": 5.508639097213745, "error": null, "selected": [11, 41, 42, 53, 64, 82, 84, 96, 112, 157, 163, 164, 171]}
+{"dataset": "mfeat", "fold": 6, "method": "MVR knockoff", "p": 180, "k": 1, "acc": 65.89285714285714, "time_select": 5.075068235397339, "error": null, "selected": [146]}
+{"dataset": "mfeat", "fold": 7, "method": "MVR knockoff", "p": 180, "k": 1, "acc": 54.46428571428571, "time_select": 5.3647027015686035, "error": null, "selected": [4]}
+{"dataset": "mfeat", "fold": 8, "method": "MVR knockoff", "p": 179, "k": 10, "acc": 97.03571428571428, "time_select": 4.8838958740234375, "error": null, "selected": [6, 43, 83, 111, 112, 114, 122, 136, 157, 175]}
+{"dataset": "mfeat", "fold": 9, "method": "MVR knockoff", "p": 182, "k": 14, "acc": 94.89285714285714, "time_select": 4.9217376708984375, "error": null, "selected": [8, 19, 42, 81, 82, 84, 96, 123, 157, 168, 170, 171, 172, 180]}

@@ -1,0 +1,80 @@
+{"dataset": "diabet", "fold": 0, "method": "ALL", "k": 10, "acc": 81.70144462279293, "bal": 77.45775729646697, "acc_recorded": 81.86195826645265}
+{"dataset": "diabet", "fold": 0, "method": "Boruta", "k": 6, "acc": 82.6645264847512, "bal": 78.14900153609831, "acc_recorded": 82.6645264847512}
+{"dataset": "diabet", "fold": 0, "method": "CASPER-t", "k": 6, "acc": 83.46709470304975, "bal": 79.17306707629287, "acc_recorded": 83.30658105939006}
+{"dataset": "diabet", "fold": 0, "method": "GrootCV", "k": 3, "acc": 83.30658105939006, "bal": 79.20720259429937, "acc_recorded": 83.30658105939006}
+{"dataset": "diabet", "fold": 0, "method": "Leshy", "k": 4, "acc": 81.38041733547351, "bal": 77.07799965864483, "acc_recorded": 81.38041733547351}
+{"dataset": "diabet", "fold": 0, "method": "MVR knockoff", "k": 2, "acc": 78.65168539325843, "bal": 72.87933094384708, "acc_recorded": 78.65168539325843}
+{"dataset": "diabet", "fold": 0, "method": "Powershap", "k": 3, "acc": 83.30658105939006, "bal": 79.20720259429937, "acc_recorded": 83.30658105939006}
+{"dataset": "diabet", "fold": 0, "method": "RoMIT", "k": 3, "acc": 83.30658105939006, "bal": 79.20720259429937, "acc_recorded": 83.30658105939006}
+{"dataset": "diabet", "fold": 1, "method": "ALL", "k": 10, "acc": 74.95987158908507, "bal": 71.72299027137737, "acc_recorded": 75.1203852327448}
+{"dataset": "diabet", "fold": 1, "method": "Boruta", "k": 5, "acc": 75.4414125200642, "bal": 72.96466973886328, "acc_recorded": 75.4414125200642}
+{"dataset": "diabet", "fold": 1, "method": "CASPER-t", "k": 5, "acc": 76.56500802568218, "bal": 73.17374978665302, "acc_recorded": 76.56500802568218}
+{"dataset": "diabet", "fold": 1, "method": "GrootCV", "k": 4, "acc": 74.79935794542537, "bal": 72.50384024577572, "acc_recorded": 74.79935794542537}
+{"dataset": "diabet", "fold": 1, "method": "Leshy", "k": 3, "acc": 74.63884430176564, "bal": 73.2846902201741, "acc_recorded": 74.79935794542536}
+{"dataset": "diabet", "fold": 1, "method": "MVR knockoff", "k": 2, "acc": 76.88603531300161, "bal": 74.44956477214542, "acc_recorded": 76.88603531300161}
+{"dataset": "diabet", "fold": 1, "method": "Powershap", "k": 2, "acc": 76.88603531300161, "bal": 74.44956477214542, "acc_recorded": 76.88603531300161}
+{"dataset": "diabet", "fold": 1, "method": "RoMIT", "k": 4, "acc": 77.04654895666131, "bal": 74.86345792797407, "acc_recorded": 77.04654895666131}
+{"dataset": "diabet", "fold": 2, "method": "ALL", "k": 10, "acc": 76.2987012987013, "bal": 69.78021978021978, "acc_recorded": 76.2987012987013}
+{"dataset": "diabet", "fold": 2, "method": "Boruta", "k": 6, "acc": 75.81168831168831, "bal": 70.87025877348458, "acc_recorded": 75.81168831168831}
+{"dataset": "diabet", "fold": 2, "method": "CASPER-t", "k": 7, "acc": 77.27272727272727, "bal": 71.26905352711803, "acc_recorded": 77.27272727272727}
+{"dataset": "diabet", "fold": 2, "method": "GrootCV", "k": 3, "acc": 76.46103896103897, "bal": 71.49060616802552, "acc_recorded": 76.46103896103897}
+{"dataset": "diabet", "fold": 2, "method": "Leshy", "k": 3, "acc": 76.46103896103897, "bal": 71.49060616802552, "acc_recorded": 76.46103896103897}
+{"dataset": "diabet", "fold": 2, "method": "MVR knockoff", "k": 3, "acc": 76.46103896103897, "bal": 71.49060616802552, "acc_recorded": 76.46103896103897}
+{"dataset": "diabet", "fold": 2, "method": "Powershap", "k": 2, "acc": 74.67532467532469, "bal": 68.14959234314074, "acc_recorded": 74.67532467532469}
+{"dataset": "diabet", "fold": 2, "method": "RoMIT", "k": 3, "acc": 76.46103896103897, "bal": 71.49060616802552, "acc_recorded": 76.46103896103897}
+{"dataset": "diabet", "fold": 3, "method": "ALL", "k": 10, "acc": 81.81818181818181, "bal": 79.59943282523926, "acc_recorded": 81.81818181818181}
+{"dataset": "diabet", "fold": 3, "method": "Boruta", "k": 7, "acc": 81.98051948051948, "bal": 79.55512229705778, "acc_recorded": 81.98051948051948}
+{"dataset": "diabet", "fold": 3, "method": "CASPER-t", "k": 7, "acc": 81.81818181818181, "bal": 78.80184331797236, "acc_recorded": 81.81818181818181}
+{"dataset": "diabet", "fold": 3, "method": "GrootCV", "k": 3, "acc": 84.41558441558442, "bal": 81.12371499468274, "acc_recorded": 84.41558441558442}
+{"dataset": "diabet", "fold": 3, "method": "Leshy", "k": 4, "acc": 84.25324675324676, "bal": 81.16802552286423, "acc_recorded": 84.25324675324676}
+{"dataset": "diabet", "fold": 3, "method": "MVR knockoff", "k": 4, "acc": 84.25324675324676, "bal": 81.16802552286423, "acc_recorded": 84.25324675324676}
+{"dataset": "diabet", "fold": 3, "method": "Powershap", "k": 3, "acc": 84.41558441558442, "bal": 81.12371499468274, "acc_recorded": 84.41558441558442}
+{"dataset": "diabet", "fold": 3, "method": "RoMIT", "k": 4, "acc": 83.76623376623377, "bal": 80.66288550159516, "acc_recorded": 83.76623376623377}
+{"dataset": "diabet", "fold": 4, "method": "ALL", "k": 10, "acc": 66.23376623376623, "bal": 64.29005117529708, "acc_recorded": 66.23376623376623}
+{"dataset": "diabet", "fold": 4, "method": "Boruta", "k": 6, "acc": 68.01948051948052, "bal": 65.72556162720097, "acc_recorded": 68.01948051948052}
+{"dataset": "diabet", "fold": 4, "method": "CASPER-t", "k": 5, "acc": 68.18181818181817, "bal": 65.10538641686182, "acc_recorded": 68.18181818181817}
+{"dataset": "diabet", "fold": 4, "method": "GrootCV", "k": 4, "acc": 68.18181818181817, "bal": 65.54774915430653, "acc_recorded": 68.18181818181817}
+{"dataset": "diabet", "fold": 4, "method": "Leshy", "k": 4, "acc": 68.18181818181817, "bal": 65.54774915430653, "acc_recorded": 68.18181818181817}
+{"dataset": "diabet", "fold": 4, "method": "MVR knockoff", "k": 3, "acc": 69.96753246753248, "bal": 66.98325960621042, "acc_recorded": 69.96753246753248}
+{"dataset": "diabet", "fold": 4, "method": "Powershap", "k": 3, "acc": 70.12987012987014, "bal": 65.77326741261167, "acc_recorded": 70.12987012987014}
+{"dataset": "diabet", "fold": 4, "method": "RoMIT", "k": 6, "acc": 68.01948051948052, "bal": 65.72556162720097, "acc_recorded": 68.01948051948052}
+{"dataset": "diabet", "fold": 5, "method": "ALL", "k": 10, "acc": 73.83627608346708, "bal": 71.51391022358766, "acc_recorded": 73.83627608346708}
+{"dataset": "diabet", "fold": 5, "method": "Boruta", "k": 6, "acc": 74.95987158908507, "bal": 73.36576207543949, "acc_recorded": 74.95987158908507}
+{"dataset": "diabet", "fold": 5, "method": "CASPER-t", "k": 7, "acc": 74.47833065810595, "bal": 73.7668544120157, "acc_recorded": 74.47833065810595}
+{"dataset": "diabet", "fold": 5, "method": "GrootCV", "k": 4, "acc": 74.95987158908507, "bal": 73.21641918416113, "acc_recorded": 74.95987158908507}
+{"dataset": "diabet", "fold": 5, "method": "Leshy", "k": 4, "acc": 74.95987158908507, "bal": 73.21641918416113, "acc_recorded": 74.95987158908507}
+{"dataset": "diabet", "fold": 5, "method": "MVR knockoff", "k": 3, "acc": 78.330658105939, "bal": 75.6357740228708, "acc_recorded": 78.330658105939}
+{"dataset": "diabet", "fold": 5, "method": "Powershap", "k": 3, "acc": 74.47833065810595, "bal": 73.1694828469022, "acc_recorded": 74.47833065810595}
+{"dataset": "diabet", "fold": 5, "method": "RoMIT", "k": 5, "acc": 75.76243980738361, "bal": 73.79245605052056, "acc_recorded": 75.76243980738361}
+{"dataset": "diabet", "fold": 6, "method": "ALL", "k": 10, "acc": 82.6645264847512, "bal": 78.89571599249018, "acc_recorded": 82.6645264847512}
+{"dataset": "diabet", "fold": 6, "method": "Boruta", "k": 6, "acc": 79.93579454253612, "bal": 76.04113329919781, "acc_recorded": 79.93579454253612}
+{"dataset": "diabet", "fold": 6, "method": "CASPER-t", "k": 6, "acc": 82.8250401284109, "bal": 78.41355180064858, "acc_recorded": 82.8250401284109}
+{"dataset": "diabet", "fold": 6, "method": "GrootCV", "k": 3, "acc": 80.73836276083468, "bal": 77.5132275132275, "acc_recorded": 80.73836276083468}
+{"dataset": "diabet", "fold": 6, "method": "Leshy", "k": 3, "acc": 79.93579454253613, "bal": 75.5931046253627, "acc_recorded": 79.93579454253613}
+{"dataset": "diabet", "fold": 6, "method": "MVR knockoff", "k": 3, "acc": 80.73836276083468, "bal": 77.5132275132275, "acc_recorded": 80.73836276083468}
+{"dataset": "diabet", "fold": 6, "method": "Powershap", "k": 2, "acc": 80.73836276083468, "bal": 75.87045570916537, "acc_recorded": 80.73836276083468}
+{"dataset": "diabet", "fold": 6, "method": "RoMIT", "k": 5, "acc": 80.25682182985554, "bal": 75.82351937190646, "acc_recorded": 80.25682182985554}
+{"dataset": "diabet", "fold": 7, "method": "ALL", "k": 10, "acc": 76.2987012987013, "bal": 70.41829138603333, "acc_recorded": 76.2987012987013}
+{"dataset": "diabet", "fold": 7, "method": "Boruta", "k": 6, "acc": 77.75974025974025, "bal": 72.25274725274727, "acc_recorded": 77.75974025974025}
+{"dataset": "diabet", "fold": 7, "method": "CASPER-t", "k": 7, "acc": 77.75974025974025, "bal": 71.93371144984049, "acc_recorded": 77.75974025974025}
+{"dataset": "diabet", "fold": 7, "method": "GrootCV", "k": 3, "acc": 78.08441558441558, "bal": 73.12123360510458, "acc_recorded": 78.08441558441558}
+{"dataset": "diabet", "fold": 7, "method": "Leshy", "k": 2, "acc": 77.11038961038962, "bal": 72.11095356256648, "acc_recorded": 77.11038961038962}
+{"dataset": "diabet", "fold": 7, "method": "MVR knockoff", "k": 2, "acc": 77.11038961038962, "bal": 72.11095356256648, "acc_recorded": 77.11038961038962}
+{"dataset": "diabet", "fold": 7, "method": "Powershap", "k": 2, "acc": 77.11038961038962, "bal": 72.11095356256648, "acc_recorded": 77.11038961038962}
+{"dataset": "diabet", "fold": 7, "method": "RoMIT", "k": 5, "acc": 76.94805194805194, "bal": 71.67671038638781, "acc_recorded": 76.94805194805194}
+{"dataset": "diabet", "fold": 8, "method": "ALL", "k": 10, "acc": 73.05194805194806, "bal": 69.39028713222261, "acc_recorded": 73.05194805194806}
+{"dataset": "diabet", "fold": 8, "method": "Boruta", "k": 7, "acc": 74.83766233766234, "bal": 71.13612194257357, "acc_recorded": 74.83766233766234}
+{"dataset": "diabet", "fold": 8, "method": "CASPER-t", "k": 7, "acc": 75.48701298701299, "bal": 72.39454094292803, "acc_recorded": 75.48701298701299}
+{"dataset": "diabet", "fold": 8, "method": "GrootCV", "k": 4, "acc": 77.43506493506493, "bal": 74.09606522509748, "acc_recorded": 77.43506493506493}
+{"dataset": "diabet", "fold": 8, "method": "Leshy", "k": 5, "acc": 75.97402597402598, "bal": 72.58064516129032, "acc_recorded": 75.97402597402598}
+{"dataset": "diabet", "fold": 8, "method": "MVR knockoff", "k": 5, "acc": 76.2987012987013, "bal": 73.13009571074086, "acc_recorded": 76.2987012987013}
+{"dataset": "diabet", "fold": 8, "method": "Powershap", "k": 3, "acc": 76.94805194805194, "bal": 73.43140730237504, "acc_recorded": 76.94805194805194}
+{"dataset": "diabet", "fold": 8, "method": "RoMIT", "k": 3, "acc": 76.94805194805194, "bal": 73.43140730237504, "acc_recorded": 76.94805194805194}
+{"dataset": "diabet", "fold": 9, "method": "ALL", "k": 10, "acc": 75.48701298701299, "bal": 70.81706999739787, "acc_recorded": 75.48701298701299}
+{"dataset": "diabet", "fold": 9, "method": "Boruta", "k": 7, "acc": 75.97402597402598, "bal": 70.43108682452946, "acc_recorded": 75.97402597402598}
+{"dataset": "diabet", "fold": 9, "method": "CASPER-t", "k": 7, "acc": 76.13636363636364, "bal": 71.58036256396912, "acc_recorded": 76.13636363636364}
+{"dataset": "diabet", "fold": 9, "method": "GrootCV", "k": 4, "acc": 75.16233766233766, "bal": 70.87778645155694, "acc_recorded": 75.16233766233766}
+{"dataset": "diabet", "fold": 9, "method": "Leshy", "k": 3, "acc": 75.81168831168831, "bal": 71.78853326394311, "acc_recorded": 75.81168831168831}
+{"dataset": "diabet", "fold": 9, "method": "MVR knockoff", "k": 4, "acc": 74.67532467532466, "bal": 69.78922716627635, "acc_recorded": 74.67532467532466}
+{"dataset": "diabet", "fold": 9, "method": "Powershap", "k": 3, "acc": 75.81168831168831, "bal": 71.78853326394311, "acc_recorded": 75.81168831168831}
+{"dataset": "diabet", "fold": 9, "method": "RoMIT", "k": 4, "acc": 75.16233766233766, "bal": 70.87778645155694, "acc_recorded": 75.16233766233766}

@@ -1,0 +1,80 @@
+{"dataset": "hillvalley", "fold": 0, "method": "ALL", "k": 1, "acc": 51.087595532039984, "bal": 51.053380300772254, "acc_recorded": 51.087595532039984}
+{"dataset": "hillvalley", "fold": 0, "method": "Boruta", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 0, "method": "CASPER-t", "k": 1, "acc": 51.087595532039984, "bal": 51.053380300772254, "acc_recorded": 51.087595532039984}
+{"dataset": "hillvalley", "fold": 0, "method": "GrootCV", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 0, "method": "Leshy", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 0, "method": "MVR knockoff", "k": 1, "acc": 51.087595532039984, "bal": 51.053380300772254, "acc_recorded": 51.087595532039984}
+{"dataset": "hillvalley", "fold": 0, "method": "Powershap", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 0, "method": "RoMIT", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 1, "method": "ALL", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "Boruta", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "CASPER-t", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "GrootCV", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "Leshy", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "MVR knockoff", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 1, "method": "Powershap", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 1, "method": "RoMIT", "k": 1, "acc": 46.38447971781305, "bal": 46.42228114657325, "acc_recorded": 46.38447971781305}
+{"dataset": "hillvalley", "fold": 2, "method": "ALL", "k": 1, "acc": 48.760330578512395, "bal": 48.760330578512395, "acc_recorded": 48.760330578512395}
+{"dataset": "hillvalley", "fold": 2, "method": "Boruta", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 2, "method": "CASPER-t", "k": 1, "acc": 48.760330578512395, "bal": 48.760330578512395, "acc_recorded": 48.760330578512395}
+{"dataset": "hillvalley", "fold": 2, "method": "GrootCV", "k": 1, "acc": 48.760330578512395, "bal": 48.760330578512395, "acc_recorded": 48.760330578512395}
+{"dataset": "hillvalley", "fold": 2, "method": "Leshy", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 2, "method": "MVR knockoff", "k": 1, "acc": 48.760330578512395, "bal": 48.760330578512395, "acc_recorded": 48.760330578512395}
+{"dataset": "hillvalley", "fold": 2, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 2, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 3, "method": "ALL", "k": 1, "acc": 50.88547815820543, "bal": 50.88547815820543, "acc_recorded": 50.88547815820543}
+{"dataset": "hillvalley", "fold": 3, "method": "Boruta", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 3, "method": "CASPER-t", "k": 1, "acc": 50.88547815820543, "bal": 50.88547815820543, "acc_recorded": 50.88547815820543}
+{"dataset": "hillvalley", "fold": 3, "method": "GrootCV", "k": 1, "acc": 50.88547815820543, "bal": 50.88547815820543, "acc_recorded": 50.88547815820543}
+{"dataset": "hillvalley", "fold": 3, "method": "Leshy", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 3, "method": "MVR knockoff", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 3, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 3, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 4, "method": "ALL", "k": 1, "acc": 51.12160566706022, "bal": 51.12160566706021, "acc_recorded": 51.12160566706022}
+{"dataset": "hillvalley", "fold": 4, "method": "Boruta", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 4, "method": "CASPER-t", "k": 1, "acc": 51.12160566706022, "bal": 51.12160566706021, "acc_recorded": 51.12160566706022}
+{"dataset": "hillvalley", "fold": 4, "method": "GrootCV", "k": 1, "acc": 51.12160566706022, "bal": 51.12160566706021, "acc_recorded": 51.12160566706022}
+{"dataset": "hillvalley", "fold": 4, "method": "Leshy", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 4, "method": "MVR knockoff", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 4, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 4, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 5, "method": "ALL", "k": 1, "acc": 52.910052910052904, "bal": 52.88094915516673, "acc_recorded": 52.910052910052904}
+{"dataset": "hillvalley", "fold": 5, "method": "Boruta", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 5, "method": "CASPER-t", "k": 1, "acc": 52.910052910052904, "bal": 52.88094915516673, "acc_recorded": 52.910052910052904}
+{"dataset": "hillvalley", "fold": 5, "method": "GrootCV", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 5, "method": "Leshy", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 5, "method": "MVR knockoff", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 5, "method": "Powershap", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 5, "method": "RoMIT", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 6, "method": "ALL", "k": 1, "acc": 48.32451499118166, "bal": 48.368397623241144, "acc_recorded": 48.32451499118166}
+{"dataset": "hillvalley", "fold": 6, "method": "Boruta", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 6, "method": "CASPER-t", "k": 1, "acc": 48.32451499118166, "bal": 48.368397623241144, "acc_recorded": 48.32451499118166}
+{"dataset": "hillvalley", "fold": 6, "method": "GrootCV", "k": 1, "acc": 48.32451499118166, "bal": 48.368397623241144, "acc_recorded": 48.32451499118166}
+{"dataset": "hillvalley", "fold": 6, "method": "Leshy", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 6, "method": "MVR knockoff", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 6, "method": "Powershap", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 6, "method": "RoMIT", "k": 0, "acc": 49.794238683127574, "bal": 50.0, "acc_recorded": 49.794238683127574}
+{"dataset": "hillvalley", "fold": 7, "method": "ALL", "k": 1, "acc": 50.59031877213697, "bal": 50.59031877213697, "acc_recorded": 50.59031877213697}
+{"dataset": "hillvalley", "fold": 7, "method": "Boruta", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 7, "method": "CASPER-t", "k": 1, "acc": 50.59031877213697, "bal": 50.59031877213697, "acc_recorded": 50.59031877213697}
+{"dataset": "hillvalley", "fold": 7, "method": "GrootCV", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 7, "method": "Leshy", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 7, "method": "MVR knockoff", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 7, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 7, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 8, "method": "ALL", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "Boruta", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "CASPER-t", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "GrootCV", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "Leshy", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "MVR knockoff", "k": 1, "acc": 47.402597402597415, "bal": 47.40259740259741, "acc_recorded": 47.402597402597415}
+{"dataset": "hillvalley", "fold": 8, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 8, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 9, "method": "ALL", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "Boruta", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "CASPER-t", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "GrootCV", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "Leshy", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "MVR knockoff", "k": 1, "acc": 43.44746162927981, "bal": 43.44746162927981, "acc_recorded": 43.44746162927981}
+{"dataset": "hillvalley", "fold": 9, "method": "Powershap", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}
+{"dataset": "hillvalley", "fold": 9, "method": "RoMIT", "k": 0, "acc": 50.0, "bal": 50.0, "acc_recorded": 50.0}

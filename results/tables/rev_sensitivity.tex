@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Sensitivity of \Meth{} to the stopping parameter $h$, the level $q$ and the scale set $S$ on the second synthetic test set (re-implementation, seeds 200 to 204). FWER is the share of noise-only tasks with any selection. FDP$_\perp$ counts only selected features independent of everything else as false. Default: $h=10$, $q=0.10$, $S=\{0.02,0.05,0.10,0.20,0.30\}$.}\label{tab:revsens}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Setting & FSR & FWER & FDP & FDP$_\perp$ & F1\\
+\midrule
+$h=5$, $q=0.05$ & 0.000 & 0.000 & 0.078 & 0.019 & 0.784\\
+$h=5$, $q=0.10$ & 0.011 & 0.133 & 0.126 & 0.064 & 0.787\\
+$h=5$, $q=0.20$ & 0.036 & 0.200 & 0.201 & 0.136 & 0.771\\
+$h=10$, $q=0.05$ & 0.000 & 0.000 & 0.079 & 0.021 & 0.783\\
+$h=10$, $q=0.10$ & 0.010 & 0.133 & 0.130 & 0.069 & 0.785\\
+$h=10$, $q=0.10$ (BY) & 0.000 & 0.000 & 0.054 & 0.008 & 0.556\\
+$h=10$, $q=0.20$ & 0.034 & 0.200 & 0.197 & 0.133 & 0.776\\
+$h=20$, $q=0.05$ & 0.000 & 0.000 & 0.079 & 0.021 & 0.784\\
+$h=20$, $q=0.10$ & 0.010 & 0.133 & 0.132 & 0.069 & 0.784\\
+$h=20$, $q=0.20$ & 0.039 & 0.200 & 0.206 & 0.140 & 0.768\\
+$S=\{0.02,0.05,0.10\}$ [135 tasks] & 0.012 & 0.067 & 0.101 & 0.052 & 0.794\\
+\quad default on the same tasks & 0.010 & 0.133 & 0.130 & 0.069 & 0.785\\
+$S=\{0.10,0.20,0.30\}$ [135 tasks] & 0.012 & 0.133 & 0.141 & 0.069 & 0.747\\
+\quad default on the same tasks & 0.010 & 0.133 & 0.130 & 0.069 & 0.785\\
+\bottomrule
+\end{tabular}
+\end{table}

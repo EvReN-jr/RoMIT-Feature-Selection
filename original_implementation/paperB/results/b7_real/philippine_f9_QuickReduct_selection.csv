@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+philippine,9,QuickReduct,12,243,4666,61.80383348464966,,"[""V1"", ""V2"", ""V3"", ""V46"", ""V48"", ""V51"", ""V101"", ""V110"", ""V171"", ""V181"", ""V194"", ""V285""]"

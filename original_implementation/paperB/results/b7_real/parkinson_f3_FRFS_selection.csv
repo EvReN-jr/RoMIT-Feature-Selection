@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+parkinson,3,FRFS,2,19,156,0.014087438583374023,,"[""MDVP:Shimmer(dB)"", ""RPDE""]"

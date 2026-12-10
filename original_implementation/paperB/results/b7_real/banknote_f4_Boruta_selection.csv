@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+banknote,4,Boruta,4,4,1098,1.0318570137023926,,"[""V1"", ""V2"", ""V3"", ""V4""]"

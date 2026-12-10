@@ -1,0 +1,2 @@
+scenario,config,rep,p,m0,R,V,FDP,any_false,TP,n_signal,seconds
+partial,multiclass_100_600,78,100,95,31,26,0.8387096774193549,1,5,5,288.9705972671509

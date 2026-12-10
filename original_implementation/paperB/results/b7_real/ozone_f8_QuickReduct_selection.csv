@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+ozone,8,QuickReduct,14,54,2027,8.806093454360962,,"[""V8"", ""V14"", ""V16"", ""V19"", ""V21"", ""V38"", ""V55"", ""V56"", ""V59"", ""V64"", ""V65"", ""V66"", ""V70"", ""V71""]"

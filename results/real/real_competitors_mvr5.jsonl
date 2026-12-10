@@ -1,0 +1,8 @@
+{"dataset": "philippine", "fold": 2, "method": "MVR knockoff", "p": 244, "k": 5, "acc": 73.9034550355305, "time_select": 99.67927241325378, "error": null, "selected": [1, 31, 78, 80, 135]}
+{"dataset": "philippine", "fold": 3, "method": "MVR knockoff", "p": 243, "k": 10, "acc": 71.9431511884342, "time_select": 123.82399535179138, "error": null, "selected": [1, 31, 45, 62, 79, 103, 108, 134, 176, 194]}
+{"dataset": "philippine", "fold": 4, "method": "MVR knockoff", "p": 243, "k": 12, "acc": 71.93089928938986, "time_select": 120.79035377502441, "error": null, "selected": [1, 31, 39, 45, 61, 62, 64, 79, 103, 134, 158, 194]}
+{"dataset": "philippine", "fold": 5, "method": "MVR knockoff", "p": 243, "k": 2, "acc": 70.44925939527484, "time_select": 121.42128944396973, "error": null, "selected": [79, 133]}
+{"dataset": "philippine", "fold": 6, "method": "MVR knockoff", "p": 243, "k": 11, "acc": 71.47753703023626, "time_select": 120.74523997306824, "error": null, "selected": [9, 29, 33, 38, 44, 61, 63, 78, 102, 107, 133]}
+{"dataset": "philippine", "fold": 7, "method": "MVR knockoff", "p": 243, "k": 1, "acc": 72.33521195785347, "time_select": 73.28671669960022, "error": null, "selected": [80]}
+{"dataset": "philippine", "fold": 8, "method": "MVR knockoff", "p": 243, "k": 5, "acc": 72.21269296740995, "time_select": 71.0330708026886, "error": null, "selected": [45, 64, 79, 103, 108]}
+{"dataset": "philippine", "fold": 9, "method": "MVR knockoff", "p": 243, "k": 3, "acc": 71.47757902474882, "time_select": 66.45923256874084, "error": null, "selected": [34, 45, 79]}

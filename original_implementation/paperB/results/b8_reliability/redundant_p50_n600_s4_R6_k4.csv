@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+redundant,50,600,4,4,R6,9.731385469436646,0,0,,0.0,0.0,0.0,0.0,[]

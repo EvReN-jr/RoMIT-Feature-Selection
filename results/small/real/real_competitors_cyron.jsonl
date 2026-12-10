@@ -1,0 +1,20 @@
+{"dataset": "cyron", "fold": 0, "method": "Boruta-100", "p": 6, "k": 3, "acc": 88.09523809523809, "time_select": 8.632142305374146, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 0, "method": "Boruta-100-full", "p": 6, "k": 2, "acc": 91.26984126984127, "time_select": 5.763700723648071, "error": null, "selected": [1, 2]}
+{"dataset": "cyron", "fold": 1, "method": "Boruta-100", "p": 6, "k": 3, "acc": 87.30158730158729, "time_select": 11.585893869400024, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 1, "method": "Boruta-100-full", "p": 6, "k": 2, "acc": 81.74603174603175, "time_select": 5.412261962890625, "error": null, "selected": [1, 2]}
+{"dataset": "cyron", "fold": 2, "method": "Boruta-100", "p": 6, "k": 3, "acc": 86.50793650793653, "time_select": 1.6715946197509766, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 2, "method": "Boruta-100-full", "p": 6, "k": 3, "acc": 86.50793650793653, "time_select": 1.4730041027069092, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 3, "method": "Boruta-100", "p": 6, "k": 3, "acc": 83.33333333333333, "time_select": 7.325014352798462, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 3, "method": "Boruta-100-full", "p": 6, "k": 3, "acc": 83.33333333333333, "time_select": 0.8900136947631836, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 4, "method": "Boruta-100", "p": 6, "k": 3, "acc": 84.92063492063491, "time_select": 12.827767848968506, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 4, "method": "Boruta-100-full", "p": 6, "k": 2, "acc": 82.53968253968253, "time_select": 5.650486469268799, "error": null, "selected": [1, 2]}
+{"dataset": "cyron", "fold": 5, "method": "Boruta-100", "p": 6, "k": 3, "acc": 84.12698412698413, "time_select": 12.090593576431274, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 5, "method": "Boruta-100-full", "p": 6, "k": 3, "acc": 84.12698412698413, "time_select": 5.003644227981567, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 6, "method": "Boruta-100", "p": 6, "k": 3, "acc": 84.92063492063491, "time_select": 6.3736348152160645, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 6, "method": "Boruta-100-full", "p": 6, "k": 3, "acc": 84.92063492063491, "time_select": 6.530806064605713, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 7, "method": "Boruta-100", "p": 6, "k": 3, "acc": 93.65079365079364, "time_select": 13.025911569595337, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 7, "method": "Boruta-100-full", "p": 6, "k": 3, "acc": 93.65079365079364, "time_select": 7.5917065143585205, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 8, "method": "Boruta-100", "p": 6, "k": 2, "acc": 76.19047619047619, "time_select": 11.775890827178955, "error": null, "selected": [1, 2]}
+{"dataset": "cyron", "fold": 8, "method": "Boruta-100-full", "p": 6, "k": 2, "acc": 76.19047619047619, "time_select": 6.284939527511597, "error": null, "selected": [1, 2]}
+{"dataset": "cyron", "fold": 9, "method": "Boruta-100", "p": 6, "k": 3, "acc": 92.85714285714286, "time_select": 7.444933891296387, "error": null, "selected": [1, 2, 4]}
+{"dataset": "cyron", "fold": 9, "method": "Boruta-100-full", "p": 6, "k": 2, "acc": 88.8888888888889, "time_select": 5.750425100326538, "error": null, "selected": [1, 2]}

@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Subset-producing selectors on the five binary datasets with more than 180 features. Mean subset size / mean accuracy (\%) of the seven classifiers over the ten outer folds; ALL uses every feature. The most accurate selector of each row is in bold. All selectors, \Meth{} included, ran in this pipeline.}\label{tab:realhd}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Dataset & ALL & \Meth{} & \textsc{CASPER-t} & Powershap & GrootCV & Leshy & MVR knockoff\\
+\midrule
+MFeat & 97.4 & 67.2 / 97.3 & 90.7 / 93.8 & 41.3 / 97.4 & \textbf{59.4 / 97.5} & \textbf{87.9 / 97.5} & 4.9 / 77.1\\
+USPS & 93.9 & 84.8 / 94.3 & 145.0 / 93.5 & \textbf{68.4 / 94.7} & \textbf{82.8 / 94.8} & 125.5 / 94.6 & 8.9 / 78.4\\
+Madeline & 65.6 & 10.5 / 75.6 & 148.1 / 60.5 & 17.0 / 73.4 & \textbf{9.4 / 75.8} & 23.9 / 71.8 & 1.8 / 61.0\\
+Philippine & 72.5 & 41.6 / 73.7 & 149.5 / 72.1 & 24.7 / 73.3 & \textbf{9.0 / 74.3} & 31.8 / 73.5 & 5.4 / 71.9\\
+Madelon & 63.5 & \textbf{8.4 / 74.8} & 304.6 / 61.1 & 22.8 / 70.5 & 9.3 / 74.7 & 40.0 / 68.3 & 2.1 / 60.2\\
+\midrule
+Mean & 78.6 & 42.5 / 83.1 & 167.6 / 76.2 & 34.8 / 81.9 & 34.0 / 83.4 & 61.8 / 81.1 & 4.6 / 69.7\\
+\bottomrule
+\end{tabular}
+\end{table*}

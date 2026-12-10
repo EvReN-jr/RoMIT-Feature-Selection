@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,7,FRFS,3,26,455,0.32191038131713867,,"[""mean texture"", ""texture error"", ""worst concave points""]"

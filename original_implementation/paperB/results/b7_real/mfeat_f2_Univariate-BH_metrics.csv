@@ -1,0 +1,9 @@
+Dataset,Fold,Method,Kind,Classifier,K,ACCU,F1_S,AUC
+mfeat,2,Univariate-BH,own,GBC,172,0.985,0.9850746268656716,0.997575
+mfeat,2,Univariate-BH,own,GNB,172,0.8975,0.8967254408060453,0.9630124999999998
+mfeat,2,Univariate-BH,own,LDA,172,0.98,0.98,0.998225
+mfeat,2,Univariate-BH,own,LOGREG,172,0.975,0.9748743718592965,0.997825
+mfeat,2,Univariate-BH,own,RFC,172,0.9825,0.9825436408977556,0.998375
+mfeat,2,Univariate-BH,own,SVC,172,0.985,0.985,0.9997
+mfeat,2,Univariate-BH,own,XGBC,172,0.985,0.985,0.998925
+mfeat,2,Univariate-BH,own,HYBRID,172,0.985,0.985,0.99665

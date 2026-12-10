@@ -1,0 +1,5 @@
+{"dataset": "magic", "fold": 6, "method": "ALL", "p": 10, "k": 10, "acc": 81.9175304191077, "time_select": 0.0, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"dataset": "magic", "fold": 6, "method": "GrootCV", "p": 10, "k": 9, "acc": 81.97761754544089, "time_select": 60.98146343231201, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6, 8, 9]}
+{"dataset": "magic", "fold": 6, "method": "Powershap", "p": 10, "k": 8, "acc": 82.07901457112813, "time_select": 33.95781707763672, "error": null, "selected": [0, 1, 2, 3, 4, 6, 8, 9]}
+{"dataset": "magic", "fold": 6, "method": "Leshy", "p": 10, "k": 8, "acc": 82.07901457112813, "time_select": 89.72253584861755, "error": null, "selected": [0, 1, 2, 3, 4, 6, 8, 9]}
+{"dataset": "magic", "fold": 6, "method": "Boruta", "p": 10, "k": 10, "acc": 81.9175304191077, "time_select": 6.695506572723389, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{\Meth{} against each selector over the real datasets on which both ran in all ten folds. Difference: accuracy of \Meth{} minus that of the other selector, in points. Bayesian signed-rank test with a region of practical equivalence of one point: posterior probabilities that \Meth{} is better, that the two are equivalent, and that the other selector is better.}\label{tab:realtests}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Selector & Datasets & Median diff. & Wins/losses & Wilcoxon $p$ & $P(\text{\Meth{}})$ & $P(\text{ROPE})$ & $P(\text{other})$ & Size \Meth{} / other\\
+\midrule
+\textsc{CASPER-t} & 16 & +0.87 & 13/3 & 0.034 & 0.79 & 0.16 & 0.05 & 17.5 / 59.2\\
+Powershap & 16 & -0.03 & 5/9 & 0.903 & 0.11 & 0.85 & 0.04 & 17.5 / 14.4\\
+GrootCV & 16 & +0.00 & 7/7 & 0.502 & 0.00 & 0.97 & 0.03 & 17.5 / 14.6\\
+Leshy & 16 & +0.02 & 9/5 & 0.426 & 0.07 & 0.89 & 0.05 & 17.5 / 24.4\\
+Boruta & 11 & +0.03 & 6/3 & 0.652 & 0.00 & 0.84 & 0.16 & 6.1 / 11.2\\
+MVR knockoff & 16 & +2.19 & 13/2 & 0.002 & 0.99 & 0.01 & 0.00 & 17.5 / 3.5\\
+\bottomrule
+\end{tabular}
+\end{table}

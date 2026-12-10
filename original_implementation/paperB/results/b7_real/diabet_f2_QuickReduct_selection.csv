@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+diabet,2,QuickReduct,9,10,353,0.10400819778442383,,"[""age"", ""sex"", ""bmi"", ""bp"", ""s2"", ""s3"", ""s4"", ""s5"", ""s6""]"

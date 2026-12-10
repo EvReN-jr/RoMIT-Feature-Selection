@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+madeline,4,QuickReduct,12,250,2512,51.0946044921875,,"[""V1"", ""V2"", ""V3"", ""V4"", ""V59"", ""V60"", ""V104"", ""V125"", ""V134"", ""V224"", ""V237"", ""V257""]"

@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+manyweak,100,400,0,3,R3,99.62279224395752,0,0,,0.0,0.0,0.0,0.0,[]

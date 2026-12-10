@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+madeline,7,FRFS,2,250,2512,29.96993851661682,,"[""V1"", ""V22""]"

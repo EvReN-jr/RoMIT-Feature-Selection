@@ -1,0 +1,7 @@
+RoMIT in pipeline: True
+CASPER-t: n=16 median +0.87 wins/losses 13/3 p=0.034 P(RoMIT better)=0.79 P(rope)=0.16 P(other better)=0.05 size RoMIT 17.5 other 59.2 mean acc RoMIT 82.84 other 80.57
+Powershap: n=16 median -0.03 wins/losses 5/9 p=0.903 P(RoMIT better)=0.11 P(rope)=0.85 P(other better)=0.04 size RoMIT 17.5 other 14.4 mean acc RoMIT 82.84 other 82.79
+GrootCV: n=16 median +0.00 wins/losses 7/7 p=0.502 P(RoMIT better)=0.00 P(rope)=0.97 P(other better)=0.03 size RoMIT 17.5 other 14.6 mean acc RoMIT 82.84 other 83.17
+Leshy: n=16 median +0.02 wins/losses 9/5 p=0.426 P(RoMIT better)=0.07 P(rope)=0.89 P(other better)=0.05 size RoMIT 17.5 other 24.4 mean acc RoMIT 82.84 other 82.63
+Boruta: n=11 median +0.03 wins/losses 6/3 p=0.652 P(RoMIT better)=0.00 P(rope)=0.84 P(other better)=0.16 size RoMIT 6.1 other 11.2 mean acc RoMIT 82.71 other 83.17
+MVR knockoff: n=16 median +2.19 wins/losses 13/2 p=0.002 P(RoMIT better)=0.99 P(rope)=0.01 P(other better)=0.00 size RoMIT 17.5 other 3.5 mean acc RoMIT 82.84 other 76.74

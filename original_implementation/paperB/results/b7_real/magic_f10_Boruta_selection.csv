@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,10,Boruta,10,10,15216,4.017291784286499,,"[""fLength"", ""fWidth"", ""fSize"", ""fConc"", ""fConc1"", ""fAsym"", ""fM3Long"", ""fM3Trans"", ""fAlpha"", ""fDist""]"

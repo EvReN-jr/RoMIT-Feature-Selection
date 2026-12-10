@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,1,FRFS,2,10,15216,2.950385093688965,,"[""fConc"", ""fM3Trans""]"

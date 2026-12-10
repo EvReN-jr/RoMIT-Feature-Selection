@@ -1,0 +1,5 @@
+{"dataset": "parkinson", "fold": 9, "method": "ALL", "p": 16, "k": 16, "acc": 90.47619047619048, "time_select": 0.0, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}
+{"dataset": "parkinson", "fold": 9, "method": "GrootCV", "p": 16, "k": 7, "acc": 89.74358974358975, "time_select": 3.846618413925171, "error": null, "selected": [0, 1, 7, 12, 13, 14, 15]}
+{"dataset": "parkinson", "fold": 9, "method": "Powershap", "p": 16, "k": 6, "acc": 90.47619047619048, "time_select": 2.6796061992645264, "error": null, "selected": [0, 1, 10, 11, 13, 15]}
+{"dataset": "parkinson", "fold": 9, "method": "Leshy", "p": 16, "k": 5, "acc": 88.64468864468863, "time_select": 1.5385627746582031, "error": null, "selected": [0, 1, 7, 14, 15]}
+{"dataset": "parkinson", "fold": 9, "method": "Boruta", "p": 16, "k": 10, "acc": 90.10989010989012, "time_select": 15.098121643066406, "error": null, "selected": [0, 1, 2, 5, 6, 7, 12, 13, 14, 15]}

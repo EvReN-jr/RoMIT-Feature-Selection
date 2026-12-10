@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,6,stabsel,0,26,455,21.16205334663391,,[]

@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,2,stabsel,2,26,455,21.939701557159424,,"[""worst area"", ""worst concave points""]"

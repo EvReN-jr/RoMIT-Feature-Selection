@@ -1,0 +1,70 @@
+{"dataset": "madelon", "fold": 0, "method": "ALL", "k": 490, "acc": 63.104395604395606, "bal": 63.104395604395606, "acc_recorded": 63.104395604395606}
+{"dataset": "madelon", "fold": 0, "method": "CASPER-t", "k": 287, "acc": 60.71428571428571, "bal": 60.71428571428571, "acc_recorded": 60.71428571428571}
+{"dataset": "madelon", "fold": 0, "method": "GrootCV", "k": 10, "acc": 72.80219780219781, "bal": 72.80219780219781, "acc_recorded": 72.80219780219781}
+{"dataset": "madelon", "fold": 0, "method": "Leshy", "k": 41, "acc": 68.65384615384615, "bal": 68.65384615384616, "acc_recorded": 68.65384615384615}
+{"dataset": "madelon", "fold": 0, "method": "MVR knockoff", "k": 2, "acc": 58.241758241758234, "bal": 58.241758241758234, "acc_recorded": 58.241758241758234}
+{"dataset": "madelon", "fold": 0, "method": "Powershap", "k": 23, "acc": 69.97252747252747, "bal": 69.97252747252747, "acc_recorded": 69.97252747252747}
+{"dataset": "madelon", "fold": 0, "method": "RoMIT", "k": 7, "acc": 72.66483516483515, "bal": 72.66483516483517, "acc_recorded": 72.66483516483515}
+{"dataset": "madelon", "fold": 1, "method": "ALL", "k": 490, "acc": 64.28571428571429, "bal": 64.28571428571429, "acc_recorded": 64.28571428571429}
+{"dataset": "madelon", "fold": 1, "method": "CASPER-t", "k": 311, "acc": 57.939560439560445, "bal": 57.939560439560445, "acc_recorded": 57.939560439560445}
+{"dataset": "madelon", "fold": 1, "method": "GrootCV", "k": 9, "acc": 72.52747252747254, "bal": 72.52747252747254, "acc_recorded": 72.52747252747254}
+{"dataset": "madelon", "fold": 1, "method": "Leshy", "k": 38, "acc": 66.37362637362637, "bal": 66.37362637362638, "acc_recorded": 66.37362637362637}
+{"dataset": "madelon", "fold": 1, "method": "MVR knockoff", "k": 2, "acc": 59.2032967032967, "bal": 59.2032967032967, "acc_recorded": 59.2032967032967}
+{"dataset": "madelon", "fold": 1, "method": "Powershap", "k": 11, "acc": 70.98901098901099, "bal": 70.98901098901099, "acc_recorded": 70.98901098901099}
+{"dataset": "madelon", "fold": 1, "method": "RoMIT", "k": 9, "acc": 73.54395604395604, "bal": 73.54395604395604, "acc_recorded": 73.54395604395604}
+{"dataset": "madelon", "fold": 2, "method": "ALL", "k": 490, "acc": 64.17582417582418, "bal": 64.17582417582418, "acc_recorded": 64.17582417582418}
+{"dataset": "madelon", "fold": 2, "method": "CASPER-t", "k": 287, "acc": 62.08791208791208, "bal": 62.08791208791208, "acc_recorded": 62.08791208791208}
+{"dataset": "madelon", "fold": 2, "method": "GrootCV", "k": 8, "acc": 76.95054945054946, "bal": 76.95054945054946, "acc_recorded": 76.95054945054946}
+{"dataset": "madelon", "fold": 2, "method": "Leshy", "k": 40, "acc": 69.20329670329669, "bal": 69.2032967032967, "acc_recorded": 69.20329670329669}
+{"dataset": "madelon", "fold": 2, "method": "MVR knockoff", "k": 2, "acc": 63.13186813186812, "bal": 63.13186813186812, "acc_recorded": 63.13186813186812}
+{"dataset": "madelon", "fold": 2, "method": "Powershap", "k": 17, "acc": 74.3131868131868, "bal": 74.3131868131868, "acc_recorded": 74.3131868131868}
+{"dataset": "madelon", "fold": 2, "method": "RoMIT", "k": 10, "acc": 76.42857142857142, "bal": 76.42857142857142, "acc_recorded": 76.42857142857142}
+{"dataset": "madelon", "fold": 3, "method": "ALL", "k": 490, "acc": 65.08241758241759, "bal": 65.08241758241759, "acc_recorded": 65.08241758241759}
+{"dataset": "madelon", "fold": 3, "method": "CASPER-t", "k": 332, "acc": 64.34065934065934, "bal": 64.34065934065934, "acc_recorded": 64.34065934065934}
+{"dataset": "madelon", "fold": 3, "method": "GrootCV", "k": 9, "acc": 76.23626373626374, "bal": 76.23626373626374, "acc_recorded": 76.23626373626374}
+{"dataset": "madelon", "fold": 3, "method": "Leshy", "k": 37, "acc": 69.75274725274726, "bal": 69.75274725274726, "acc_recorded": 69.75274725274726}
+{"dataset": "madelon", "fold": 3, "method": "MVR knockoff", "k": 2, "acc": 61.78571428571429, "bal": 61.78571428571429, "acc_recorded": 61.78571428571429}
+{"dataset": "madelon", "fold": 3, "method": "Powershap", "k": 28, "acc": 71.18131868131867, "bal": 71.18131868131867, "acc_recorded": 71.18131868131867}
+{"dataset": "madelon", "fold": 3, "method": "RoMIT", "k": 8, "acc": 76.20879120879121, "bal": 76.20879120879121, "acc_recorded": 76.20879120879121}
+{"dataset": "madelon", "fold": 4, "method": "ALL", "k": 490, "acc": 61.346153846153854, "bal": 61.346153846153854, "acc_recorded": 61.373626373626365}
+{"dataset": "madelon", "fold": 4, "method": "CASPER-t", "k": 293, "acc": 60.16483516483516, "bal": 60.16483516483516, "acc_recorded": 60.16483516483516}
+{"dataset": "madelon", "fold": 4, "method": "GrootCV", "k": 9, "acc": 74.6978021978022, "bal": 74.6978021978022, "acc_recorded": 74.6978021978022}
+{"dataset": "madelon", "fold": 4, "method": "Leshy", "k": 46, "acc": 66.84065934065934, "bal": 66.84065934065934, "acc_recorded": 66.84065934065934}
+{"dataset": "madelon", "fold": 4, "method": "MVR knockoff", "k": 2, "acc": 58.84615384615384, "bal": 58.84615384615384, "acc_recorded": 58.84615384615384}
+{"dataset": "madelon", "fold": 4, "method": "Powershap", "k": 30, "acc": 67.80219780219781, "bal": 67.80219780219781, "acc_recorded": 67.80219780219781}
+{"dataset": "madelon", "fold": 4, "method": "RoMIT", "k": 8, "acc": 74.97252747252746, "bal": 74.97252747252746, "acc_recorded": 74.97252747252746}
+{"dataset": "madelon", "fold": 5, "method": "ALL", "k": 490, "acc": 64.64285714285715, "bal": 64.64285714285714, "acc_recorded": 64.64285714285715}
+{"dataset": "madelon", "fold": 5, "method": "CASPER-t", "k": 293, "acc": 62.71978021978022, "bal": 62.71978021978022, "acc_recorded": 62.71978021978022}
+{"dataset": "madelon", "fold": 5, "method": "GrootCV", "k": 9, "acc": 74.64285714285714, "bal": 74.64285714285714, "acc_recorded": 74.64285714285714}
+{"dataset": "madelon", "fold": 5, "method": "Leshy", "k": 34, "acc": 69.06593406593407, "bal": 69.06593406593407, "acc_recorded": 69.06593406593407}
+{"dataset": "madelon", "fold": 5, "method": "MVR knockoff", "k": 2, "acc": 60.05494505494505, "bal": 60.05494505494505, "acc_recorded": 60.05494505494505}
+{"dataset": "madelon", "fold": 5, "method": "Powershap", "k": 21, "acc": 70.71428571428572, "bal": 70.71428571428572, "acc_recorded": 70.71428571428572}
+{"dataset": "madelon", "fold": 5, "method": "RoMIT", "k": 9, "acc": 75.52197802197801, "bal": 75.52197802197803, "acc_recorded": 75.52197802197801}
+{"dataset": "madelon", "fold": 6, "method": "ALL", "k": 490, "acc": 62.22527472527473, "bal": 62.22527472527473, "acc_recorded": 62.22527472527473}
+{"dataset": "madelon", "fold": 6, "method": "CASPER-t", "k": 300, "acc": 60.247252747252745, "bal": 60.247252747252745, "acc_recorded": 60.247252747252745}
+{"dataset": "madelon", "fold": 6, "method": "GrootCV", "k": 10, "acc": 73.54395604395604, "bal": 73.54395604395604, "acc_recorded": 73.54395604395604}
+{"dataset": "madelon", "fold": 6, "method": "Leshy", "k": 46, "acc": 67.66483516483515, "bal": 67.66483516483515, "acc_recorded": 67.66483516483515}
+{"dataset": "madelon", "fold": 6, "method": "MVR knockoff", "k": 3, "acc": 59.23076923076923, "bal": 59.23076923076923, "acc_recorded": 59.23076923076923}
+{"dataset": "madelon", "fold": 6, "method": "Powershap", "k": 37, "acc": 67.6098901098901, "bal": 67.6098901098901, "acc_recorded": 67.6098901098901}
+{"dataset": "madelon", "fold": 6, "method": "RoMIT", "k": 10, "acc": 74.17582417582418, "bal": 74.17582417582418, "acc_recorded": 74.17582417582418}
+{"dataset": "madelon", "fold": 7, "method": "ALL", "k": 490, "acc": 63.626373626373635, "bal": 63.626373626373635, "acc_recorded": 63.626373626373635}
+{"dataset": "madelon", "fold": 7, "method": "CASPER-t", "k": 289, "acc": 61.75824175824175, "bal": 61.75824175824177, "acc_recorded": 61.78571428571429}
+{"dataset": "madelon", "fold": 7, "method": "GrootCV", "k": 11, "acc": 74.23076923076923, "bal": 74.23076923076923, "acc_recorded": 74.23076923076923}
+{"dataset": "madelon", "fold": 7, "method": "Leshy", "k": 33, "acc": 69.03846153846153, "bal": 69.03846153846153, "acc_recorded": 69.03846153846153}
+{"dataset": "madelon", "fold": 7, "method": "MVR knockoff", "k": 2, "acc": 59.917582417582416, "bal": 59.917582417582416, "acc_recorded": 59.917582417582416}
+{"dataset": "madelon", "fold": 7, "method": "Powershap", "k": 16, "acc": 72.00549450549451, "bal": 72.00549450549451, "acc_recorded": 72.00549450549451}
+{"dataset": "madelon", "fold": 7, "method": "RoMIT", "k": 8, "acc": 74.67032967032966, "bal": 74.67032967032966, "acc_recorded": 74.67032967032966}
+{"dataset": "madelon", "fold": 8, "method": "ALL", "k": 490, "acc": 64.06593406593407, "bal": 64.06593406593407, "acc_recorded": 64.06593406593407}
+{"dataset": "madelon", "fold": 8, "method": "CASPER-t", "k": 344, "acc": 59.06593406593406, "bal": 59.06593406593406, "acc_recorded": 59.09340659340659}
+{"dataset": "madelon", "fold": 8, "method": "GrootCV", "k": 9, "acc": 75.90659340659342, "bal": 75.90659340659342, "acc_recorded": 75.90659340659342}
+{"dataset": "madelon", "fold": 8, "method": "Leshy", "k": 38, "acc": 68.2967032967033, "bal": 68.2967032967033, "acc_recorded": 68.2967032967033}
+{"dataset": "madelon", "fold": 8, "method": "MVR knockoff", "k": 2, "acc": 60.357142857142854, "bal": 60.357142857142854, "acc_recorded": 60.357142857142854}
+{"dataset": "madelon", "fold": 8, "method": "Powershap", "k": 25, "acc": 69.80769230769232, "bal": 69.80769230769232, "acc_recorded": 69.80769230769232}
+{"dataset": "madelon", "fold": 8, "method": "RoMIT", "k": 6, "acc": 73.95604395604396, "bal": 73.95604395604396, "acc_recorded": 73.95604395604396}
+{"dataset": "madelon", "fold": 9, "method": "ALL", "k": 490, "acc": 62.80219780219779, "bal": 62.80219780219779, "acc_recorded": 62.80219780219779}
+{"dataset": "madelon", "fold": 9, "method": "CASPER-t", "k": 310, "acc": 61.86813186813188, "bal": 61.86813186813188, "acc_recorded": 61.86813186813188}
+{"dataset": "madelon", "fold": 9, "method": "GrootCV", "k": 9, "acc": 75.35714285714286, "bal": 75.35714285714286, "acc_recorded": 75.35714285714286}
+{"dataset": "madelon", "fold": 9, "method": "Leshy", "k": 47, "acc": 67.82967032967032, "bal": 67.82967032967032, "acc_recorded": 67.82967032967032}
+{"dataset": "madelon", "fold": 9, "method": "MVR knockoff", "k": 2, "acc": 61.07142857142858, "bal": 61.07142857142858, "acc_recorded": 61.07142857142858}
+{"dataset": "madelon", "fold": 9, "method": "Powershap", "k": 20, "acc": 71.0989010989011, "bal": 71.0989010989011, "acc_recorded": 71.0989010989011}
+{"dataset": "madelon", "fold": 9, "method": "RoMIT", "k": 9, "acc": 75.35714285714286, "bal": 75.35714285714286, "acc_recorded": 75.35714285714286}

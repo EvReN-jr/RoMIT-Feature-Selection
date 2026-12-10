@@ -1,0 +1,8 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,n_perm,mu,pvalues,Features
+cyron,8,muF+R7,4,6,72,0.8793847560882568,"[32, 999, 999, 101, 999, 999]","[0.00417, 0.051766, 0.065575, 0.009993, 0.041224, 0.029297]","[0.3125, 0.001, 0.001, 0.09901, 0.002, 0.001]","[""age"", ""Time"", ""Type"", ""Area""]"
+cyron,8,ANOVA,4,6,72,0.0006949901580810547,,,,"[""Time"", ""age"", ""Type"", ""Number_of_Warts""]"
+cyron,8,MI,4,6,72,0.009134292602539062,,,,"[""Time"", ""Type"", ""age"", ""Number_of_Warts""]"
+cyron,8,LASSO,4,6,72,0.0012865066528320312,,,,"[""Type"", ""Time"", ""Number_of_Warts"", ""age""]"
+cyron,8,RF,4,6,72,0.09932827949523926,,,,"[""Time"", ""age"", ""Type"", ""Area""]"
+cyron,8,ReliefF,4,6,72,0.0342557430267334,,,,"[""Time"", ""Type"", ""age"", ""Number_of_Warts""]"
+cyron,8,mRMR,4,6,72,0.16541147232055664,,,,"[""Time"", ""age"", ""Type"", ""Number_of_Warts""]"

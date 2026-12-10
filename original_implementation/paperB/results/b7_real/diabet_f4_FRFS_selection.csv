@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+diabet,4,FRFS,2,10,354,0.7067604064941406,,"[""age"", ""bp""]"

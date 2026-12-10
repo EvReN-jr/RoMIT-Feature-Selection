@@ -1,0 +1,5 @@
+{"dataset": "hillvalley", "fold": 7, "method": "ALL", "p": 1, "k": 1, "acc": 50.59031877213697, "time_select": 0.0, "error": null, "selected": [0]}
+{"dataset": "hillvalley", "fold": 7, "method": "GrootCV", "p": 1, "k": 0, "acc": 50.0, "time_select": 3.999143362045288, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 7, "method": "Powershap", "p": 1, "k": 0, "acc": 50.0, "time_select": 10.572885751724243, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 7, "method": "Leshy", "p": 1, "k": 0, "acc": 50.0, "time_select": 3.4992637634277344, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 7, "method": "Boruta", "p": 1, "k": 0, "acc": 50.0, "time_select": 0.9960908889770508, "error": null, "selected": []}

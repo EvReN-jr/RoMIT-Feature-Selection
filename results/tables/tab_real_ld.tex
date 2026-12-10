@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Subset-producing selectors on the eleven binary datasets with at most 100 features. Mean subset size / mean accuracy (\%) of the seven classifiers over the ten outer folds; ALL uses every feature. The most accurate selector of each row is in bold. All selectors, \Meth{} included, ran in this pipeline.}\label{tab:realld}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Dataset & ALL & \Meth{} & \textsc{CASPER-t} & Powershap & GrootCV & Leshy & Boruta & MVR knockoff\\
+\midrule
+Cryotherapy & 87.7 & \textbf{3.9 / 87.4} & 3.6 / 84.6 & 1.6 / 84.0 & 2.5 / 85.8 & 2.5 / 85.7 & 2.9 / 86.2 & 3.0 / 84.8\\
+Diabetes & 76.3 & 4.2 / 77.4 & 6.4 / 77.4 & \textbf{2.6 / 77.5} & 3.5 / 77.4 & 3.5 / 76.9 & 6.2 / 76.7 & 3.1 / 77.3\\
+Breast Cancer & 95.8 & 13.6 / 95.8 & 13.1 / 94.5 & \textbf{8.6 / 96.2} & 8.7 / 96.1 & 10.2 / 95.9 & 22.8 / 95.8 & 2.2 / 85.6\\
+Parkinson's & 85.1 & \textbf{8.9 / 85.8} & 9.4 / 85.5 & 5.6 / 84.6 & 6.9 / 85.4 & 6.9 / 85.3 & 13.6 / 84.9 & 1.5 / 80.5\\
+Sonar & 79.6 & 9.1 / 72.3 & \textbf{31.9 / 78.2} & 9.6 / 77.5 & 8.9 / 75.1 & 16.2 / 78.0 & 19.6 / 76.9 & 1.8 / 59.1\\
+Banknote & 96.8 & \textbf{4.0 / 96.8} & 3.0 / 96.5 & \textbf{4.0 / 96.8} & \textbf{4.0 / 96.8} & \textbf{4.0 / 96.8} & \textbf{4.0 / 96.8} & 3.6 / 96.7\\
+Phoneme & 81.7 & \textbf{5.0 / 81.7} & 3.0 / 76.9 & \textbf{5.0 / 81.7} & \textbf{5.0 / 81.7} & \textbf{5.0 / 81.7} & \textbf{5.0 / 81.7} & \textbf{5.0 / 81.7}\\
+HTRU2 & 96.9 & \textbf{5.9 / 96.9} & 4.3 / 96.5 & \textbf{3.1 / 96.9} & \textbf{3.8 / 96.9} & \textbf{4.4 / 96.9} & \textbf{7.0 / 96.9} & \textbf{3.5 / 96.9}\\
+MAGIC & 82.1 & \textbf{9.6 / 82.2} & 6.9 / 81.2 & \textbf{8.9 / 82.2} & \textbf{9.4 / 82.2} & \textbf{9.6 / 82.2} & 10.0 / 82.1 & 4.8 / 80.7\\
+Ozone & 88.4 & 2.6 / 84.0 & 26.7 / 87.8 & 7.2 / 88.0 & 10.1 / 87.9 & \textbf{17.9 / 88.3} & 32.2 / 88.2 & 3.9 / 87.3\\
+Hill-Valley & 49.1 & 0.1 / 49.6 & 1.0 / 49.1 & \textbf{0.0 / 49.9} & 0.7 / 48.6 & 0.3 / 48.7 & 0.3 / 48.7 & 0.5 / 48.7\\
+\midrule
+Mean & 83.6 & 6.1 / 82.7 & 9.9 / 82.6 & 5.1 / 83.2 & 5.8 / 83.1 & 7.3 / 83.3 & 11.2 / 83.2 & 3.0 / 79.9\\
+\bottomrule
+\end{tabular}
+\end{table*}

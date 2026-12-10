@@ -1,0 +1,2 @@
+scenario,config,rep,p,m0,R,V,FDP,any_false,TP,n_signal,seconds
+partial,heteroscale_100_600,60,100,95,36,31,0.8611111111111112,1,5,5,304.85563802719116

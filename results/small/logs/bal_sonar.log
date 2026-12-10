@@ -1,0 +1,80 @@
+sonar 0 ALL 79.59 (79.59) bal 79.48
+sonar 0 Boruta 74.15 (74.15) bal 74.19
+sonar 0 CASPER-t 81.63 (81.63) bal 81.20
+sonar 0 GrootCV 70.41 (70.41) bal 70.36
+sonar 0 Leshy 76.53 (76.53) bal 76.46
+sonar 0 MVR knockoff 60.20 (60.20) bal 60.19
+sonar 0 Powershap 76.87 (76.87) bal 77.05
+sonar 0 RoMIT 71.77 (71.77) bal 71.30
+sonar 1 ALL 78.91 (78.91) bal 78.80
+sonar 1 Boruta 71.43 (71.43) bal 71.27
+sonar 1 CASPER-t 79.59 (79.59) bal 79.42
+sonar 1 GrootCV 75.17 (75.17) bal 75.10
+sonar 1 Leshy 74.83 (74.83) bal 74.61
+sonar 1 MVR knockoff 73.13 (73.13) bal 72.56
+sonar 1 Powershap 79.93 (79.93) bal 79.84
+sonar 1 RoMIT 74.83 (74.83) bal 74.38
+sonar 2 ALL 74.15 (74.15) bal 75.02
+sonar 2 Boruta 64.63 (64.63) bal 65.68
+sonar 2 CASPER-t 73.81 (73.81) bal 74.71
+sonar 2 GrootCV 71.09 (71.09) bal 71.90
+sonar 2 Leshy 70.75 (70.75) bal 71.66
+sonar 2 MVR knockoff 62.59 (62.59) bal 63.75
+sonar 2 Powershap 68.03 (68.03) bal 69.04
+sonar 2 RoMIT 63.27 (63.27) bal 64.43
+sonar 3 ALL 85.02 (85.02) bal 84.40
+sonar 3 Boruta 86.41 (86.06) bal 85.90
+sonar 3 CASPER-t 85.71 (85.71) bal 85.25
+sonar 3 GrootCV 79.09 (79.09) bal 78.47
+sonar 3 Leshy 89.20 (89.20) bal 88.70
+sonar 3 MVR knockoff 53.66 (53.66) bal 50.00
+sonar 3 Powershap 82.23 (82.23) bal 82.16
+sonar 3 RoMIT 78.05 (78.05) bal 77.49
+sonar 4 ALL 79.09 (79.09) bal 78.88
+sonar 4 Boruta 80.84 (80.84) bal 80.76
+sonar 4 CASPER-t 72.47 (72.47) bal 72.10
+sonar 4 GrootCV 76.66 (76.66) bal 76.81
+sonar 4 Leshy 81.18 (81.18) bal 81.29
+sonar 4 MVR knockoff 63.41 (63.41) bal 62.88
+sonar 4 Powershap 78.40 (78.40) bal 78.28
+sonar 4 RoMIT 66.20 (66.20) bal 66.05
+sonar 5 ALL 74.15 (74.15) bal 73.41
+sonar 5 Boruta 74.49 (74.49) bal 73.60
+sonar 5 CASPER-t 73.13 (73.13) bal 72.44
+sonar 5 GrootCV 70.75 (70.75) bal 69.77
+sonar 5 Leshy 69.05 (69.05) bal 68.21
+sonar 5 MVR knockoff 52.38 (52.38) bal 50.00
+sonar 5 Powershap 73.81 (73.81) bal 73.12
+sonar 5 RoMIT 69.05 (69.05) bal 68.25
+sonar 6 ALL 84.35 (84.35) bal 84.55
+sonar 6 Boruta 80.95 (80.95) bal 81.07
+sonar 6 CASPER-t 79.25 (79.25) bal 79.38
+sonar 6 GrootCV 73.47 (73.47) bal 73.83
+sonar 6 Leshy 79.25 (79.25) bal 79.58
+sonar 6 MVR knockoff 53.74 (53.74) bal 53.93
+sonar 6 Powershap 80.61 (80.61) bal 81.01
+sonar 6 RoMIT 73.47 (73.47) bal 73.57
+sonar 7 ALL 87.07 (87.07) bal 87.41
+sonar 7 Boruta 86.73 (86.73) bal 86.97
+sonar 7 CASPER-t 87.41 (87.41) bal 87.92
+sonar 7 GrootCV 85.03 (85.03) bal 85.42
+sonar 7 Leshy 88.44 (88.44) bal 88.85
+sonar 7 MVR knockoff 54.76 (54.76) bal 50.00
+sonar 7 Powershap 86.39 (86.39) bal 86.79
+sonar 7 RoMIT 81.97 (81.97) bal 82.04
+sonar 8 ALL 73.87 (73.87) bal 74.11
+sonar 8 Boruta 70.03 (70.03) bal 70.59
+sonar 8 CASPER-t 70.03 (70.03) bal 70.33
+sonar 8 GrootCV 68.64 (68.64) bal 68.42
+sonar 8 Leshy 75.26 (75.26) bal 75.56
+sonar 8 MVR knockoff 63.41 (63.41) bal 63.60
+sonar 8 Powershap 70.73 (70.73) bal 70.98
+sonar 8 RoMIT 68.29 (68.29) bal 68.92
+sonar 9 ALL 79.44 (79.44) bal 78.90
+sonar 9 Boruta 79.79 (79.79) bal 79.37
+sonar 9 CASPER-t 78.75 (78.75) bal 78.20
+sonar 9 GrootCV 80.49 (80.49) bal 79.97
+sonar 9 Leshy 75.61 (75.61) bal 75.12
+sonar 9 MVR knockoff 53.66 (53.66) bal 50.00
+sonar 9 Powershap 77.70 (77.70) bal 76.91
+sonar 9 RoMIT 75.96 (75.96) bal 75.91

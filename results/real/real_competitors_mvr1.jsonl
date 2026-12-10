@@ -1,0 +1,16 @@
+{"dataset": "htru2", "fold": 9, "method": "MVR knockoff", "p": 7, "k": 2, "acc": 97.13008422145053, "time_select": 2.263479709625244, "error": null, "selected": [2, 4]}
+{"dataset": "magic", "fold": 5, "method": "MVR knockoff", "p": 10, "k": 3, "acc": 79.55159981973861, "time_select": 1.0407042503356934, "error": null, "selected": [0, 6, 8]}
+{"dataset": "magic", "fold": 6, "method": "MVR knockoff", "p": 10, "k": 3, "acc": 80.04731861198738, "time_select": 1.1394977569580078, "error": null, "selected": [0, 6, 8]}
+{"dataset": "magic", "fold": 7, "method": "MVR knockoff", "p": 10, "k": 7, "acc": 80.94862550698511, "time_select": 0.9910628795623779, "error": null, "selected": [0, 2, 4, 6, 7, 8, 9]}
+{"dataset": "magic", "fold": 8, "method": "MVR knockoff", "p": 10, "k": 4, "acc": 81.24155024785941, "time_select": 1.0985801219940186, "error": null, "selected": [0, 4, 6, 8]}
+{"dataset": "magic", "fold": 9, "method": "MVR knockoff", "p": 10, "k": 7, "acc": 81.84993240198287, "time_select": 1.094162940979004, "error": null, "selected": [0, 1, 2, 3, 4, 6, 8]}
+{"dataset": "ozone", "fold": 5, "method": "MVR knockoff", "p": 53, "k": 4, "acc": 87.32037193575655, "time_select": 21.88178300857544, "error": null, "selected": [9, 12, 29, 36]}
+{"dataset": "ozone", "fold": 6, "method": "MVR knockoff", "p": 52, "k": 4, "acc": 87.54578754578756, "time_select": 16.85846209526062, "error": null, "selected": [10, 29, 35, 49]}
+{"dataset": "ozone", "fold": 7, "method": "MVR knockoff", "p": 54, "k": 0, "acc": 93.68836291913215, "time_select": 16.80937886238098, "error": null, "selected": []}
+{"dataset": "ozone", "fold": 8, "method": "MVR knockoff", "p": 52, "k": 1, "acc": 82.38940546632854, "time_select": 15.11044716835022, "error": null, "selected": [29]}
+{"dataset": "ozone", "fold": 9, "method": "MVR knockoff", "p": 54, "k": 4, "acc": 87.8317334839074, "time_select": 21.405062675476074, "error": null, "selected": [10, 12, 40, 51]}
+{"dataset": "hillvalley", "fold": 5, "method": "MVR knockoff", "p": 1, "k": 0, "acc": 49.794238683127574, "time_select": 0.05722832679748535, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 6, "method": "MVR knockoff", "p": 1, "k": 0, "acc": 49.794238683127574, "time_select": 0.05810403823852539, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 7, "method": "MVR knockoff", "p": 1, "k": 0, "acc": 50.0, "time_select": 0.07539987564086914, "error": null, "selected": []}
+{"dataset": "hillvalley", "fold": 8, "method": "MVR knockoff", "p": 1, "k": 1, "acc": 47.402597402597415, "time_select": 0.08643436431884766, "error": null, "selected": [0]}
+{"dataset": "hillvalley", "fold": 9, "method": "MVR knockoff", "p": 1, "k": 1, "acc": 43.44746162927981, "time_select": 0.0617220401763916, "error": null, "selected": [0]}

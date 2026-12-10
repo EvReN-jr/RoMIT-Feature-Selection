@@ -1,0 +1,2 @@
+{"dataset": "htru2", "fold": 8, "method": "Leshy", "p": 7, "k": 3, "acc": 96.77483734482895, "time_select": 73.07758450508118, "error": null, "selected": [0, 2, 4]}
+{"dataset": "htru2", "fold": 8, "method": "Boruta", "p": 7, "k": 7, "acc": 96.86265117949947, "time_select": 4.579433917999268, "error": null, "selected": [0, 1, 2, 3, 4, 5, 6]}

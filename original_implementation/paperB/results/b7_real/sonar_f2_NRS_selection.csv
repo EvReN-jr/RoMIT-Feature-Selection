@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+sonar,2,NRS,7,60,166,0.30065464973449707,,"[""feature_0"", ""feature_4"", ""feature_11"", ""feature_20"", ""feature_25"", ""feature_46"", ""feature_53""]"

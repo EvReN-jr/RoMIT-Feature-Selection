@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Marginal test and grouped permutation on the same synthetic tasks (seeds 200 to 204). In the grouped variant a feature whose most correlated neighbour ($|\rho_S|\ge 0.5$ on the codes) has a larger mean drop is shuffled only within the classes of that neighbour's codes. $\bar K$ is the mean number of selected features.}\label{tab:revgrouped}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Marginal (\Meth{})} & \multicolumn{3}{c}{Grouped}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Family & F1 & FDP & $\bar K$ & F1 & FDP & $\bar K$\\
+\midrule
+Correlated blocks & 0.41 & 0.72 & 18.5 & 0.51 & 0.65 & 12.4\\
+Block signal & 0.98 & 0.04 & 10.5 & 0.90 & 0.04 & 9.1\\
+Many-class & 0.98 & 0.03 & 9.3 & 0.98 & 0.03 & 9.2\\
+Redundant & 0.93 & 0.10 & 6.6 & 0.78 & 0.09 & 4.7\\
+Linear & 0.81 & 0.15 & 5.0 & 0.81 & 0.15 & 5.0\\
+Noise (FSR) & \multicolumn{3}{c}{0.010} & \multicolumn{3}{c}{0.010}\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,5,knockoff+,0,26,456,8.451480865478516,,[]

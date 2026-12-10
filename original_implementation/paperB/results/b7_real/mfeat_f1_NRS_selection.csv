@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+mfeat,1,NRS,9,181,1600,53.230443239212036,,"[""att1"", ""att42"", ""att55"", ""att72"", ""att97"", ""att103"", ""att145"", ""att156"", ""att190""]"

@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+phoneme,9,NRS,0,5,4323,0.6376075744628906,,[]

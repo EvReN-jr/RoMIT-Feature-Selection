@@ -1,0 +1,8 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,n_perm,mu,pvalues,Features
+magic,9,muF+R7,10,10,15216,5963.864277839661,"[999, 999, 999, 999, 999, 999, 999, 999, 999, 999]","[0.01004, 0.007733, 0.004077, 0.002628, 0.00351, 0.001161, 0.006724, 0.002424, 0.040983, 0.002001]","[0.001, 0.001, 0.001, 0.001, 0.001, 0.007, 0.001, 0.001, 0.001, 0.001]","[""fLength"", ""fWidth"", ""fSize"", ""fConc"", ""fConc1"", ""fAsym"", ""fM3Long"", ""fM3Trans"", ""fAlpha"", ""fDist""]"
+magic,9,ANOVA,10,10,15216,0.008855819702148438,,,,"[""fAlpha"", ""fLength"", ""fWidth"", ""fM3Long"", ""fAsym"", ""fSize"", ""fDist"", ""fConc"", ""fM3Trans"", ""fConc1""]"
+magic,9,MI,10,10,15216,0.6631338596343994,,,,"[""fAlpha"", ""fWidth"", ""fLength"", ""fM3Long"", ""fM3Trans"", ""fSize"", ""fAsym"", ""fConc"", ""fConc1"", ""fDist""]"
+magic,9,LASSO,10,10,15216,1.4624199867248535,,,,"[""fConc1"", ""fSize"", ""fAlpha"", ""fLength"", ""fWidth"", ""fM3Long"", ""fAsym"", ""fDist"", ""fM3Trans"", ""fConc""]"
+magic,9,RF,10,10,15216,4.22324275970459,,,,"[""fAlpha"", ""fLength"", ""fWidth"", ""fSize"", ""fM3Long"", ""fDist"", ""fConc"", ""fConc1"", ""fM3Trans"", ""fAsym""]"
+magic,9,ReliefF,10,10,15216,10.505373477935791,,,,"[""fAlpha"", ""fWidth"", ""fM3Long"", ""fLength"", ""fM3Trans"", ""fSize"", ""fAsym"", ""fConc"", ""fDist"", ""fConc1""]"
+magic,9,mRMR,10,10,15216,0.37337231636047363,,,,"[""fAlpha"", ""fLength"", ""fM3Long"", ""fWidth"", ""fAsym"", ""fSize"", ""fDist"", ""fM3Trans"", ""fConc"", ""fConc1""]"

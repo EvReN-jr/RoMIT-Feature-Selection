@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+mfeat,1,FRFS,2,181,1600,25.205568075180054,,"[""att1"", ""att94""]"

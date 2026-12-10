@@ -1,0 +1,6 @@
+{"dataset": "usps", "fold": 2, "method": "MVR knockoff", "p": 244, "k": 0, "acc": 52.41935483870967, "time_select": 95.62003421783447, "error": null, "selected": []}
+{"dataset": "usps", "fold": 3, "method": "MVR knockoff", "p": 246, "k": 11, "acc": 88.2502113271344, "time_select": 102.85687065124512, "error": null, "selected": [22, 44, 90, 102, 104, 119, 121, 157, 209, 225, 241]}
+{"dataset": "usps", "fold": 4, "method": "MVR knockoff", "p": 246, "k": 14, "acc": 85.49911626834702, "time_select": 127.08097243309021, "error": null, "selected": [73, 82, 86, 89, 95, 100, 101, 102, 103, 119, 152, 153, 189, 199]}
+{"dataset": "usps", "fold": 5, "method": "MVR knockoff", "p": 244, "k": 14, "acc": 88.37941628264208, "time_select": 141.62280797958374, "error": null, "selected": [2, 24, 50, 77, 95, 118, 120, 121, 134, 151, 168, 188, 196, 239]}
+{"dataset": "usps", "fold": 6, "method": "MVR knockoff", "p": 247, "k": 12, "acc": 79.66973886328724, "time_select": 169.03030228614807, "error": null, "selected": [12, 17, 51, 87, 105, 121, 123, 138, 139, 154, 171, 223]}
+{"dataset": "usps", "fold": 7, "method": "MVR knockoff", "p": 246, "k": 10, "acc": 78.14900153609831, "time_select": 109.77060341835022, "error": null, "selected": [78, 88, 103, 104, 105, 121, 122, 135, 137, 154]}

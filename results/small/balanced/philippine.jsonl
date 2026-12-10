@@ -1,0 +1,70 @@
+{"dataset": "philippine", "fold": 0, "method": "ALL", "k": 243, "acc": 73.26478149100257, "bal": 73.26119538254457, "acc_recorded": 73.20357448892153}
+{"dataset": "philippine", "fold": 0, "method": "CASPER-t", "k": 152, "acc": 72.92202227934877, "bal": 72.91759674804389, "acc_recorded": 72.90978087893255}
+{"dataset": "philippine", "fold": 0, "method": "GrootCV", "k": 10, "acc": 75.14995715509853, "bal": 75.14763118762859, "acc_recorded": 75.14995715509853}
+{"dataset": "philippine", "fold": 0, "method": "Leshy", "k": 36, "acc": 74.46443873179092, "bal": 74.46131504835304, "acc_recorded": 74.46443873179092}
+{"dataset": "philippine", "fold": 0, "method": "MVR knockoff", "k": 2, "acc": 72.15081405312766, "bal": 72.14876910373162, "acc_recorded": 72.15081405312766}
+{"dataset": "philippine", "fold": 0, "method": "Powershap", "k": 17, "acc": 73.54633370057535, "bal": 73.54305199840222, "acc_recorded": 73.54633370057535}
+{"dataset": "philippine", "fold": 0, "method": "RoMIT", "k": 39, "acc": 74.51340433345575, "bal": 74.51023872741371, "acc_recorded": 74.51340433345575}
+{"dataset": "philippine", "fold": 1, "method": "ALL", "k": 243, "acc": 70.75529440568002, "bal": 70.75895479552756, "acc_recorded": 70.75529440568002}
+{"dataset": "philippine", "fold": 1, "method": "CASPER-t", "k": 139, "acc": 71.14701921899865, "bal": 71.15038618657124, "acc_recorded": 71.14701921899866}
+{"dataset": "philippine", "fold": 1, "method": "GrootCV", "k": 8, "acc": 73.52185089974293, "bal": 73.52477904623161, "acc_recorded": 73.52185089974293}
+{"dataset": "philippine", "fold": 1, "method": "Leshy", "k": 43, "acc": 71.57546823356591, "bal": 71.57922363240276, "acc_recorded": 71.57546823356591}
+{"dataset": "philippine", "fold": 1, "method": "MVR knockoff", "k": 3, "acc": 71.25719182274453, "bal": 71.26266728877223, "acc_recorded": 71.25719182274453}
+{"dataset": "philippine", "fold": 1, "method": "Powershap", "k": 30, "acc": 72.1752968539601, "bal": 72.1789582864796, "acc_recorded": 72.1752968539601}
+{"dataset": "philippine", "fold": 1, "method": "RoMIT", "k": 37, "acc": 71.86926184355491, "bal": 71.87255591397489, "acc_recorded": 71.86926184355491}
+{"dataset": "philippine", "fold": 2, "method": "ALL", "k": 244, "acc": 74.03822592501838, "bal": 74.03822592501838, "acc_recorded": 74.03822592501838}
+{"dataset": "philippine", "fold": 2, "method": "CASPER-t", "k": 158, "acc": 73.92795883361921, "bal": 73.92795883361921, "acc_recorded": 73.92795883361921}
+{"dataset": "philippine", "fold": 2, "method": "GrootCV", "k": 7, "acc": 76.53761333006615, "bal": 76.53761333006615, "acc_recorded": 76.53761333006615}
+{"dataset": "philippine", "fold": 2, "method": "Leshy", "k": 29, "acc": 74.72433227150206, "bal": 74.72433227150206, "acc_recorded": 74.72433227150206}
+{"dataset": "philippine", "fold": 2, "method": "MVR knockoff", "k": 5, "acc": 73.9034550355305, "bal": 73.9034550355305, "acc_recorded": 73.9034550355305}
+{"dataset": "philippine", "fold": 2, "method": "Powershap", "k": 26, "acc": 75.31242342563097, "bal": 75.31242342563098, "acc_recorded": 75.31242342563097}
+{"dataset": "philippine", "fold": 2, "method": "RoMIT", "k": 40, "acc": 75.37368292085273, "bal": 75.37368292085273, "acc_recorded": 75.37368292085273}
+{"dataset": "philippine", "fold": 3, "method": "ALL", "k": 243, "acc": 71.46532712570448, "bal": 71.46532712570448, "acc_recorded": 71.46532712570448}
+{"dataset": "philippine", "fold": 3, "method": "CASPER-t", "k": 160, "acc": 70.93849546679735, "bal": 70.93849546679735, "acc_recorded": 70.93849546679735}
+{"dataset": "philippine", "fold": 3, "method": "GrootCV", "k": 8, "acc": 73.45013477088948, "bal": 73.45013477088949, "acc_recorded": 73.45013477088948}
+{"dataset": "philippine", "fold": 3, "method": "Leshy", "k": 26, "acc": 72.457730948297, "bal": 72.45773094829698, "acc_recorded": 72.457730948297}
+{"dataset": "philippine", "fold": 3, "method": "MVR knockoff", "k": 10, "acc": 71.9431511884342, "bal": 71.9431511884342, "acc_recorded": 71.9431511884342}
+{"dataset": "philippine", "fold": 3, "method": "Powershap", "k": 26, "acc": 72.32296005880912, "bal": 72.32296005880912, "acc_recorded": 72.32296005880912}
+{"dataset": "philippine", "fold": 3, "method": "RoMIT", "k": 39, "acc": 72.51899044351875, "bal": 72.51899044351875, "acc_recorded": 72.51899044351875}
+{"dataset": "philippine", "fold": 4, "method": "ALL", "k": 243, "acc": 72.07792207792207, "bal": 72.07792207792207, "acc_recorded": 72.07792207792207}
+{"dataset": "philippine", "fold": 4, "method": "CASPER-t", "k": 138, "acc": 70.06861063464838, "bal": 70.06861063464838, "acc_recorded": 70.06861063464838}
+{"dataset": "philippine", "fold": 4, "method": "GrootCV", "k": 8, "acc": 74.24650820877235, "bal": 74.24650820877235, "acc_recorded": 74.24650820877235}
+{"dataset": "philippine", "fold": 4, "method": "Leshy", "k": 27, "acc": 73.6461651555991, "bal": 73.6461651555991, "acc_recorded": 73.6461651555991}
+{"dataset": "philippine", "fold": 4, "method": "MVR knockoff", "k": 12, "acc": 71.93089928938986, "bal": 71.93089928938986, "acc_recorded": 71.93089928938986}
+{"dataset": "philippine", "fold": 4, "method": "Powershap", "k": 37, "acc": 72.70276892918402, "bal": 72.70276892918402, "acc_recorded": 72.70276892918402}
+{"dataset": "philippine", "fold": 4, "method": "RoMIT", "k": 38, "acc": 74.27101200686107, "bal": 74.27101200686107, "acc_recorded": 74.25876010781671}
+{"dataset": "philippine", "fold": 5, "method": "ALL", "k": 243, "acc": 71.62443383523075, "bal": 71.62015420609372, "acc_recorded": 71.62443383523075}
+{"dataset": "philippine", "fold": 5, "method": "CASPER-t", "k": 155, "acc": 71.79581344105766, "bal": 71.79077868370968, "acc_recorded": 71.79581344105766}
+{"dataset": "philippine", "fold": 5, "method": "GrootCV", "k": 14, "acc": 72.56702166727874, "bal": 72.56115879468167, "acc_recorded": 72.56702166727874}
+{"dataset": "philippine", "fold": 5, "method": "Leshy", "k": 25, "acc": 73.43616109682947, "bal": 73.43181986016052, "acc_recorded": 73.43616109682947}
+{"dataset": "philippine", "fold": 5, "method": "MVR knockoff", "k": 2, "acc": 70.44925939527484, "bal": 70.44510477891195, "acc_recorded": 70.44925939527484}
+{"dataset": "philippine", "fold": 5, "method": "Powershap", "k": 17, "acc": 72.00391724813319, "bal": 71.99883019539263, "acc_recorded": 72.00391724813319}
+{"dataset": "philippine", "fold": 5, "method": "RoMIT", "k": 62, "acc": 72.43236626270046, "bal": 72.42802428897025, "acc_recorded": 72.43236626270046}
+{"dataset": "philippine", "fold": 6, "method": "ALL", "k": 243, "acc": 71.8815032439711, "bal": 71.88644419679572, "acc_recorded": 71.8815032439711}
+{"dataset": "philippine", "fold": 6, "method": "CASPER-t", "k": 140, "acc": 71.37960582690661, "bal": 71.38428417021078, "acc_recorded": 71.37960582690661}
+{"dataset": "philippine", "fold": 6, "method": "GrootCV", "k": 10, "acc": 72.78736687477047, "bal": 72.79107071527594, "acc_recorded": 72.78736687477047}
+{"dataset": "philippine", "fold": 6, "method": "Leshy", "k": 38, "acc": 72.5058146651977, "bal": 72.51103929670741, "acc_recorded": 72.5058146651977}
+{"dataset": "philippine", "fold": 6, "method": "MVR knockoff", "k": 11, "acc": 71.47753703023626, "bal": 71.48215250761129, "acc_recorded": 71.47753703023626}
+{"dataset": "philippine", "fold": 6, "method": "Powershap", "k": 18, "acc": 73.05667768392705, "bal": 73.0613048104648, "acc_recorded": 73.05667768392705}
+{"dataset": "philippine", "fold": 6, "method": "RoMIT", "k": 43, "acc": 73.36271269433225, "bal": 73.36680507396454, "acc_recorded": 73.36271269433225}
+{"dataset": "philippine", "fold": 7, "method": "ALL", "k": 243, "acc": 72.92330311198236, "bal": 72.92330311198236, "acc_recorded": 72.92330311198236}
+{"dataset": "philippine", "fold": 7, "method": "CASPER-t", "k": 152, "acc": 72.89879931389366, "bal": 72.89879931389366, "acc_recorded": 72.94780691007107}
+{"dataset": "philippine", "fold": 7, "method": "GrootCV", "k": 9, "acc": 74.87135506003429, "bal": 74.87135506003432, "acc_recorded": 74.87135506003429}
+{"dataset": "philippine", "fold": 7, "method": "Leshy", "k": 34, "acc": 74.55280568488115, "bal": 74.55280568488115, "acc_recorded": 74.55280568488115}
+{"dataset": "philippine", "fold": 7, "method": "MVR knockoff", "k": 1, "acc": 72.33521195785347, "bal": 72.33521195785347, "acc_recorded": 72.33521195785347}
+{"dataset": "philippine", "fold": 7, "method": "Powershap", "k": 30, "acc": 74.45479049252634, "bal": 74.45479049252634, "acc_recorded": 74.45479049252634}
+{"dataset": "philippine", "fold": 7, "method": "RoMIT", "k": 37, "acc": 74.5405537858368, "bal": 74.5405537858368, "acc_recorded": 74.5405537858368}
+{"dataset": "philippine", "fold": 8, "method": "ALL", "k": 243, "acc": 73.40112717471207, "bal": 73.40112717471207, "acc_recorded": 73.40112717471207}
+{"dataset": "philippine", "fold": 8, "method": "CASPER-t", "k": 151, "acc": 72.01666258270033, "bal": 72.01666258270032, "acc_recorded": 71.97990688556727}
+{"dataset": "philippine", "fold": 8, "method": "GrootCV", "k": 10, "acc": 74.45479049252634, "bal": 74.45479049252634, "acc_recorded": 74.45479049252634}
+{"dataset": "philippine", "fold": 8, "method": "Leshy", "k": 30, "acc": 73.67066895368781, "bal": 73.67066895368781, "acc_recorded": 73.67066895368781}
+{"dataset": "philippine", "fold": 8, "method": "MVR knockoff", "k": 5, "acc": 72.21269296740995, "bal": 72.21269296740995, "acc_recorded": 72.21269296740995}
+{"dataset": "philippine", "fold": 8, "method": "Powershap", "k": 26, "acc": 73.8544474393531, "bal": 73.8544474393531, "acc_recorded": 73.8544474393531}
+{"dataset": "philippine", "fold": 8, "method": "RoMIT", "k": 34, "acc": 74.05047782406274, "bal": 74.05047782406274, "acc_recorded": 74.05047782406274}
+{"dataset": "philippine", "fold": 9, "method": "ALL", "k": 243, "acc": 73.2663562852242, "bal": 73.2663562852242, "acc_recorded": 73.2663562852242}
+{"dataset": "philippine", "fold": 9, "method": "CASPER-t", "k": 150, "acc": 73.51139426611125, "bal": 73.51139426611125, "acc_recorded": 73.53589806419994}
+{"dataset": "philippine", "fold": 9, "method": "GrootCV", "k": 6, "acc": 75.39818671894145, "bal": 75.39818671894143, "acc_recorded": 75.39818671894145}
+{"dataset": "philippine", "fold": 9, "method": "Leshy", "k": 30, "acc": 74.20975251163931, "bal": 74.20975251163931, "acc_recorded": 74.20975251163931}
+{"dataset": "philippine", "fold": 9, "method": "MVR knockoff", "k": 3, "acc": 71.47757902474882, "bal": 71.47757902474883, "acc_recorded": 71.47757902474882}
+{"dataset": "philippine", "fold": 9, "method": "Powershap", "k": 20, "acc": 73.2663562852242, "bal": 73.2663562852242, "acc_recorded": 73.2663562852242}
+{"dataset": "philippine", "fold": 9, "method": "RoMIT", "k": 47, "acc": 73.73192844890958, "bal": 73.73192844890958, "acc_recorded": 73.73192844890958}

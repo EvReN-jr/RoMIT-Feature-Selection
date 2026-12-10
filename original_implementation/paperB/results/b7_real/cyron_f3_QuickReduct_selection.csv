@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+cyron,3,QuickReduct,5,6,72,0.03084731101989746,,"[""sex"", ""age"", ""Time"", ""Number_of_Warts"", ""Area""]"

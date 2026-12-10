@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+sonar,6,Boruta,19,60,166,13.65084195137024,,"[""feature_4"", ""feature_8"", ""feature_9"", ""feature_10"", ""feature_11"", ""feature_12"", ""feature_19"", ""feature_20"", ""feature_21"", ""feature_27"", ""feature_35"", ""feature_36"", ""feature_43"", ""feature_44"", ""feature_45"", ""feature_46"", ""feature_47"", ""feature_48"", ""feature_51""]"

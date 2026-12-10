@@ -1,0 +1,6 @@
+Powershap: median difference -0.10 points (RoMIT minus method), RoMIT higher/lower 2/9, p=0.175
+GrootCV: median difference -0.01 points (RoMIT minus method), RoMIT higher/lower 5/6, p=0.765
+Leshy: median difference -0.01 points (RoMIT minus method), RoMIT higher/lower 5/6, p=1.000
+MVR knockoff: median difference +0.93 points (RoMIT minus method), RoMIT higher/lower 8/3, p=0.083
+Boruta: median difference -0.01 points (RoMIT minus method), RoMIT higher/lower 5/6, p=0.898
+ALL here 83.59 vs paper ALL 84.22

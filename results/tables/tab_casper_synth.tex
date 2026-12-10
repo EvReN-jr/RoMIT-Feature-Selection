@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{\Meth{} against its predecessor \textsc{CASPER-t} on the 135 tasks of the second synthetic test set (seeds 200 to 204), both with their published defaults. AUC: ranking by $\hat\mu_f$ or by the mean drop of $\gamma$, against the relevant features. Top-$K$ F1: the $K$ highest-ranked features, $K$ being the size of the \Meth{} subset, which compares the scores at equal size. Subset F1 and share kept: the subsets returned by each selection rule. On the 30 noise-only tasks \textsc{CASPER-t} kept 52.1\% of the features and \Meth{} 1.0\%; \textsc{CASPER-t} selected features in every noise-only task, \Meth{} in 13\% of them. The false discovery proportion on signal tasks was 0.792 for \textsc{CASPER-t} and 0.130 for \Meth{}.}\label{tab:caspersynth}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{AUC} & \multicolumn{2}{c}{Top-$K$ F1} & \multicolumn{2}{c}{Subset F1} & \multicolumn{2}{c}{Share kept}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Family & C & R & C & R & C & R & C & R\\
+\midrule
+Linear & 0.54 & 0.97 & 0.22 & 0.82 & 0.27 & 0.81 & 0.57 & 0.06\\
+XOR & 0.48 & 0.99 & 0.16 & 0.64 & 0.21 & 0.64 & 0.46 & 0.02\\
+Redundant & 0.46 & 1.00 & 0.21 & 0.93 & 0.25 & 0.93 & 0.58 & 0.08\\
+Sonar-like & 0.54 & 0.86 & 0.09 & 0.36 & 0.41 & 0.36 & 0.52 & 0.07\\
+Many-weak & 0.54 & 0.88 & 0.14 & 0.46 & 0.31 & 0.49 & 0.56 & 0.09\\
+Three-class & 0.57 & 1.00 & 0.23 & 0.94 & 0.24 & 0.94 & 0.57 & 0.08\\
+Correlated blocks & 0.53 & 1.00 & 0.06 & 0.41 & 0.10 & 0.41 & 0.54 & 0.15\\
+Heteroscale & 0.50 & 0.98 & 0.14 & 0.92 & 0.22 & 0.94 & 0.55 & 0.08\\
+Block signal & 0.52 & 1.00 & 0.38 & 0.98 & 0.40 & 0.98 & 0.54 & 0.26\\
+Many-class & 0.53 & 1.00 & 0.36 & 0.98 & 0.32 & 0.98 & 0.51 & 0.23\\
+\midrule
+All signal tasks & 0.515 & 0.980 & 0.207 & 0.784 & 0.260 & 0.785 & 0.53 & 0.20\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize C: \textsc{CASPER-t}, R: \Meth{}.
+\end{table}

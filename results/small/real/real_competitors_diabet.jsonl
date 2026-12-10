@@ -1,0 +1,20 @@
+{"dataset": "diabet", "fold": 0, "method": "Boruta-100", "p": 10, "k": 6, "acc": 82.6645264847512, "time_select": 8.314146757125854, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 0, "method": "Boruta-100-full", "p": 10, "k": 4, "acc": 83.62760834670947, "time_select": 9.287611722946167, "error": null, "selected": [2, 3, 6, 8]}
+{"dataset": "diabet", "fold": 1, "method": "Boruta-100", "p": 10, "k": 5, "acc": 75.4414125200642, "time_select": 17.70675826072693, "error": null, "selected": [2, 3, 6, 7, 8]}
+{"dataset": "diabet", "fold": 1, "method": "Boruta-100-full", "p": 10, "k": 4, "acc": 74.79935794542537, "time_select": 9.084941387176514, "error": null, "selected": [2, 3, 6, 8]}
+{"dataset": "diabet", "fold": 2, "method": "Boruta-100", "p": 10, "k": 6, "acc": 75.81168831168831, "time_select": 19.744865655899048, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 2, "method": "Boruta-100-full", "p": 10, "k": 5, "acc": 74.83766233766234, "time_select": 10.24864411354065, "error": null, "selected": [2, 3, 7, 8, 9]}
+{"dataset": "diabet", "fold": 3, "method": "Boruta-100", "p": 10, "k": 7, "acc": 81.98051948051948, "time_select": 20.536592960357666, "error": null, "selected": [2, 3, 4, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 3, "method": "Boruta-100-full", "p": 10, "k": 6, "acc": 81.98051948051948, "time_select": 10.427513360977173, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 4, "method": "Boruta-100", "p": 10, "k": 6, "acc": 68.01948051948052, "time_select": 20.874822854995728, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 4, "method": "Boruta-100-full", "p": 10, "k": 6, "acc": 68.01948051948052, "time_select": 11.202975034713745, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 5, "method": "Boruta-100", "p": 10, "k": 6, "acc": 74.95987158908507, "time_select": 18.9581561088562, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 5, "method": "Boruta-100-full", "p": 10, "k": 5, "acc": 75.76243980738361, "time_select": 10.229290008544922, "error": null, "selected": [2, 3, 6, 7, 8]}
+{"dataset": "diabet", "fold": 6, "method": "Boruta-100", "p": 10, "k": 6, "acc": 79.93579454253612, "time_select": 19.496049165725708, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 6, "method": "Boruta-100-full", "p": 10, "k": 6, "acc": 79.93579454253612, "time_select": 10.69212794303894, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 7, "method": "Boruta-100", "p": 10, "k": 6, "acc": 77.75974025974025, "time_select": 18.74491858482361, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 7, "method": "Boruta-100-full", "p": 10, "k": 6, "acc": 77.75974025974025, "time_select": 10.0811448097229, "error": null, "selected": [2, 3, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 8, "method": "Boruta-100", "p": 10, "k": 8, "acc": 74.18831168831169, "time_select": 22.39582324028015, "error": null, "selected": [2, 3, 4, 5, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 8, "method": "Boruta-100-full", "p": 10, "k": 5, "acc": 76.94805194805195, "time_select": 11.561532735824585, "error": null, "selected": [2, 3, 6, 7, 8]}
+{"dataset": "diabet", "fold": 9, "method": "Boruta-100", "p": 10, "k": 7, "acc": 75.97402597402598, "time_select": 23.560805797576904, "error": null, "selected": [2, 3, 4, 6, 7, 8, 9]}
+{"dataset": "diabet", "fold": 9, "method": "Boruta-100-full", "p": 10, "k": 4, "acc": 75.16233766233766, "time_select": 10.369922637939453, "error": null, "selected": [2, 3, 6, 8]}

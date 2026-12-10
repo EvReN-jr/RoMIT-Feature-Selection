@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+cyron,8,Boruta,3,6,72,3.8262882232666016,,"[""age"", ""Time"", ""Type""]"

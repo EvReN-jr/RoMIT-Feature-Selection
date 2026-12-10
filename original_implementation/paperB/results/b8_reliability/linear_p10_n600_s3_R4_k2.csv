@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+linear,10,600,3,2,R4,55.03634977340698,5,5,1.0,1.0,1.0,0.0,0.0,"[0, 1, 2, 3, 4]"

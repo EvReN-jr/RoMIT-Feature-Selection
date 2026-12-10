@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+sonar,7,QuickReduct,9,60,166,0.7593371868133545,,"[""feature_0"", ""feature_1"", ""feature_2"", ""feature_8"", ""feature_11"", ""feature_16"", ""feature_23"", ""feature_45"", ""feature_55""]"

@@ -1,0 +1,80 @@
+{"dataset": "cyron", "fold": 0, "method": "ALL", "k": 6, "acc": 89.6825396825397, "bal": 89.6825396825397, "acc_recorded": 89.6825396825397}
+{"dataset": "cyron", "fold": 0, "method": "Boruta", "k": 3, "acc": 88.09523809523809, "bal": 88.09523809523809, "acc_recorded": 88.09523809523809}
+{"dataset": "cyron", "fold": 0, "method": "CASPER-t", "k": 2, "acc": 83.33333333333333, "bal": 83.33333333333333, "acc_recorded": 83.33333333333333}
+{"dataset": "cyron", "fold": 0, "method": "GrootCV", "k": 2, "acc": 91.26984126984127, "bal": 91.26984126984127, "acc_recorded": 91.26984126984127}
+{"dataset": "cyron", "fold": 0, "method": "Leshy", "k": 3, "acc": 88.09523809523809, "bal": 88.09523809523809, "acc_recorded": 88.09523809523809}
+{"dataset": "cyron", "fold": 0, "method": "MVR knockoff", "k": 4, "acc": 89.68253968253968, "bal": 89.68253968253968, "acc_recorded": 89.68253968253968}
+{"dataset": "cyron", "fold": 0, "method": "Powershap", "k": 2, "acc": 91.26984126984127, "bal": 91.26984126984127, "acc_recorded": 91.26984126984127}
+{"dataset": "cyron", "fold": 0, "method": "RoMIT", "k": 3, "acc": 88.09523809523809, "bal": 88.09523809523809, "acc_recorded": 88.09523809523809}
+{"dataset": "cyron", "fold": 1, "method": "ALL", "k": 6, "acc": 86.5079365079365, "bal": 86.50793650793649, "acc_recorded": 86.5079365079365}
+{"dataset": "cyron", "fold": 1, "method": "Boruta", "k": 3, "acc": 87.30158730158729, "bal": 87.30158730158729, "acc_recorded": 87.30158730158729}
+{"dataset": "cyron", "fold": 1, "method": "CASPER-t", "k": 4, "acc": 86.5079365079365, "bal": 86.5079365079365, "acc_recorded": 86.5079365079365}
+{"dataset": "cyron", "fold": 1, "method": "GrootCV", "k": 2, "acc": 81.74603174603175, "bal": 81.74603174603173, "acc_recorded": 81.74603174603175}
+{"dataset": "cyron", "fold": 1, "method": "Leshy", "k": 2, "acc": 81.74603174603175, "bal": 81.74603174603173, "acc_recorded": 81.74603174603175}
+{"dataset": "cyron", "fold": 1, "method": "MVR knockoff", "k": 3, "acc": 87.30158730158729, "bal": 87.30158730158729, "acc_recorded": 87.30158730158729}
+{"dataset": "cyron", "fold": 1, "method": "Powershap", "k": 2, "acc": 81.74603174603175, "bal": 81.74603174603173, "acc_recorded": 81.74603174603175}
+{"dataset": "cyron", "fold": 1, "method": "RoMIT", "k": 4, "acc": 86.5079365079365, "bal": 86.5079365079365, "acc_recorded": 86.5079365079365}
+{"dataset": "cyron", "fold": 2, "method": "ALL", "k": 6, "acc": 87.30158730158732, "bal": 86.96428571428572, "acc_recorded": 87.30158730158732}
+{"dataset": "cyron", "fold": 2, "method": "Boruta", "k": 3, "acc": 86.50793650793653, "bal": 86.07142857142858, "acc_recorded": 86.50793650793653}
+{"dataset": "cyron", "fold": 2, "method": "CASPER-t", "k": 4, "acc": 87.30158730158729, "bal": 86.96428571428572, "acc_recorded": 87.30158730158729}
+{"dataset": "cyron", "fold": 2, "method": "GrootCV", "k": 3, "acc": 86.50793650793653, "bal": 86.07142857142858, "acc_recorded": 86.50793650793653}
+{"dataset": "cyron", "fold": 2, "method": "Leshy", "k": 4, "acc": 86.50793650793653, "bal": 86.07142857142858, "acc_recorded": 86.50793650793653}
+{"dataset": "cyron", "fold": 2, "method": "MVR knockoff", "k": 2, "acc": 88.8888888888889, "bal": 88.75, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 2, "method": "Powershap", "k": 2, "acc": 88.8888888888889, "bal": 88.75, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 2, "method": "RoMIT", "k": 6, "acc": 87.30158730158732, "bal": 86.96428571428572, "acc_recorded": 87.30158730158732}
+{"dataset": "cyron", "fold": 3, "method": "ALL", "k": 6, "acc": 87.30158730158729, "bal": 85.89285714285715, "acc_recorded": 87.30158730158729}
+{"dataset": "cyron", "fold": 3, "method": "Boruta", "k": 3, "acc": 83.33333333333333, "bal": 81.60714285714286, "acc_recorded": 83.33333333333333}
+{"dataset": "cyron", "fold": 3, "method": "CASPER-t", "k": 4, "acc": 85.71428571428571, "bal": 84.46428571428572, "acc_recorded": 85.71428571428571}
+{"dataset": "cyron", "fold": 3, "method": "GrootCV", "k": 3, "acc": 83.33333333333333, "bal": 81.60714285714286, "acc_recorded": 83.33333333333333}
+{"dataset": "cyron", "fold": 3, "method": "Leshy", "k": 2, "acc": 97.61904761904762, "bal": 97.32142857142857, "acc_recorded": 97.61904761904762}
+{"dataset": "cyron", "fold": 3, "method": "MVR knockoff", "k": 3, "acc": 83.33333333333333, "bal": 81.60714285714286, "acc_recorded": 83.33333333333333}
+{"dataset": "cyron", "fold": 3, "method": "Powershap", "k": 1, "acc": 88.8888888888889, "bal": 88.03571428571429, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 3, "method": "RoMIT", "k": 4, "acc": 85.71428571428571, "bal": 84.46428571428572, "acc_recorded": 85.71428571428571}
+{"dataset": "cyron", "fold": 4, "method": "ALL", "k": 6, "acc": 84.92063492063492, "bal": 86.07142857142858, "acc_recorded": 84.92063492063492}
+{"dataset": "cyron", "fold": 4, "method": "Boruta", "k": 3, "acc": 84.92063492063491, "bal": 85.89285714285715, "acc_recorded": 84.92063492063491}
+{"dataset": "cyron", "fold": 4, "method": "CASPER-t", "k": 4, "acc": 75.39682539682539, "bal": 76.25, "acc_recorded": 75.39682539682539}
+{"dataset": "cyron", "fold": 4, "method": "GrootCV", "k": 2, "acc": 82.53968253968253, "bal": 83.75, "acc_recorded": 82.53968253968253}
+{"dataset": "cyron", "fold": 4, "method": "Leshy", "k": 2, "acc": 82.53968253968253, "bal": 83.75, "acc_recorded": 82.53968253968253}
+{"dataset": "cyron", "fold": 4, "method": "MVR knockoff", "k": 1, "acc": 67.46031746031747, "bal": 67.5, "acc_recorded": 67.46031746031747}
+{"dataset": "cyron", "fold": 4, "method": "Powershap", "k": 2, "acc": 82.53968253968253, "bal": 83.75, "acc_recorded": 82.53968253968253}
+{"dataset": "cyron", "fold": 4, "method": "RoMIT", "k": 4, "acc": 85.71428571428571, "bal": 86.96428571428572, "acc_recorded": 85.71428571428571}
+{"dataset": "cyron", "fold": 5, "method": "ALL", "k": 6, "acc": 84.12698412698413, "bal": 84.12698412698413, "acc_recorded": 84.12698412698413}
+{"dataset": "cyron", "fold": 5, "method": "Boruta", "k": 3, "acc": 84.12698412698413, "bal": 84.12698412698413, "acc_recorded": 84.12698412698413}
+{"dataset": "cyron", "fold": 5, "method": "CASPER-t", "k": 3, "acc": 87.30158730158732, "bal": 87.30158730158732, "acc_recorded": 87.30158730158732}
+{"dataset": "cyron", "fold": 5, "method": "GrootCV", "k": 3, "acc": 84.12698412698413, "bal": 84.12698412698413, "acc_recorded": 84.12698412698413}
+{"dataset": "cyron", "fold": 5, "method": "Leshy", "k": 3, "acc": 84.12698412698413, "bal": 84.12698412698413, "acc_recorded": 84.12698412698413}
+{"dataset": "cyron", "fold": 5, "method": "MVR knockoff", "k": 4, "acc": 81.74603174603173, "bal": 81.74603174603173, "acc_recorded": 81.74603174603173}
+{"dataset": "cyron", "fold": 5, "method": "Powershap", "k": 2, "acc": 90.47619047619048, "bal": 90.47619047619048, "acc_recorded": 90.47619047619048}
+{"dataset": "cyron", "fold": 5, "method": "RoMIT", "k": 4, "acc": 84.92063492063492, "bal": 84.92063492063492, "acc_recorded": 84.92063492063492}
+{"dataset": "cyron", "fold": 6, "method": "ALL", "k": 6, "acc": 87.30158730158732, "bal": 87.30158730158732, "acc_recorded": 87.30158730158732}
+{"dataset": "cyron", "fold": 6, "method": "Boruta", "k": 3, "acc": 84.92063492063491, "bal": 84.9206349206349, "acc_recorded": 84.92063492063491}
+{"dataset": "cyron", "fold": 6, "method": "CASPER-t", "k": 4, "acc": 85.7142857142857, "bal": 85.7142857142857, "acc_recorded": 85.7142857142857}
+{"dataset": "cyron", "fold": 6, "method": "GrootCV", "k": 2, "acc": 86.50793650793649, "bal": 86.50793650793649, "acc_recorded": 86.50793650793649}
+{"dataset": "cyron", "fold": 6, "method": "Leshy", "k": 2, "acc": 77.77777777777777, "bal": 77.77777777777777, "acc_recorded": 77.77777777777777}
+{"dataset": "cyron", "fold": 6, "method": "MVR knockoff", "k": 4, "acc": 86.50793650793649, "bal": 86.50793650793649, "acc_recorded": 86.50793650793649}
+{"dataset": "cyron", "fold": 6, "method": "Powershap", "k": 1, "acc": 74.60317460317461, "bal": 74.60317460317461, "acc_recorded": 74.60317460317461}
+{"dataset": "cyron", "fold": 6, "method": "RoMIT", "k": 3, "acc": 84.92063492063491, "bal": 84.9206349206349, "acc_recorded": 84.92063492063491}
+{"dataset": "cyron", "fold": 7, "method": "ALL", "k": 6, "acc": 93.65079365079364, "bal": 93.92857142857143, "acc_recorded": 93.65079365079364}
+{"dataset": "cyron", "fold": 7, "method": "Boruta", "k": 3, "acc": 93.65079365079364, "bal": 93.92857142857143, "acc_recorded": 93.65079365079364}
+{"dataset": "cyron", "fold": 7, "method": "CASPER-t", "k": 3, "acc": 84.92063492063492, "bal": 86.07142857142858, "acc_recorded": 84.92063492063492}
+{"dataset": "cyron", "fold": 7, "method": "GrootCV", "k": 3, "acc": 93.65079365079364, "bal": 93.92857142857143, "acc_recorded": 93.65079365079364}
+{"dataset": "cyron", "fold": 7, "method": "Leshy", "k": 3, "acc": 93.65079365079364, "bal": 93.92857142857143, "acc_recorded": 93.65079365079364}
+{"dataset": "cyron", "fold": 7, "method": "MVR knockoff", "k": 3, "acc": 93.65079365079364, "bal": 93.92857142857143, "acc_recorded": 93.65079365079364}
+{"dataset": "cyron", "fold": 7, "method": "Powershap", "k": 1, "acc": 85.7142857142857, "bal": 86.60714285714288, "acc_recorded": 85.7142857142857}
+{"dataset": "cyron", "fold": 7, "method": "RoMIT", "k": 4, "acc": 94.44444444444444, "bal": 94.64285714285714, "acc_recorded": 94.44444444444444}
+{"dataset": "cyron", "fold": 8, "method": "ALL", "k": 6, "acc": 81.74603174603173, "bal": 83.21428571428572, "acc_recorded": 81.74603174603173}
+{"dataset": "cyron", "fold": 8, "method": "Boruta", "k": 2, "acc": 76.19047619047619, "bal": 77.85714285714286, "acc_recorded": 76.19047619047619}
+{"dataset": "cyron", "fold": 8, "method": "CASPER-t", "k": 4, "acc": 79.36507936507937, "bal": 80.89285714285715, "acc_recorded": 79.36507936507937}
+{"dataset": "cyron", "fold": 8, "method": "GrootCV", "k": 3, "acc": 79.36507936507937, "bal": 81.07142857142857, "acc_recorded": 79.36507936507937}
+{"dataset": "cyron", "fold": 8, "method": "Leshy", "k": 2, "acc": 76.19047619047619, "bal": 77.85714285714286, "acc_recorded": 76.19047619047619}
+{"dataset": "cyron", "fold": 8, "method": "MVR knockoff", "k": 4, "acc": 80.15873015873015, "bal": 81.25, "acc_recorded": 80.15873015873015}
+{"dataset": "cyron", "fold": 8, "method": "Powershap", "k": 2, "acc": 76.19047619047619, "bal": 77.85714285714286, "acc_recorded": 76.19047619047619}
+{"dataset": "cyron", "fold": 8, "method": "RoMIT", "k": 4, "acc": 83.33333333333331, "bal": 84.64285714285714, "acc_recorded": 83.33333333333331}
+{"dataset": "cyron", "fold": 9, "method": "ALL", "k": 6, "acc": 94.44444444444446, "bal": 94.46428571428571, "acc_recorded": 94.44444444444446}
+{"dataset": "cyron", "fold": 9, "method": "Boruta", "k": 3, "acc": 92.85714285714286, "bal": 93.03571428571429, "acc_recorded": 92.85714285714286}
+{"dataset": "cyron", "fold": 9, "method": "CASPER-t", "k": 4, "acc": 90.47619047619048, "bal": 90.53571428571429, "acc_recorded": 90.47619047619048}
+{"dataset": "cyron", "fold": 9, "method": "GrootCV", "k": 2, "acc": 88.8888888888889, "bal": 89.10714285714285, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 9, "method": "Leshy", "k": 2, "acc": 88.8888888888889, "bal": 89.10714285714285, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 9, "method": "MVR knockoff", "k": 2, "acc": 88.8888888888889, "bal": 89.10714285714285, "acc_recorded": 88.8888888888889}
+{"dataset": "cyron", "fold": 9, "method": "Powershap", "k": 1, "acc": 80.15873015873017, "bal": 78.92857142857143, "acc_recorded": 80.15873015873017}
+{"dataset": "cyron", "fold": 9, "method": "RoMIT", "k": 3, "acc": 92.85714285714286, "bal": 93.03571428571429, "acc_recorded": 92.85714285714286}

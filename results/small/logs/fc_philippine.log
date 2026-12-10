@@ -1,0 +1,10 @@
+{'dataset': 'philippine', 'fold': 0, 'n': 4665, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08150000420147782, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 1, 'n': 4665, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08549473772820022, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 2, 'n': 4666, 'p': 308, 'kept': 244, 'perms': 243756, 'max_abs_rho': 0.08222175028190153, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 3, 'n': 4666, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08975884763385424, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 4, 'n': 4666, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08314069534973692, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 5, 'n': 4665, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08859102462111951, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 6, 'n': 4665, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08101730857527177, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 7, 'n': 4666, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08756165551572966, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 8, 'n': 4666, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.07932356055446589, 'n_over_098': 0}
+{'dataset': 'philippine', 'fold': 9, 'n': 4666, 'p': 308, 'kept': 243, 'perms': 242757, 'max_abs_rho': 0.08410966920572646, 'n_over_098': 0}

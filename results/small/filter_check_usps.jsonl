@@ -1,0 +1,10 @@
+{"dataset": "usps", "fold": 0, "n": 7438, "p": 256, "kept": 242, "perms": 241758, "max_abs_rho": 0.0733879086416395, "n_over_098": 0}
+{"dataset": "usps", "fold": 1, "n": 7438, "p": 256, "kept": 246, "perms": 245754, "max_abs_rho": 0.0641172621107279, "n_over_098": 0}
+{"dataset": "usps", "fold": 2, "n": 7438, "p": 256, "kept": 244, "perms": 243756, "max_abs_rho": 0.06687769666289574, "n_over_098": 0}
+{"dataset": "usps", "fold": 3, "n": 7439, "p": 256, "kept": 246, "perms": 245754, "max_abs_rho": 0.06904336859235281, "n_over_098": 0}
+{"dataset": "usps", "fold": 4, "n": 7439, "p": 256, "kept": 246, "perms": 245754, "max_abs_rho": 0.06865601722964296, "n_over_098": 0}
+{"dataset": "usps", "fold": 5, "n": 7438, "p": 256, "kept": 244, "perms": 243756, "max_abs_rho": 0.06684121694651758, "n_over_098": 0}
+{"dataset": "usps", "fold": 6, "n": 7438, "p": 256, "kept": 247, "perms": 246753, "max_abs_rho": 0.06579616136877624, "n_over_098": 0}
+{"dataset": "usps", "fold": 7, "n": 7438, "p": 256, "kept": 246, "perms": 245754, "max_abs_rho": 0.06714382990507824, "n_over_098": 0}
+{"dataset": "usps", "fold": 8, "n": 7439, "p": 256, "kept": 244, "perms": 243756, "max_abs_rho": 0.06318570876988365, "n_over_098": 0}
+{"dataset": "usps", "fold": 9, "n": 7439, "p": 256, "kept": 245, "perms": 244755, "max_abs_rho": 0.06374612244237782, "n_over_098": 0}

@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+noise,50,600,1,3,R3,145.85759139060974,0,0,,,,0.0,0.0,[]

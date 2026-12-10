@@ -1,0 +1,80 @@
+parkinson 0 ALL 89.01 (89.01) bal 87.30
+parkinson 0 Boruta 89.01 (89.01) bal 87.30
+parkinson 0 CASPER-t 91.58 (91.58) bal 86.75
+parkinson 0 GrootCV 91.58 (91.58) bal 86.19
+parkinson 0 Leshy 91.94 (91.94) bal 86.43
+parkinson 0 MVR knockoff 88.64 (88.64) bal 84.84
+parkinson 0 Powershap 84.62 (84.62) bal 73.33
+parkinson 0 RoMIT 90.11 (90.11) bal 86.35
+parkinson 1 ALL 86.81 (86.81) bal 86.98
+parkinson 1 Boruta 86.08 (86.08) bal 85.95
+parkinson 1 CASPER-t 89.01 (89.01) bal 87.30
+parkinson 1 GrootCV 86.45 (86.45) bal 83.97
+parkinson 1 Leshy 86.08 (86.08) bal 83.73
+parkinson 1 MVR knockoff 85.71 (85.71) bal 83.49
+parkinson 1 Powershap 86.45 (86.45) bal 85.63
+parkinson 1 RoMIT 88.64 (88.64) bal 85.40
+parkinson 2 ALL 85.71 (85.71) bal 88.05
+parkinson 2 Boruta 83.52 (83.52) bal 86.58
+parkinson 2 CASPER-t 82.78 (82.78) bal 86.55
+parkinson 2 GrootCV 84.25 (84.25) bal 86.60
+parkinson 2 Leshy 82.42 (82.42) bal 83.97
+parkinson 2 MVR knockoff 74.36 (74.36) bal 50.00
+parkinson 2 Powershap 86.45 (86.45) bal 89.01
+parkinson 2 RoMIT 86.81 (86.81) bal 85.99
+parkinson 3 ALL 82.78 (82.78) bal 75.32
+parkinson 3 Boruta 85.35 (85.35) bal 78.45
+parkinson 3 CASPER-t 83.15 (83.15) bal 75.10
+parkinson 3 GrootCV 82.42 (82.42) bal 74.14
+parkinson 3 Leshy 84.62 (84.62) bal 76.08
+parkinson 3 MVR knockoff 74.36 (74.36) bal 50.00
+parkinson 3 Powershap 80.22 (80.22) bal 70.32
+parkinson 3 RoMIT 84.25 (84.25) bal 75.84
+parkinson 4 ALL 82.05 (82.05) bal 77.17
+parkinson 4 Boruta 82.78 (82.78) bal 79.06
+parkinson 4 CASPER-t 81.68 (81.68) bal 75.52
+parkinson 4 GrootCV 80.22 (80.22) bal 75.00
+parkinson 4 Leshy 82.05 (82.05) bal 76.23
+parkinson 4 MVR knockoff 77.29 (77.29) bal 68.35
+parkinson 4 Powershap 81.32 (81.32) bal 76.67
+parkinson 4 RoMIT 81.68 (81.68) bal 76.92
+parkinson 5 ALL 88.28 (88.28) bal 91.27
+parkinson 5 Boruta 89.01 (89.01) bal 90.63
+parkinson 5 CASPER-t 88.28 (88.28) bal 87.94
+parkinson 5 GrootCV 92.31 (92.31) bal 93.33
+parkinson 5 Leshy 93.04 (93.04) bal 94.92
+parkinson 5 MVR knockoff 87.55 (87.55) bal 85.24
+parkinson 5 Powershap 90.84 (90.84) bal 89.60
+parkinson 5 RoMIT 92.67 (92.67) bal 94.13
+parkinson 6 ALL 83.15 (83.15) bal 81.27
+parkinson 6 Boruta 82.78 (82.78) bal 81.03
+parkinson 6 CASPER-t 86.81 (86.81) bal 85.32
+parkinson 6 GrootCV 84.25 (84.25) bal 83.10
+parkinson 6 Leshy 84.25 (84.25) bal 83.10
+parkinson 6 MVR knockoff 80.22 (80.22) bal 79.37
+parkinson 6 Powershap 82.78 (82.78) bal 81.03
+parkinson 6 RoMIT 82.42 (82.42) bal 82.46
+parkinson 7 ALL 81.32 (81.32) bal 76.67
+parkinson 7 Boruta 80.22 (80.22) bal 76.87
+parkinson 7 CASPER-t 78.75 (78.75) bal 73.08
+parkinson 7 GrootCV 80.59 (80.59) bal 74.31
+parkinson 7 Leshy 80.59 (80.59) bal 74.31
+parkinson 7 MVR knockoff 77.29 (77.29) bal 68.82
+parkinson 7 Powershap 80.95 (80.95) bal 74.09
+parkinson 7 RoMIT 80.22 (80.22) bal 73.13
+parkinson 8 ALL 81.68 (81.68) bal 77.39
+parkinson 8 Boruta 79.85 (79.85) bal 73.82
+parkinson 8 CASPER-t 84.25 (84.25) bal 77.24
+parkinson 8 GrootCV 82.42 (82.42) bal 74.14
+parkinson 8 Leshy 79.49 (79.49) bal 71.23
+parkinson 8 MVR knockoff 74.36 (74.36) bal 50.00
+parkinson 8 Powershap 81.68 (81.68) bal 73.18
+parkinson 8 RoMIT 81.68 (81.68) bal 73.65
+parkinson 9 ALL 90.48 (90.48) bal 87.04
+parkinson 9 Boruta 90.11 (90.11) bal 85.39
+parkinson 9 CASPER-t 88.28 (88.28) bal 85.10
+parkinson 9 GrootCV 89.74 (89.74) bal 84.68
+parkinson 9 Leshy 88.64 (88.64) bal 83.00
+parkinson 9 MVR knockoff 84.98 (84.98) bal 78.67
+parkinson 9 Powershap 90.48 (90.48) bal 84.70
+parkinson 9 RoMIT 89.74 (89.74) bal 84.68

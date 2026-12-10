@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,3,QuickReduct,8,26,455,0.3897724151611328,,"[""mean texture"", ""radius error"", ""concavity error"", ""worst texture"", ""worst area"", ""worst smoothness"", ""worst compactness"", ""worst concave points""]"

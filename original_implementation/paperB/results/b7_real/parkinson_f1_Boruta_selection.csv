@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+parkinson,1,Boruta,15,18,156,8.028028726577759,,"[""MDVP:Fo(Hz)"", ""MDVP:Fhi(Hz)"", ""MDVP:Flo(Hz)"", ""MDVP:PPQ"", ""Jitter:DDP"", ""MDVP:Shimmer(dB)"", ""Shimmer:APQ5"", ""MDVP:APQ"", ""Shimmer:DDA"", ""NHR"", ""DFA"", ""spread1"", ""spread2"", ""D2"", ""PPE""]"

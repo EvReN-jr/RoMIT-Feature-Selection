@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+hillvalley,2,QuickReduct,13,100,969,2.424018621444702,,"[""V1"", ""V14"", ""V23"", ""V25"", ""V29"", ""V36"", ""V44"", ""V45"", ""V51"", ""V64"", ""V70"", ""V80"", ""V86""]"

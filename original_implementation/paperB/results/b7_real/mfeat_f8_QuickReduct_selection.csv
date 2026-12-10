@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+mfeat,8,QuickReduct,9,180,1600,9.2734694480896,,"[""att1"", ""att16"", ""att30"", ""att116"", ""att132"", ""att133"", ""att190"", ""att193"", ""att202""]"

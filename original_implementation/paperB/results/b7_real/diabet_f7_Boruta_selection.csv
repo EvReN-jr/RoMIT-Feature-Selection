@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+diabet,7,Boruta,6,10,353,5.671901226043701,,"[""bmi"", ""bp"", ""s3"", ""s4"", ""s5"", ""s6""]"

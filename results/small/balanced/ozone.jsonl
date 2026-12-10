@@ -1,0 +1,80 @@
+{"dataset": "ozone", "fold": 0, "method": "ALL", "k": 52, "acc": 89.37728937728939, "bal": 66.85150375939848, "acc_recorded": 89.37728937728939}
+{"dataset": "ozone", "fold": 0, "method": "Boruta", "k": 34, "acc": 89.32093547478163, "bal": 66.82142857142857, "acc_recorded": 89.32093547478163}
+{"dataset": "ozone", "fold": 0, "method": "CASPER-t", "k": 30, "acc": 88.78557340095801, "bal": 67.57659774436091, "acc_recorded": 88.78557340095801}
+{"dataset": "ozone", "fold": 0, "method": "GrootCV", "k": 11, "acc": 88.08114961961114, "bal": 65.53524436090227, "acc_recorded": 88.08114961961114}
+{"dataset": "ozone", "fold": 0, "method": "Leshy", "k": 19, "acc": 89.06734291349674, "bal": 66.47791353383458, "acc_recorded": 89.06734291349674}
+{"dataset": "ozone", "fold": 0, "method": "MVR knockoff", "k": 4, "acc": 88.4756269371654, "bal": 64.91306390977442, "acc_recorded": 88.4756269371654}
+{"dataset": "ozone", "fold": 0, "method": "Powershap", "k": 2, "acc": 87.17948717948717, "bal": 60.474154135338345, "acc_recorded": 87.17948717948717}
+{"dataset": "ozone", "fold": 0, "method": "RoMIT", "k": 2, "acc": 82.69935193012117, "bal": 57.04229323308271, "acc_recorded": 82.69935193012117}
+{"dataset": "ozone", "fold": 1, "method": "ALL", "k": 53, "acc": 87.71484925331079, "bal": 70.96052631578947, "acc_recorded": 87.71484925331079}
+{"dataset": "ozone", "fold": 1, "method": "Boruta", "k": 30, "acc": 87.6866723020569, "bal": 71.15366541353384, "acc_recorded": 87.6866723020569}
+{"dataset": "ozone", "fold": 1, "method": "CASPER-t", "k": 23, "acc": 87.1513102282333, "bal": 66.91259398496241, "acc_recorded": 87.1513102282333}
+{"dataset": "ozone", "fold": 1, "method": "GrootCV", "k": 12, "acc": 86.33417864187095, "bal": 66.4765037593985, "acc_recorded": 86.33417864187095}
+{"dataset": "ozone", "fold": 1, "method": "Leshy", "k": 17, "acc": 87.8275570583263, "bal": 68.93890977443607, "acc_recorded": 87.8275570583263}
+{"dataset": "ozone", "fold": 1, "method": "MVR knockoff", "k": 10, "acc": 87.94026486334178, "bal": 68.7908834586466, "acc_recorded": 87.94026486334178}
+{"dataset": "ozone", "fold": 1, "method": "Powershap", "k": 7, "acc": 86.75683291067905, "bal": 67.11842105263159, "acc_recorded": 86.75683291067905}
+{"dataset": "ozone", "fold": 1, "method": "RoMIT", "k": 2, "acc": 83.48830656522964, "bal": 56.422462406015036, "acc_recorded": 83.48830656522964}
+{"dataset": "ozone", "fold": 2, "method": "ALL", "k": 54, "acc": 87.48943364327981, "bal": 68.75845864661653, "acc_recorded": 87.48943364327981}
+{"dataset": "ozone", "fold": 2, "method": "Boruta", "k": 35, "acc": 86.70047900817133, "bal": 68.12922932330827, "acc_recorded": 86.70047900817133}
+{"dataset": "ozone", "fold": 2, "method": "CASPER-t", "k": 23, "acc": 85.54522400676248, "bal": 64.18186090225564, "acc_recorded": 85.54522400676248}
+{"dataset": "ozone", "fold": 2, "method": "GrootCV", "k": 10, "acc": 87.43307974077206, "bal": 67.06296992481204, "acc_recorded": 87.43307974077206}
+{"dataset": "ozone", "fold": 2, "method": "Leshy", "k": 20, "acc": 87.32037193575655, "bal": 66.58646616541353, "acc_recorded": 87.32037193575655}
+{"dataset": "ozone", "fold": 2, "method": "MVR knockoff", "k": 1, "acc": 75.00704423781347, "bal": 56.892387218045116, "acc_recorded": 75.00704423781347}
+{"dataset": "ozone", "fold": 2, "method": "Powershap", "k": 9, "acc": 87.54578754578753, "bal": 66.4985902255639, "acc_recorded": 87.54578754578753}
+{"dataset": "ozone", "fold": 2, "method": "RoMIT", "k": 3, "acc": 85.48887010425472, "bal": 58.32283834586466, "acc_recorded": 85.48887010425472}
+{"dataset": "ozone", "fold": 3, "method": "ALL", "k": 52, "acc": 88.22203437588053, "bal": 69.98214285714288, "acc_recorded": 88.22203437588053}
+{"dataset": "ozone", "fold": 3, "method": "Boruta", "k": 30, "acc": 88.70104254719641, "bal": 69.40507518796991, "acc_recorded": 88.72921949845026}
+{"dataset": "ozone", "fold": 3, "method": "CASPER-t", "k": 28, "acc": 89.23640462102, "bal": 70.73167293233082, "acc_recorded": 89.23640462102}
+{"dataset": "ozone", "fold": 3, "method": "GrootCV", "k": 12, "acc": 88.53198083967315, "bal": 68.48214285714285, "acc_recorded": 88.53198083967315}
+{"dataset": "ozone", "fold": 3, "method": "Leshy", "k": 17, "acc": 88.4756269371654, "bal": 68.66024436090227, "acc_recorded": 88.4756269371654}
+{"dataset": "ozone", "fold": 3, "method": "MVR knockoff", "k": 11, "acc": 89.15187376725838, "bal": 68.81296992481202, "acc_recorded": 89.15187376725838}
+{"dataset": "ozone", "fold": 3, "method": "Powershap", "k": 7, "acc": 88.10932657086504, "bal": 66.79934210526316, "acc_recorded": 88.10932657086504}
+{"dataset": "ozone", "fold": 3, "method": "RoMIT", "k": 1, "acc": 78.21921668075514, "bal": 55.6921992481203, "acc_recorded": 78.21921668075514}
+{"dataset": "ozone", "fold": 4, "method": "ALL", "k": 52, "acc": 89.18690005646528, "bal": 70.70806962025317, "acc_recorded": 89.18690005646528}
+{"dataset": "ozone", "fold": 4, "method": "Boruta", "k": 31, "acc": 88.76341050254094, "bal": 69.23316003616637, "acc_recorded": 88.73517786561264}
+{"dataset": "ozone", "fold": 4, "method": "CASPER-t", "k": 30, "acc": 88.42461885940146, "bal": 69.05232820976492, "acc_recorded": 88.42461885940146}
+{"dataset": "ozone", "fold": 4, "method": "GrootCV", "k": 8, "acc": 88.93280632411067, "bal": 68.4909960819771, "acc_recorded": 88.93280632411067}
+{"dataset": "ozone", "fold": 4, "method": "Leshy", "k": 19, "acc": 88.8763410502541, "bal": 68.46085744424352, "acc_recorded": 88.8763410502541}
+{"dataset": "ozone", "fold": 4, "method": "MVR knockoff", "k": 0, "acc": 93.67588932806325, "bal": 50.0, "acc_recorded": 93.67588932806325}
+{"dataset": "ozone", "fold": 4, "method": "Powershap", "k": 5, "acc": 89.75155279503106, "bal": 66.22212176009646, "acc_recorded": 89.75155279503106}
+{"dataset": "ozone", "fold": 4, "method": "RoMIT", "k": 2, "acc": 84.58498023715414, "bal": 56.80379746835443, "acc_recorded": 84.58498023715414}
+{"dataset": "ozone", "fold": 5, "method": "ALL", "k": 53, "acc": 88.50380388841927, "bal": 71.79793233082707, "acc_recorded": 88.50380388841927}
+{"dataset": "ozone", "fold": 5, "method": "Boruta", "k": 34, "acc": 88.64468864468866, "bal": 72.0812969924812, "acc_recorded": 88.64468864468866}
+{"dataset": "ozone", "fold": 5, "method": "CASPER-t", "k": 29, "acc": 87.1513102282333, "bal": 66.70441729323309, "acc_recorded": 87.1513102282333}
+{"dataset": "ozone", "fold": 5, "method": "GrootCV", "k": 10, "acc": 87.32037193575654, "bal": 69.0845864661654, "acc_recorded": 87.32037193575654}
+{"dataset": "ozone", "fold": 5, "method": "Leshy", "k": 14, "acc": 88.02479571710342, "bal": 69.46052631578948, "acc_recorded": 88.02479571710342}
+{"dataset": "ozone", "fold": 5, "method": "MVR knockoff", "k": 4, "acc": 87.32037193575655, "bal": 66.17011278195488, "acc_recorded": 87.32037193575655}
+{"dataset": "ozone", "fold": 5, "method": "Powershap", "k": 10, "acc": 88.10932657086504, "bal": 69.08928571428571, "acc_recorded": 88.10932657086504}
+{"dataset": "ozone", "fold": 5, "method": "RoMIT", "k": 4, "acc": 85.46069315300085, "bal": 58.932330827067666, "acc_recorded": 85.46069315300085}
+{"dataset": "ozone", "fold": 6, "method": "ALL", "k": 52, "acc": 87.46125669202593, "bal": 69.15977443609023, "acc_recorded": 87.46125669202593}
+{"dataset": "ozone", "fold": 6, "method": "Boruta", "k": 30, "acc": 86.70047900817133, "bal": 68.54558270676692, "acc_recorded": 86.70047900817133}
+{"dataset": "ozone", "fold": 6, "method": "CASPER-t", "k": 22, "acc": 86.41870949563257, "bal": 67.5625, "acc_recorded": 86.41870949563257}
+{"dataset": "ozone", "fold": 6, "method": "GrootCV", "k": 11, "acc": 86.8131868131868, "bal": 66.73214285714286, "acc_recorded": 86.8131868131868}
+{"dataset": "ozone", "fold": 6, "method": "Leshy", "k": 20, "acc": 87.71484925331079, "bal": 69.08693609022556, "acc_recorded": 87.71484925331079}
+{"dataset": "ozone", "fold": 6, "method": "MVR knockoff", "k": 4, "acc": 87.54578754578756, "bal": 64.41682330827068, "acc_recorded": 87.54578754578756}
+{"dataset": "ozone", "fold": 6, "method": "Powershap", "k": 9, "acc": 88.30656522964216, "bal": 68.36184210526316, "acc_recorded": 88.30656522964216}
+{"dataset": "ozone", "fold": 6, "method": "RoMIT", "k": 3, "acc": 84.55903071287686, "bal": 58.03477443609023, "acc_recorded": 84.55903071287686}
+{"dataset": "ozone", "fold": 7, "method": "ALL", "k": 54, "acc": 88.67286559594251, "bal": 72.30451127819549, "acc_recorded": 88.67286559594251}
+{"dataset": "ozone", "fold": 7, "method": "Boruta", "k": 31, "acc": 87.88391096083404, "bal": 71.05075187969926, "acc_recorded": 87.88391096083404}
+{"dataset": "ozone", "fold": 7, "method": "CASPER-t", "k": 29, "acc": 88.25021132713441, "bal": 70.41353383458647, "acc_recorded": 88.25021132713441}
+{"dataset": "ozone", "fold": 7, "method": "GrootCV", "k": 10, "acc": 87.74302620456467, "bal": 71.18374060150376, "acc_recorded": 87.74302620456467}
+{"dataset": "ozone", "fold": 7, "method": "Leshy", "k": 18, "acc": 88.22203437588053, "bal": 72.48026315789475, "acc_recorded": 88.22203437588053}
+{"dataset": "ozone", "fold": 7, "method": "MVR knockoff", "k": 0, "acc": 93.68836291913215, "bal": 50.0, "acc_recorded": 93.68836291913215}
+{"dataset": "ozone", "fold": 7, "method": "Powershap", "k": 11, "acc": 88.39109608340377, "bal": 72.15413533834587, "acc_recorded": 88.39109608340377}
+{"dataset": "ozone", "fold": 7, "method": "RoMIT", "k": 5, "acc": 87.74302620456467, "bal": 58.901315789473685, "acc_recorded": 87.74302620456467}
+{"dataset": "ozone", "fold": 8, "method": "ALL", "k": 52, "acc": 88.67286559594251, "bal": 67.1000939849624, "acc_recorded": 88.67286559594251}
+{"dataset": "ozone", "fold": 8, "method": "Boruta", "k": 31, "acc": 88.50380388841927, "bal": 67.21804511278195, "acc_recorded": 88.50380388841927}
+{"dataset": "ozone", "fold": 8, "method": "CASPER-t", "k": 27, "acc": 88.61651169343477, "bal": 66.02913533834587, "acc_recorded": 88.61651169343477}
+{"dataset": "ozone", "fold": 8, "method": "GrootCV", "k": 8, "acc": 89.1518737672584, "bal": 65.0657894736842, "acc_recorded": 89.1518737672584}
+{"dataset": "ozone", "fold": 8, "method": "Leshy", "k": 16, "acc": 89.01098901098902, "bal": 66.65601503759399, "acc_recorded": 89.01098901098902}
+{"dataset": "ozone", "fold": 8, "method": "MVR knockoff", "k": 1, "acc": 82.38940546632854, "bal": 61.66494360902256, "acc_recorded": 82.38940546632854}
+{"dataset": "ozone", "fold": 8, "method": "Powershap", "k": 5, "acc": 89.01098901098902, "bal": 63.533364661654126, "acc_recorded": 89.01098901098902}
+{"dataset": "ozone", "fold": 8, "method": "RoMIT", "k": 2, "acc": 84.13637644406874, "bal": 56.560150375939855, "acc_recorded": 84.13637644406874}
+{"dataset": "ozone", "fold": 9, "method": "ALL", "k": 54, "acc": 88.45285149632976, "bal": 66.56965792646173, "acc_recorded": 88.45285149632976}
+{"dataset": "ozone", "fold": 9, "method": "Boruta", "k": 36, "acc": 88.93280632411067, "bal": 66.6176913803496, "acc_recorded": 88.93280632411067}
+{"dataset": "ozone", "fold": 9, "method": "CASPER-t", "k": 26, "acc": 88.53754940711462, "bal": 67.03115581675709, "acc_recorded": 88.53754940711462}
+{"dataset": "ozone", "fold": 9, "method": "GrootCV", "k": 9, "acc": 88.50931677018633, "bal": 65.9753616636528, "acc_recorded": 88.50931677018633}
+{"dataset": "ozone", "fold": 9, "method": "Leshy", "k": 19, "acc": 88.56578204404292, "bal": 66.21364526823388, "acc_recorded": 88.56578204404292}
+{"dataset": "ozone", "fold": 9, "method": "MVR knockoff", "k": 4, "acc": 87.8317334839074, "bal": 58.53676913803497, "acc_recorded": 87.8317334839074}
+{"dataset": "ozone", "fold": 9, "method": "Powershap", "k": 7, "acc": 87.32354601919819, "bal": 65.13430530440024, "acc_recorded": 87.32354601919819}
+{"dataset": "ozone", "fold": 9, "method": "RoMIT", "k": 2, "acc": 83.99209486166008, "bal": 56.071051838456896, "acc_recorded": 83.99209486166008}

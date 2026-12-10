@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,2,knockoff,4,26,455,8.526510953903198,,"[""area error"", ""worst texture"", ""worst area"", ""worst concave points""]"

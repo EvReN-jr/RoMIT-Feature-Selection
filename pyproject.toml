@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romit"
+version = "1.0.0"
+description = "RoMIT: feature selection by marginal permutation tests on neighbourhood rough membership"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Uğur Yiğit" },
+  { name = "Kenan Evren Boyabatlı" },
+]
+dependencies = ["numpy>=1.23", "scipy>=1.9", "scikit-learn>=1.2", "numba>=0.57"]
+
+[project.optional-dependencies]
+experiments = ["pandas", "pyarrow", "openpyxl", "xgboost", "lightgbm", "boruta", "shap",
+               "powershap", "shap-select", "arfs", "knockpy", "catboost", "statsmodels", "pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

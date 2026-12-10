@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+banknote,6,FRFS,2,4,1097,0.20430994033813477,,"[""V1"", ""V3""]"

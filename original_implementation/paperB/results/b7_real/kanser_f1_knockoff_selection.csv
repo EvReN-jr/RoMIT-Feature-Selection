@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,1,knockoff,10,26,455,9.269137382507324,,"[""mean texture"", ""mean concave points"", ""area error"", ""compactness error"", ""fractal dimension error"", ""worst texture"", ""worst area"", ""worst concavity"", ""worst concave points"", ""worst symmetry""]"

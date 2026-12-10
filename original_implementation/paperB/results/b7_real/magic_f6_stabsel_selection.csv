@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,6,stabsel,1,10,15216,3.5502142906188965,,"[""fAlpha""]"

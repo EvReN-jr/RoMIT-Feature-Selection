@@ -1,0 +1,9 @@
+Dataset,Fold,Method,Kind,Classifier,K,ACCU,F1_S,AUC
+banknote,1,stabsel,own,GBC,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,GNB,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,LDA,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,LOGREG,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,RFC,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,SVC,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,XGBC,0,0.5563636363636364,0.0,0.5
+banknote,1,stabsel,own,HYBRID,0,0.5563636363636364,0.0,0.5

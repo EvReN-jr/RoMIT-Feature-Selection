@@ -1,0 +1,2 @@
+family,p,n,seed,null_seed,rule,seconds,K,TP,precision,recall,F1,FDP,FSR,sel
+multiclass,100,600,0,2,R4,80.86649060249329,0,0,,0.0,0.0,0.0,0.0,[]

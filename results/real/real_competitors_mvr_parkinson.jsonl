@@ -1,0 +1,5 @@
+{"dataset": "parkinson", "fold": 5, "method": "MVR knockoff", "p": 19, "k": 3, "acc": 87.54578754578753, "time_select": 0.6528644561767578, "error": null, "selected": [9, 15, 16]}
+{"dataset": "parkinson", "fold": 6, "method": "MVR knockoff", "p": 19, "k": 3, "acc": 80.21978021978022, "time_select": 0.9433822631835938, "error": null, "selected": [14, 15, 17]}
+{"dataset": "parkinson", "fold": 7, "method": "MVR knockoff", "p": 18, "k": 2, "acc": 77.2893772893773, "time_select": 0.9164495468139648, "error": null, "selected": [14, 15]}
+{"dataset": "parkinson", "fold": 8, "method": "MVR knockoff", "p": 19, "k": 0, "acc": 74.35897435897436, "time_select": 0.3628816604614258, "error": null, "selected": []}
+{"dataset": "parkinson", "fold": 9, "method": "MVR knockoff", "p": 16, "k": 3, "acc": 84.98168498168498, "time_select": 1.448986530303955, "error": null, "selected": [7, 12, 14]}

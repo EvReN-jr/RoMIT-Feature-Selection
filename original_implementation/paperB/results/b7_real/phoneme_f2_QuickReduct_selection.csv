@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+phoneme,2,QuickReduct,5,5,4323,0.09861445426940918,,"[""V1"", ""V2"", ""V3"", ""V4"", ""V5""]"

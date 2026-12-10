@@ -1,0 +1,2 @@
+scenario,config,rep,p,m0,R,V,FDP,any_false,TP,n_signal,seconds
+partial,xor_50_600,338,50,48,3,1,0.3333333333333333,1,2,2,46.8446683883667

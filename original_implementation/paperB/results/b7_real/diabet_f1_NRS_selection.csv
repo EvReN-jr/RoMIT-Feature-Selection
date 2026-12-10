@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+diabet,1,NRS,9,10,353,0.7358591556549072,,"[""age"", ""sex"", ""bmi"", ""bp"", ""s2"", ""s3"", ""s4"", ""s5"", ""s6""]"

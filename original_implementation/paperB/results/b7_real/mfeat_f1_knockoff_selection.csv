@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+mfeat,1,knockoff,7,181,1600,181.3717360496521,,"[""att65"", ""att135"", ""att161"", ""att190"", ""att193"", ""att198"", ""att213""]"

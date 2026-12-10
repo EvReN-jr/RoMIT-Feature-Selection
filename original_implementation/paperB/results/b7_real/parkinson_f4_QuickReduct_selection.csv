@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+parkinson,4,QuickReduct,7,19,156,0.1666395664215088,,"[""MDVP:Fo(Hz)"", ""Jitter:DDP"", ""Shimmer:DDA"", ""RPDE"", ""DFA"", ""spread1"", ""spread2""]"

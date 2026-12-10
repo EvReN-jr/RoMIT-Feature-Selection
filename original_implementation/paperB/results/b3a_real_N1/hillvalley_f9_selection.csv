@@ -1,0 +1,8 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,n_perm,mu,pvalues,Features
+hillvalley,9,muF+R7,0,1,970,2.2305328845977783,[31],[0.000228],[0.32258],[]
+hillvalley,9,ANOVA,0,1,970,0.0017457008361816406,,,,[]
+hillvalley,9,MI,0,1,970,0.008589506149291992,,,,[]
+hillvalley,9,LASSO,0,1,970,0.0071375370025634766,,,,[]
+hillvalley,9,RF,0,1,970,0.4775123596191406,,,,[]
+hillvalley,9,ReliefF,0,1,970,0.8310830593109131,,,,[]
+hillvalley,9,mRMR,0,1,970,0.020502090454101562,,,,[]

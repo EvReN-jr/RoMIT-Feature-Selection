@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+kanser,10,NRS,11,26,456,0.8334033489227295,,"[""mean texture"", ""mean symmetry"", ""mean fractal dimension"", ""radius error"", ""texture error"", ""smoothness error"", ""symmetry error"", ""worst texture"", ""worst area"", ""worst smoothness"", ""worst compactness""]"

@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+magic,4,Univariate-BH,7,10,15216,0.0015532970428466797,,"[""fLength"", ""fWidth"", ""fSize"", ""fAsym"", ""fM3Long"", ""fAlpha"", ""fDist""]"

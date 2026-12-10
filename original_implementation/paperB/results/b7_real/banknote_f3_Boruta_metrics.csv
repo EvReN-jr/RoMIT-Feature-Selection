@@ -1,0 +1,9 @@
+Dataset,Fold,Method,Kind,Classifier,K,ACCU,F1_S,AUC
+banknote,3,Boruta,own,GBC,4,1.0,1.0,1.0
+banknote,3,Boruta,own,GNB,4,0.843065693430657,0.8185654008438819,0.9465595340811044
+banknote,3,Boruta,own,LDA,4,0.9708029197080292,0.9682539682539683,0.9997303710094909
+banknote,3,Boruta,own,LOGREG,4,0.9744525547445255,0.9721115537848606,0.9993528904227783
+banknote,3,Boruta,own,RFC,4,1.0,1.0,1.0
+banknote,3,Boruta,own,SVC,4,1.0,1.0,1.0
+banknote,3,Boruta,own,XGBC,4,1.0,1.0,1.0
+banknote,3,Boruta,own,HYBRID,4,1.0,1.0,1.0

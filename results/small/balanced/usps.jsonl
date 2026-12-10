@@ -1,0 +1,70 @@
+{"dataset": "usps", "fold": 0, "method": "ALL", "k": 242, "acc": 93.04147465437788, "bal": 92.97947110748463, "acc_recorded": 93.04147465437788}
+{"dataset": "usps", "fold": 0, "method": "CASPER-t", "k": 155, "acc": 93.01075268817203, "bal": 92.96238356628906, "acc_recorded": 93.01843317972349}
+{"dataset": "usps", "fold": 0, "method": "GrootCV", "k": 87, "acc": 93.97081413210444, "bal": 93.92289545074021, "acc_recorded": 93.97081413210444}
+{"dataset": "usps", "fold": 0, "method": "Leshy", "k": 129, "acc": 93.65591397849462, "bal": 93.60303389956235, "acc_recorded": 93.65591397849462}
+{"dataset": "usps", "fold": 0, "method": "MVR knockoff", "k": 14, "acc": 83.43317972350229, "bal": 83.57953521887949, "acc_recorded": 83.43317972350229}
+{"dataset": "usps", "fold": 0, "method": "Powershap", "k": 75, "acc": 93.91705069124424, "bal": 93.86404940286329, "acc_recorded": 93.91705069124424}
+{"dataset": "usps", "fold": 0, "method": "RoMIT", "k": 87, "acc": 93.53302611367127, "bal": 93.48441457289096, "acc_recorded": 93.53302611367127}
+{"dataset": "usps", "fold": 1, "method": "ALL", "k": 246, "acc": 93.9784946236559, "bal": 93.95467809027132, "acc_recorded": 93.9784946236559}
+{"dataset": "usps", "fold": 1, "method": "CASPER-t", "k": 152, "acc": 94.23195084485407, "bal": 94.19569131433538, "acc_recorded": 94.23195084485407}
+{"dataset": "usps", "fold": 1, "method": "GrootCV", "k": 79, "acc": 95.06144393241168, "bal": 95.04650152107779, "acc_recorded": 95.06144393241168}
+{"dataset": "usps", "fold": 1, "method": "Leshy", "k": 121, "acc": 94.96927803379415, "bal": 94.94666915005897, "acc_recorded": 94.96927803379415}
+{"dataset": "usps", "fold": 1, "method": "MVR knockoff", "k": 7, "acc": 79.17050691244239, "bal": 79.4069659154405, "acc_recorded": 79.17050691244239}
+{"dataset": "usps", "fold": 1, "method": "Powershap", "k": 65, "acc": 95.03840245775729, "bal": 95.02005339293474, "acc_recorded": 95.03840245775729}
+{"dataset": "usps", "fold": 1, "method": "RoMIT", "k": 91, "acc": 94.63133640552995, "bal": 94.61761966846713, "acc_recorded": 94.63133640552995}
+{"dataset": "usps", "fold": 2, "method": "ALL", "k": 244, "acc": 94.16282642089094, "bal": 94.1647730800273, "acc_recorded": 94.16282642089094}
+{"dataset": "usps", "fold": 2, "method": "CASPER-t", "k": 139, "acc": 93.72503840245776, "bal": 93.76581610479916, "acc_recorded": 93.72503840245776}
+{"dataset": "usps", "fold": 2, "method": "GrootCV", "k": 84, "acc": 94.93087557603687, "bal": 94.95176010430248, "acc_recorded": 94.93087557603687}
+{"dataset": "usps", "fold": 2, "method": "Leshy", "k": 119, "acc": 94.80030721966207, "bal": 94.80710250201776, "acc_recorded": 94.80030721966207}
+{"dataset": "usps", "fold": 2, "method": "MVR knockoff", "k": 0, "acc": 52.41935483870967, "bal": 50.0, "acc_recorded": 52.41935483870967}
+{"dataset": "usps", "fold": 2, "method": "Powershap", "k": 60, "acc": 94.91551459293397, "bal": 94.92891289501458, "acc_recorded": 94.91551459293397}
+{"dataset": "usps", "fold": 2, "method": "RoMIT", "k": 86, "acc": 94.53917050691244, "bal": 94.55205811138015, "acc_recorded": 94.53917050691244}
+{"dataset": "usps", "fold": 3, "method": "ALL", "k": 246, "acc": 93.87535541381695, "bal": 93.85197155785391, "acc_recorded": 93.87535541381695}
+{"dataset": "usps", "fold": 3, "method": "CASPER-t", "k": 161, "acc": 93.66018596787828, "bal": 93.61441499676795, "acc_recorded": 93.66018596787828}
+{"dataset": "usps", "fold": 3, "method": "GrootCV", "k": 80, "acc": 94.5823407361869, "bal": 94.56065503124327, "acc_recorded": 94.5823407361869}
+{"dataset": "usps", "fold": 3, "method": "Leshy", "k": 126, "acc": 94.62076385153308, "bal": 94.59577677224735, "acc_recorded": 94.62076385153308}
+{"dataset": "usps", "fold": 3, "method": "MVR knockoff", "k": 11, "acc": 88.2502113271344, "bal": 88.30607627666451, "acc_recorded": 88.2502113271344}
+{"dataset": "usps", "fold": 3, "method": "Powershap", "k": 73, "acc": 94.55928686697919, "bal": 94.52811893988365, "acc_recorded": 94.55928686697919}
+{"dataset": "usps", "fold": 3, "method": "RoMIT", "k": 83, "acc": 94.05978636747868, "bal": 94.0458952811894, "acc_recorded": 94.05978636747868}
+{"dataset": "usps", "fold": 4, "method": "ALL", "k": 246, "acc": 94.12894797510182, "bal": 94.15029088558501, "acc_recorded": 94.12894797510182}
+{"dataset": "usps", "fold": 4, "method": "CASPER-t", "k": 133, "acc": 94.35180204410975, "bal": 94.34238310708899, "acc_recorded": 94.35180204410975}
+{"dataset": "usps", "fold": 4, "method": "GrootCV", "k": 89, "acc": 95.07415661261814, "bal": 95.10644257703082, "acc_recorded": 95.07415661261814}
+{"dataset": "usps", "fold": 4, "method": "Leshy", "k": 130, "acc": 94.74371782064091, "bal": 94.77030812324931, "acc_recorded": 94.74371782064091}
+{"dataset": "usps", "fold": 4, "method": "MVR knockoff", "k": 14, "acc": 85.49911626834702, "bal": 85.6728075845723, "acc_recorded": 85.49911626834702}
+{"dataset": "usps", "fold": 4, "method": "Powershap", "k": 66, "acc": 95.02804887420272, "bal": 95.05720749838396, "acc_recorded": 95.02804887420272}
+{"dataset": "usps", "fold": 4, "method": "RoMIT", "k": 81, "acc": 94.7052947052947, "bal": 94.73367808661926, "acc_recorded": 94.71297932836393}
+{"dataset": "usps", "fold": 5, "method": "ALL", "k": 244, "acc": 93.394777265745, "bal": 93.37400786291819, "acc_recorded": 93.394777265745}
+{"dataset": "usps", "fold": 5, "method": "CASPER-t", "k": 140, "acc": 92.38863287250383, "bal": 92.39624286032193, "acc_recorded": 92.38863287250383}
+{"dataset": "usps", "fold": 5, "method": "GrootCV", "k": 85, "acc": 94.42396313364056, "bal": 94.40800279758814, "acc_recorded": 94.42396313364056}
+{"dataset": "usps", "fold": 5, "method": "Leshy", "k": 121, "acc": 94.20122887864822, "bal": 94.18205649220596, "acc_recorded": 94.20122887864822}
+{"dataset": "usps", "fold": 5, "method": "MVR knockoff", "k": 14, "acc": 88.37941628264208, "bal": 88.47849354117436, "acc_recorded": 88.37941628264208}
+{"dataset": "usps", "fold": 5, "method": "Powershap", "k": 71, "acc": 94.23963133640552, "bal": 94.22169561393284, "acc_recorded": 94.23963133640552}
+{"dataset": "usps", "fold": 5, "method": "RoMIT", "k": 89, "acc": 93.88632872503841, "bal": 93.87057313467633, "acc_recorded": 93.88632872503841}
+{"dataset": "usps", "fold": 6, "method": "ALL", "k": 247, "acc": 94.16282642089094, "bal": 94.17296827466319, "acc_recorded": 94.16282642089094}
+{"dataset": "usps", "fold": 6, "method": "CASPER-t", "k": 143, "acc": 93.81720430107528, "bal": 93.82690755572112, "acc_recorded": 93.81720430107528}
+{"dataset": "usps", "fold": 6, "method": "GrootCV", "k": 71, "acc": 94.95391705069125, "bal": 94.95734773700876, "acc_recorded": 94.95391705069125}
+{"dataset": "usps", "fold": 6, "method": "Leshy", "k": 113, "acc": 94.6774193548387, "bal": 94.67722108400076, "acc_recorded": 94.6774193548387}
+{"dataset": "usps", "fold": 6, "method": "MVR knockoff", "k": 12, "acc": 79.66973886328724, "bal": 79.92338734711615, "acc_recorded": 79.66973886328724}
+{"dataset": "usps", "fold": 6, "method": "Powershap", "k": 68, "acc": 94.95391705069125, "bal": 94.95511268392625, "acc_recorded": 94.95391705069125}
+{"dataset": "usps", "fold": 6, "method": "RoMIT", "k": 81, "acc": 94.56989247311827, "bal": 94.57987210529582, "acc_recorded": 94.56989247311827}
+{"dataset": "usps", "fold": 7, "method": "ALL", "k": 246, "acc": 94.1935483870968, "bal": 94.1650214192587, "acc_recorded": 94.1935483870968}
+{"dataset": "usps", "fold": 7, "method": "CASPER-t", "k": 126, "acc": 92.78033794162826, "bal": 92.76264977959893, "acc_recorded": 92.78033794162826}
+{"dataset": "usps", "fold": 7, "method": "GrootCV", "k": 89, "acc": 95.10752688172043, "bal": 95.09269261811633, "acc_recorded": 95.10752688172043}
+{"dataset": "usps", "fold": 7, "method": "Leshy", "k": 142, "acc": 94.80030721966205, "bal": 94.77283168808593, "acc_recorded": 94.80030721966205}
+{"dataset": "usps", "fold": 7, "method": "MVR knockoff", "k": 10, "acc": 78.14900153609831, "bal": 78.3782206494071, "acc_recorded": 78.14900153609831}
+{"dataset": "usps", "fold": 7, "method": "Powershap", "k": 70, "acc": 94.96927803379414, "bal": 94.95709939777736, "acc_recorded": 94.96927803379414}
+{"dataset": "usps", "fold": 7, "method": "RoMIT", "k": 81, "acc": 94.64669738863287, "bal": 94.62184143540077, "acc_recorded": 94.64669738863287}
+{"dataset": "usps", "fold": 8, "method": "ALL", "k": 244, "acc": 93.5833397371859, "bal": 93.56830424477484, "acc_recorded": 93.5833397371859}
+{"dataset": "usps", "fold": 8, "method": "CASPER-t", "k": 153, "acc": 93.19142396065472, "bal": 93.19316957552253, "acc_recorded": 93.19142396065472}
+{"dataset": "usps", "fold": 8, "method": "GrootCV", "k": 77, "acc": 94.3825405363867, "bal": 94.36339151045033, "acc_recorded": 94.3825405363867}
+{"dataset": "usps", "fold": 8, "method": "Leshy", "k": 123, "acc": 94.25190194420965, "bal": 94.22602887308769, "acc_recorded": 94.25190194420965}
+{"dataset": "usps", "fold": 8, "method": "MVR knockoff", "k": 2, "acc": 72.4813647890571, "bal": 72.96240034475329, "acc_recorded": 72.4813647890571}
+{"dataset": "usps", "fold": 8, "method": "Powershap", "k": 68, "acc": 94.4670713901483, "bal": 94.45528980823099, "acc_recorded": 94.4670713901483}
+{"dataset": "usps", "fold": 8, "method": "RoMIT", "k": 85, "acc": 94.15200184430954, "bal": 94.13984055160526, "acc_recorded": 94.15200184430954}
+{"dataset": "usps", "fold": 9, "method": "ALL", "k": 245, "acc": 94.0828402366864, "bal": 94.06787330316743, "acc_recorded": 94.0828402366864}
+{"dataset": "usps", "fold": 9, "method": "CASPER-t", "k": 148, "acc": 94.1443172212403, "bal": 94.1415643180349, "acc_recorded": 94.1443172212403}
+{"dataset": "usps", "fold": 9, "method": "GrootCV", "k": 87, "acc": 95.10489510489512, "bal": 95.10708898944193, "acc_recorded": 95.10489510489512}
+{"dataset": "usps", "fold": 9, "method": "Leshy", "k": 131, "acc": 94.92814877430263, "bal": 94.91521223874166, "acc_recorded": 94.92814877430263}
+{"dataset": "usps", "fold": 9, "method": "MVR knockoff", "k": 5, "acc": 76.42357642357643, "bal": 76.90465416936004, "acc_recorded": 76.42357642357643}
+{"dataset": "usps", "fold": 9, "method": "Powershap", "k": 68, "acc": 95.18174133558749, "bal": 95.1833656539539, "acc_recorded": 95.18174133558749}
+{"dataset": "usps", "fold": 9, "method": "RoMIT", "k": 84, "acc": 94.67455621301774, "bal": 94.69079939668175, "acc_recorded": 94.67455621301774}

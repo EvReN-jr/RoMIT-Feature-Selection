@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+htru2,10,NRS,7,7,14319,1.7540996074676514,,"[""F0"", ""F1"", ""F2"", ""F3"", ""F5"", ""F6"", ""F7""]"

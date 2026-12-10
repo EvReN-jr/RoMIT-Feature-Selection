@@ -1,0 +1,2 @@
+Dataset,Fold,Method,K,p,n_train,Seconds,Error,Features
+usps,9,knockoff,7,244,7439,843.2178092002869,,"[""double24"", ""double62"", ""double73"", ""double94"", ""double112"", ""double145"", ""double146""]"
