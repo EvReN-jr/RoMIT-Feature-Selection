@@ -13,7 +13,7 @@ from joblib import Parallel, delayed
 from exp_common import load, folds, FoldPreprocessor, Discretizer, evaluate, eval_rows, set_threads, save_rows, jaccard
 from casper_core import CasperSelector, pairwise, gamma_op, gamma_near
 
-MS = [500, 1000, 2000, 3000, 5000]  # hızlı mod (tam ızgara UHeM'de)
+MS = [500, 1000, 2000, 3000, 5000]  # hızlı mod (tam ızgara kümede)
 
 
 def run_fold(ds, fi, tr, te, X, y, threads):

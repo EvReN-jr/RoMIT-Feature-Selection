@@ -5,7 +5,7 @@ from sklearn.model_selection import RepeatedStratifiedKFold
 for ds, fn in [('diabet','diabetdata3_READY_FOR_RS.xlsx'),('cyron','cyrondata3_READY_FOR_RS.xlsx')]:
     df, t = P._load_dataset(fn); feats=[c for c in df.columns if c!=t]; y=df[t].values.astype(int)
     cv = RepeatedStratifiedKFold(n_splits=5,n_repeats=2,random_state=42)
-    ref = pd.read_excel(f'../../uhem_tda/gamma_pfi_matchk_fix/main_study/results/per_dataset/{ds}_TopologicalResults.xlsx', sheet_name='Epsilon_Q1_Log')
+    ref = pd.read_excel(f'../../casper_t_pipeline/gamma_pfi_matchk_fix/main_study/results/per_dataset/{ds}_TopologicalResults.xlsx', sheet_name='Epsilon_Q1_Log')
     for fold,(tr,te) in enumerate(cv.split(df[feats],y),1):
         if fold>3: break
         Xtr=df[feats].iloc[tr].reset_index(drop=True); ytr=y[tr]

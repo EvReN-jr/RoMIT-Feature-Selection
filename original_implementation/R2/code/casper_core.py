@@ -2,7 +2,7 @@
 """
 CASPER-t revizyon çekirdeği (after_main_revision).
 
-Orijinal pipeline (uhem_tda/gamma_pfi_matchk_fix/main_study/TDA_feature_selection_pipeline.py)
+Orijinal pipeline (casper_t_pipeline/gamma_pfi_matchk_fix/main_study/TDA_feature_selection_pipeline.py)
 DEĞİŞTİRİLMEZ. Bu modül:
   * orijinal γ hesabını (γ_op) birebir yeniden uygular ve testlerle orijinale eşitliğini doğrular,
   * makalenin Def. 2.14/2.15'teki near-γ (pre ∪ semi alt yaklaşım) pozitif bölgesini ekler,

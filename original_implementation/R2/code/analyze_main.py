@@ -119,7 +119,7 @@ def runtime(S):
 
 def leakage(F):
     rows = []
-    old = os.path.join(ROOT, "uhem_tda", "gamma_pfi_matchk_fix", "main_study", "results", "per_dataset")
+    old = os.path.join(ROOT, "casper_t_pipeline", "gamma_pfi_matchk_fix", "main_study", "results", "per_dataset")
     for ds in ["cyron", "diabet", "kanser", "parkinson", "sonar"]:
         f = os.path.join(old, f"{ds}_TopologicalResults.xlsx")
         if not os.path.exists(f):

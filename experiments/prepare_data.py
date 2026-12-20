@@ -2,7 +2,7 @@
 
 The datasets are public (UCI and OpenML); their sources and the changes made to them are listed in
 the README (section Datasets). This script converts the authors' local copies, the *_READY_FOR_RS.xlsx
-files of the CASPER-t project; set CASPER_ROOT to the folder that contains `data` and `uhem_tda`.
+files of the CASPER-t project; set CASPER_ROOT to the folder that contains `data` and `casper_t_pipeline`.
 Without these copies, place `<file>.parquet` for each dataset in experiments/data yourself.
 Exit code 0: all sixteen files present; 2: some are missing (run_all.ps1 then runs the synthetic
 experiments only).
@@ -19,12 +19,12 @@ OUT = os.path.join(HERE, "data")
 SOURCES = {
     "cyron": "data/cyrondata3", "diabet": "data/diabetdata3", "kanser": "data/kansersondata3",
     "sonar": "data/sonar",
-    "banknote": "uhem_tda/gamma_pfi_matchk_fix/data/banknote", "phoneme": "uhem_tda/gamma_pfi_matchk_fix/data/phoneme",
-    "htru2": "uhem_tda/gamma_pfi_matchk_fix/data/htru2", "magic": "uhem_tda/gamma_pfi_matchk_fix/data/magicdata3",
-    "ozone": "uhem_tda/gamma_pfi_matchk_fix/data/ozone", "hillvalley": "uhem_tda/gamma_pfi_matchk_fix/data/hillvalley",
-    "mfeat": "uhem_tda/gamma_pfi_matchk_fix/data/mfeat", "usps": "uhem_tda/gamma_pfi_matchk_fix/data/usps",
-    "madeline": "uhem_tda/gamma_pfi_matchk_fix/data/madeline",
-    "philippine": "uhem_tda/gamma_pfi_matchk_fix/data/philippine", "madelon": "uhem_tda/gamma_pfi_matchk_fix/data/madelon",
+    "banknote": "casper_t_pipeline/gamma_pfi_matchk_fix/data/banknote", "phoneme": "casper_t_pipeline/gamma_pfi_matchk_fix/data/phoneme",
+    "htru2": "casper_t_pipeline/gamma_pfi_matchk_fix/data/htru2", "magic": "casper_t_pipeline/gamma_pfi_matchk_fix/data/magicdata3",
+    "ozone": "casper_t_pipeline/gamma_pfi_matchk_fix/data/ozone", "hillvalley": "casper_t_pipeline/gamma_pfi_matchk_fix/data/hillvalley",
+    "mfeat": "casper_t_pipeline/gamma_pfi_matchk_fix/data/mfeat", "usps": "casper_t_pipeline/gamma_pfi_matchk_fix/data/usps",
+    "madeline": "casper_t_pipeline/gamma_pfi_matchk_fix/data/madeline",
+    "philippine": "casper_t_pipeline/gamma_pfi_matchk_fix/data/philippine", "madelon": "casper_t_pipeline/gamma_pfi_matchk_fix/data/madelon",
 }
 
 # Parkinson's: the raw UCI file (22 voice measures), as in the paper; the READY version keeps only 17.

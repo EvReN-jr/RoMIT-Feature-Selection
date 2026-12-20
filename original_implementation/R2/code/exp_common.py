@@ -3,7 +3,7 @@
 Revizyon deneylerinin ortak altyapısı.
 
 * Veri kaydı (DATASETS): 5 küçük veri HAM hâlinden (data_raw/, fetch_raw.py), 4 büyük + 7 yüksek
-  boyutlu veri uhem_tda/gamma_pfi_matchk_fix/data/ (OpenML ham, winsorize edilmemiş).
+  boyutlu veri casper_t_pipeline/gamma_pfi_matchk_fix/data/ (OpenML ham, winsorize edilmemiş).
 * FoldPreprocessor: winsorization (1.5·IQR) + korelasyon filtresi (|ρ|>0.98) YALNIZCA eğitim katında
   fit edilir, test katına aynı sınırlarla uygulanır (Hakem 1.3 / 3.7).
 * Ayrıklaştırıcılar: jenks_km (orijinal), jenks_exact (jenkspy, Fisher-Jenks DP), ew, ef, none.
@@ -25,7 +25,7 @@ from orig import P  # noqa: E402  (orijinal pipeline; değiştirilmez)
 
 from sklearn.model_selection import RepeatedStratifiedKFold  # noqa: E402
 
-UHEM_DATA = os.path.join(ROOT, "uhem_tda", "gamma_pfi_matchk_fix", "data")
+CASPER_DATA = os.path.join(ROOT, "casper_t_pipeline", "gamma_pfi_matchk_fix", "data")
 RAW = os.path.join(REV, "data_raw")
 RESULTS = os.path.join(REV, "results")
 
@@ -46,7 +46,7 @@ FAST_MAXN = int(os.environ.get("CASPER_FAST_MAXN", "0"))  # >0 ise HIZLI MOD: n>
 
 def load(name):
     """(X_df, y). HIZLI MOD (CASPER_FAST_MAXN>0): n>FAST_MAXN ise sabit tohumlu tabakalı alt örnek (yön bulma amaçlı;
-    kesin sonuçlar UHeM'de tam veriyle üretilecek — 00_kararlar.md)."""
+    kesin sonuçlar kümede tam veriyle üretilecek — 00_kararlar.md)."""
     X, y = _load_full(name)
     if FAST_MAXN and len(y) > FAST_MAXN:
         from casper_core import stratified_subsample
@@ -66,7 +66,7 @@ def _load_full(name):
     if os.path.exists(cache):
         df = pd.read_parquet(cache)
     else:
-        df = pd.read_excel(os.path.join(UHEM_DATA, f"{fn}_READY_FOR_RS.xlsx"))
+        df = pd.read_excel(os.path.join(CASPER_DATA, f"{fn}_READY_FOR_RS.xlsx"))
         os.makedirs(os.path.dirname(cache), exist_ok=True)
         df.to_parquet(cache)
     df = df.drop(columns=[c for c in P.EXCLUDE_COLS if c in df.columns])
